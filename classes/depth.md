@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [Depth](depth)
+[ithit.webdav.server]() > [Depth](depth)
 
 # Class: Depth
 

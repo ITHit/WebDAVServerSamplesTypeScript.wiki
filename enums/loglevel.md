@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [LogLevel](loglevel)
+[ithit.webdav.server]() > [LogLevel](loglevel)
 
 # Enumeration: LogLevel
 

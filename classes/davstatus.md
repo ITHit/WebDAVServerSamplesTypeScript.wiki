@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [DavStatus](davstatus)
+[ithit.webdav.server]() > [DavStatus](davstatus)
 
 # Class: DavStatus
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [FileLogger](filelogger)
+[ithit.webdav.server]() > [FileLogger](filelogger)
 
 # Class: FileLogger
 

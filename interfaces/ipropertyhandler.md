@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [IPropertyHandler](ipropertyhandler)
+[ithit.webdav.server]() > [IPropertyHandler](ipropertyhandler)
 
 # Interface: IPropertyHandler
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [Content](content)
+[ithit.webdav.server]() > [Content](content)
 
 # Class: Content
 

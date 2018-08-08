@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [PropertyNames](propertynames)
+[ithit.webdav.server]() > [PropertyNames](propertynames)
 
 # Class: PropertyNames
 

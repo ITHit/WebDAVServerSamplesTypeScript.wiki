@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [Sharing](sharing) > [Constants](sharing.constants)
+[ithit.webdav.server]() > [Sharing](sharing) > [Constants](sharing.constants)
 
 # Class: Constants
 

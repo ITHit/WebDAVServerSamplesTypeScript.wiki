@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [ITHit](../modules/ithit.md)
+[ithit.webdav.server](../.md) > [ITHit](../modules/ithit.md)
 
 # Module: ITHit
 

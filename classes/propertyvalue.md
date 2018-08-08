@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [PropertyValue](propertyvalue)
+[ithit.webdav.server]() > [PropertyValue](propertyvalue)
 
 # Class: PropertyValue
 

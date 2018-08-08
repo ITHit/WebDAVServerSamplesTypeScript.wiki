@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [Headers](headers)
+[ithit.webdav.server]() > [Headers](headers)
 
 # Class: Headers
 

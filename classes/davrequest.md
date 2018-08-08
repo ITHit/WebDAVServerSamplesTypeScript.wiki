@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [DavRequest](davrequest)
+[ithit.webdav.server]() > [DavRequest](davrequest)
 
 # Class: DavRequest
 

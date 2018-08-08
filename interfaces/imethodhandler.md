@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [IMethodHandler](imethodhandler)
+[ithit.webdav.server]() > [IMethodHandler](imethodhandler)
 
 # Interface: IMethodHandler
 

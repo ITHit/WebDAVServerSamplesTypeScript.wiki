@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [MethodHandlerAttribute](methodhandlerattribute)
+[ithit.webdav.server]() > [MethodHandlerAttribute](methodhandlerattribute)
 
 # Class: MethodHandlerAttribute
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [IOptionsHandler](ioptionshandler)
+[ithit.webdav.server]() > [IOptionsHandler](ioptionshandler)
 
 # Interface: IOptionsHandler
 

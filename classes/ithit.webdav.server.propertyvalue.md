@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [ITHit](../modules/ithit.md) > [WebDAV](../modules/ithit.webdav.md) > [Server](../modules/ithit.webdav.server.md) > [PropertyValue](../classes/ithit.webdav.server.propertyvalue.md)
+[ithit.webdav.server](../.md) > [ITHit](../modules/ithit.md) > [WebDAV](../modules/ithit.webdav.md) > [Server](../modules/ithit.webdav.server.md) > [PropertyValue](../classes/ithit.webdav.server.propertyvalue.md)
 
 # Class: PropertyValue
 

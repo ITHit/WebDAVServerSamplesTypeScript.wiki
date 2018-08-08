@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [DavResponse](davresponse)
+[ithit.webdav.server]() > [DavResponse](davresponse)
 
 # Class: DavResponse
 

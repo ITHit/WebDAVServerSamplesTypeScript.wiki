@@ -1,4 +1,4 @@
-[ithit.webdav.server](README) > [Sharing](sharing)
+[ithit.webdav.server]() > [Sharing](sharing)
 
 # Module: Sharing
 
