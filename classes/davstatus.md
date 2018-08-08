@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [DavStatus](../classes/davstatus.md)
+[ithit.webdav.server](README) > [DavStatus](davstatus)
 
 # Class: DavStatus
 
@@ -10,50 +10,50 @@ Represents HTTP status code with description.
 
 ## Implements
 
-* `IEquatable`<[DavStatus](davstatus.md)>
+* `IEquatable`<[DavStatus](davstatus)>
 
 ## Index
 
 ### Constructors
 
-* [constructor](davstatus.md#constructor)
+* [constructor](davstatus#constructor)
 
 ### Properties
 
-* [Code](davstatus.md#code)
-* [Description](davstatus.md#description)
-* [BAD_REQUEST](davstatus.md#bad_request)
-* [CONFLICT](davstatus.md#conflict)
-* [CREATED](davstatus.md#created)
-* [FAILED_DEPENDENCY](davstatus.md#failed_dependency)
-* [FORBIDDEN](davstatus.md#forbidden)
-* [FOUND](davstatus.md#found)
-* [INSUFFICIENT_STORAGE](davstatus.md#insufficient_storage)
-* [INTERNAL_ERROR](davstatus.md#internal_error)
-* [LOCKED](davstatus.md#locked)
-* [MOVED_PERMANENTLY](davstatus.md#moved_permanently)
-* [MULTISTATUS](davstatus.md#multistatus)
-* [NOT_ALLOWED](davstatus.md#not_allowed)
-* [NOT_FOUND](davstatus.md#not_found)
-* [NOT_IMPLEMENTED](davstatus.md#not_implemented)
-* [NOT_MODIFIED](davstatus.md#not_modified)
-* [NO_CONTENT](davstatus.md#no_content)
-* [OK](davstatus.md#ok)
-* [PARTIAL_CONTENT](davstatus.md#partial_content)
-* [PRECONDITION_FAILED](davstatus.md#precondition_failed)
-* [UNAUTHORIZED](davstatus.md#unauthorized)
-* [UNSUPPORTED_MEDIA_TYPE](davstatus.md#unsupported_media_type)
+* [Code](davstatus#code)
+* [Description](davstatus#description)
+* [BAD_REQUEST](davstatus#bad_request)
+* [CONFLICT](davstatus#conflict)
+* [CREATED](davstatus#created)
+* [FAILED_DEPENDENCY](davstatus#failed_dependency)
+* [FORBIDDEN](davstatus#forbidden)
+* [FOUND](davstatus#found)
+* [INSUFFICIENT_STORAGE](davstatus#insufficient_storage)
+* [INTERNAL_ERROR](davstatus#internal_error)
+* [LOCKED](davstatus#locked)
+* [MOVED_PERMANENTLY](davstatus#moved_permanently)
+* [MULTISTATUS](davstatus#multistatus)
+* [NOT_ALLOWED](davstatus#not_allowed)
+* [NOT_FOUND](davstatus#not_found)
+* [NOT_IMPLEMENTED](davstatus#not_implemented)
+* [NOT_MODIFIED](davstatus#not_modified)
+* [NO_CONTENT](davstatus#no_content)
+* [OK](davstatus#ok)
+* [PARTIAL_CONTENT](davstatus#partial_content)
+* [PRECONDITION_FAILED](davstatus#precondition_failed)
+* [UNAUTHORIZED](davstatus#unauthorized)
+* [UNSUPPORTED_MEDIA_TYPE](davstatus#unsupported_media_type)
 
 ### Accessors
 
-* [HttpString](davstatus.md#httpstring)
+* [HttpString](davstatus#httpstring)
 
 ### Methods
 
-* [GetHashCode](davstatus.md#gethashcode)
-* [equals](davstatus.md#equals)
-* [Equality](davstatus.md#equality)
-* [Unequality](davstatus.md#unequality)
+* [GetHashCode](davstatus#gethashcode)
+* [equals](davstatus#equals)
+* [Equality](davstatus#equality)
+* [Unequality](davstatus#unequality)
 
 ---
 
@@ -63,7 +63,7 @@ Represents HTTP status code with description.
 
 ###  constructor
 
-⊕ **new DavStatus**(code: *`number`*, description: *`string`*): [DavStatus](davstatus.md)
+⊕ **new DavStatus**(code: *`number`*, description: *`string`*): [DavStatus](davstatus)
 
 *Defined in DavStatus.ts:119*
 
@@ -76,7 +76,7 @@ Initializes a new instance of the DavStatus struct.
 | code | `number` |
 | description | `string` |
 
-**Returns:** [DavStatus](davstatus.md)
+**Returns:** [DavStatus](davstatus)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 ### `<Static>` BAD_REQUEST
 
-**● BAD_REQUEST**: *[DavStatus](davstatus.md)* =  new DavStatus(400, "Bad Request")
+**● BAD_REQUEST**: *[DavStatus](davstatus)* =  new DavStatus(400, "Bad Request")
 
 *Defined in DavStatus.ts:58*
 
@@ -119,7 +119,7 @@ ___
 
 ### `<Static>` CONFLICT
 
-**● CONFLICT**: *[DavStatus](davstatus.md)* =  new DavStatus(409, "Conflict")
+**● CONFLICT**: *[DavStatus](davstatus)* =  new DavStatus(409, "Conflict")
 
 *Defined in DavStatus.ts:19*
 
@@ -130,7 +130,7 @@ ___
 
 ### `<Static>` CREATED
 
-**● CREATED**: *[DavStatus](davstatus.md)* =  new DavStatus(201, "Created")
+**● CREATED**: *[DavStatus](davstatus)* =  new DavStatus(201, "Created")
 
 *Defined in DavStatus.ts:22*
 
@@ -141,7 +141,7 @@ ___
 
 ### `<Static>` FAILED_DEPENDENCY
 
-**● FAILED_DEPENDENCY**: *[DavStatus](davstatus.md)* =  new DavStatus(424, "Failed Dependency")
+**● FAILED_DEPENDENCY**: *[DavStatus](davstatus)* =  new DavStatus(424, "Failed Dependency")
 
 *Defined in DavStatus.ts:31*
 
@@ -152,7 +152,7 @@ ___
 
 ### `<Static>` FORBIDDEN
 
-**● FORBIDDEN**: *[DavStatus](davstatus.md)* =  new DavStatus(403, "Forbidden")
+**● FORBIDDEN**: *[DavStatus](davstatus)* =  new DavStatus(403, "Forbidden")
 
 *Defined in DavStatus.ts:79*
 
@@ -163,7 +163,7 @@ ___
 
 ### `<Static>` FOUND
 
-**● FOUND**: *[DavStatus](davstatus.md)* =  new DavStatus(302, "Found")
+**● FOUND**: *[DavStatus](davstatus)* =  new DavStatus(302, "Found")
 
 *Defined in DavStatus.ts:101*
 
@@ -174,7 +174,7 @@ ___
 
 ### `<Static>` INSUFFICIENT_STORAGE
 
-**● INSUFFICIENT_STORAGE**: *[DavStatus](davstatus.md)* =  new DavStatus(507, "Insufficient Storage")
+**● INSUFFICIENT_STORAGE**: *[DavStatus](davstatus)* =  new DavStatus(507, "Insufficient Storage")
 
 *Defined in DavStatus.ts:108*
 
@@ -185,7 +185,7 @@ ___
 
 ### `<Static>` INTERNAL_ERROR
 
-**● INTERNAL_ERROR**: *[DavStatus](davstatus.md)* =  new DavStatus(500, "Internal server error")
+**● INTERNAL_ERROR**: *[DavStatus](davstatus)* =  new DavStatus(500, "Internal server error")
 
 *Defined in DavStatus.ts:55*
 
@@ -196,7 +196,7 @@ ___
 
 ### `<Static>` LOCKED
 
-**● LOCKED**: *[DavStatus](davstatus.md)* =  new DavStatus(423, "Locked")
+**● LOCKED**: *[DavStatus](davstatus)* =  new DavStatus(423, "Locked")
 
 *Defined in DavStatus.ts:37*
 
@@ -207,7 +207,7 @@ ___
 
 ### `<Static>` MOVED_PERMANENTLY
 
-**● MOVED_PERMANENTLY**: *[DavStatus](davstatus.md)* =  new DavStatus(301, "Moved Permanently")
+**● MOVED_PERMANENTLY**: *[DavStatus](davstatus)* =  new DavStatus(301, "Moved Permanently")
 
 *Defined in DavStatus.ts:98*
 
@@ -219,7 +219,7 @@ ___
 
 ### `<Static>` MULTISTATUS
 
-**● MULTISTATUS**: *[DavStatus](davstatus.md)* =  new DavStatus(207, "Multi-Status")
+**● MULTISTATUS**: *[DavStatus](davstatus)* =  new DavStatus(207, "Multi-Status")
 
 *Defined in DavStatus.ts:64*
 
@@ -230,7 +230,7 @@ ___
 
 ### `<Static>` NOT_ALLOWED
 
-**● NOT_ALLOWED**: *[DavStatus](davstatus.md)* =  new DavStatus(405, "Method Not Allowed")
+**● NOT_ALLOWED**: *[DavStatus](davstatus)* =  new DavStatus(405, "Method Not Allowed")
 
 *Defined in DavStatus.ts:46*
 
@@ -241,7 +241,7 @@ ___
 
 ### `<Static>` NOT_FOUND
 
-**● NOT_FOUND**: *[DavStatus](davstatus.md)* =  new DavStatus(404, "Not Found")
+**● NOT_FOUND**: *[DavStatus](davstatus)* =  new DavStatus(404, "Not Found")
 
 *Defined in DavStatus.ts:67*
 
@@ -252,7 +252,7 @@ ___
 
 ### `<Static>` NOT_IMPLEMENTED
 
-**● NOT_IMPLEMENTED**: *[DavStatus](davstatus.md)* =  new DavStatus(501, "Not Implemented")
+**● NOT_IMPLEMENTED**: *[DavStatus](davstatus)* =  new DavStatus(501, "Not Implemented")
 
 *Defined in DavStatus.ts:86*
 
@@ -263,7 +263,7 @@ ___
 
 ### `<Static>` NOT_MODIFIED
 
-**● NOT_MODIFIED**: *[DavStatus](davstatus.md)* =  new DavStatus(304, "Not Modified")
+**● NOT_MODIFIED**: *[DavStatus](davstatus)* =  new DavStatus(304, "Not Modified")
 
 *Defined in DavStatus.ts:73*
 
@@ -274,7 +274,7 @@ ___
 
 ### `<Static>` NO_CONTENT
 
-**● NO_CONTENT**: *[DavStatus](davstatus.md)* =  new DavStatus(204, "No Content")
+**● NO_CONTENT**: *[DavStatus](davstatus)* =  new DavStatus(204, "No Content")
 
 *Defined in DavStatus.ts:43*
 
@@ -285,7 +285,7 @@ ___
 
 ### `<Static>` OK
 
-**● OK**: *[DavStatus](davstatus.md)* =  new DavStatus(200, "OK")
+**● OK**: *[DavStatus](davstatus)* =  new DavStatus(200, "OK")
 
 *Defined in DavStatus.ts:13*
 
@@ -296,7 +296,7 @@ ___
 
 ### `<Static>` PARTIAL_CONTENT
 
-**● PARTIAL_CONTENT**: *[DavStatus](davstatus.md)* =  new DavStatus(206, "Partial Content")
+**● PARTIAL_CONTENT**: *[DavStatus](davstatus)* =  new DavStatus(206, "Partial Content")
 
 *Defined in DavStatus.ts:76*
 
@@ -307,7 +307,7 @@ ___
 
 ### `<Static>` PRECONDITION_FAILED
 
-**● PRECONDITION_FAILED**: *[DavStatus](davstatus.md)* =  new DavStatus(412, "Precondition Failed")
+**● PRECONDITION_FAILED**: *[DavStatus](davstatus)* =  new DavStatus(412, "Precondition Failed")
 
 *Defined in DavStatus.ts:52*
 
@@ -318,7 +318,7 @@ ___
 
 ### `<Static>` UNAUTHORIZED
 
-**● UNAUTHORIZED**: *[DavStatus](davstatus.md)* =  new DavStatus(401, "Unauthorized")
+**● UNAUTHORIZED**: *[DavStatus](davstatus)* =  new DavStatus(401, "Unauthorized")
 
 *Defined in DavStatus.ts:16*
 
@@ -329,7 +329,7 @@ ___
 
 ### `<Static>` UNSUPPORTED_MEDIA_TYPE
 
-**● UNSUPPORTED_MEDIA_TYPE**: *[DavStatus](davstatus.md)* =  new DavStatus(415, "Unsupported media type")
+**● UNSUPPORTED_MEDIA_TYPE**: *[DavStatus](davstatus)* =  new DavStatus(415, "Unsupported media type")
 
 *Defined in DavStatus.ts:92*
 
@@ -393,7 +393,7 @@ ___
 
 ### `<Static>` Equality
 
-▸ **Equality**(left: *[DavStatus](davstatus.md)*, right: *[DavStatus](davstatus.md)*): `boolean`
+▸ **Equality**(left: *[DavStatus](davstatus)*, right: *[DavStatus](davstatus)*): `boolean`
 
 *Defined in DavStatus.ts:138*
 
@@ -403,8 +403,8 @@ Equality operator.
 
 | Param | Type |
 | ------ | ------ |
-| left | [DavStatus](davstatus.md) |
-| right | [DavStatus](davstatus.md) |
+| left | [DavStatus](davstatus) |
+| right | [DavStatus](davstatus) |
 
 **Returns:** `boolean`
 true if two objects are equal.
@@ -414,7 +414,7 @@ ___
 
 ### `<Static>` Unequality
 
-▸ **Unequality**(left: *[DavStatus](davstatus.md)*, right: *[DavStatus](davstatus.md)*): `boolean`
+▸ **Unequality**(left: *[DavStatus](davstatus)*, right: *[DavStatus](davstatus)*): `boolean`
 
 *Defined in DavStatus.ts:148*
 
@@ -424,8 +424,8 @@ Unequality operator.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| left | [DavStatus](davstatus.md) |  Left operand. |
-| right | [DavStatus](davstatus.md) |  Right operand. |
+| left | [DavStatus](davstatus) |  Left operand. |
+| right | [DavStatus](davstatus) |  Right operand. |
 
 **Returns:** `boolean`
 @c  true if two objects are not equal.

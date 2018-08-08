@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [IReportHandler](../interfaces/ireporthandler.md)
+[ithit.webdav.server](README) > [IReportHandler](ireporthandler)
 
 # Interface: IReportHandler
 
@@ -13,8 +13,8 @@ Provides point of extension to REPORT requests.
 
 ### Methods
 
-* [AppliesTo](ireporthandler.md#appliesto)
-* [HandleReportAsync](ireporthandler.md#handlereportasync)
+* [AppliesTo](ireporthandler#appliesto)
+* [HandleReportAsync](ireporthandler#handlereportasync)
 
 ---
 
@@ -24,7 +24,7 @@ Provides point of extension to REPORT requests.
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
 *Defined in Extensibility/IReportHandler.ts:21*
 
@@ -34,7 +34,7 @@ Determines whether this report can be executed for an item.
 
 | Param | Type |
 | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |
 
 **Returns:** `boolean`
 true if the report applies to the item.
@@ -44,7 +44,7 @@ ___
 
 ###  HandleReportAsync
 
-▸ **HandleReportAsync**(context: *[DavContextBase](../classes/davcontextbase.md)*, item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*, reportElement: *`string`*): `Promise`<`any`>
+▸ **HandleReportAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, reportElement: *`string`*): `Promise`<`any`>
 
 *Defined in Extensibility/IReportHandler.ts:29*
 
@@ -54,8 +54,8 @@ Generates report response.
 
 | Param | Type |
 | ------ | ------ |
-| context | [DavContextBase](../classes/davcontextbase.md) |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |
+| context | [DavContextBase](davcontextbase) |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |
 | reportElement | `string` |
 
 **Returns:** `Promise`<`any`>

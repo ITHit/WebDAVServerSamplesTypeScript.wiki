@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [IOptionsHandler](../interfaces/ioptionshandler.md)
+[ithit.webdav.server](README) > [IOptionsHandler](ioptionshandler)
 
 # Interface: IOptionsHandler
 
@@ -13,7 +13,7 @@ Provides point of extension to OPTIONS request.
 
 ### Methods
 
-* [AppliesTo](ioptionshandler.md#appliesto)
+* [AppliesTo](ioptionshandler#appliesto)
 
 ---
 
@@ -23,7 +23,7 @@ Provides point of extension to OPTIONS request.
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
 *Defined in Extensibility/IOptionsHandler.ts:23*
 
@@ -33,7 +33,7 @@ The method is called to determine if the option is available for the item and sh
 
 | Param | Type |
 | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |
 
 **Returns:** `boolean`
 true if option token shall be enlisted.

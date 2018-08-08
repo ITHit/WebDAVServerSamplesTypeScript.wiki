@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [DefaultLoggerImpl](../classes/defaultloggerimpl.md)
+[ithit.webdav.server](README) > [DefaultLoggerImpl](defaultloggerimpl)
 
 # Class: DefaultLoggerImpl
 
@@ -10,29 +10,29 @@ Default logger implementation.
 
 ## Implements
 
-* [ILogger](../interfaces/ilogger.md)
+* [ILogger](ilogger)
 
 ## Index
 
 ### Constructors
 
-* [constructor](defaultloggerimpl.md#constructor)
+* [constructor](defaultloggerimpl#constructor)
 
 ### Properties
 
-* [IsDebugEnabled](defaultloggerimpl.md#isdebugenabled)
-* [LogFlags](defaultloggerimpl.md#logflags)
+* [IsDebugEnabled](defaultloggerimpl#isdebugenabled)
+* [LogFlags](defaultloggerimpl#logflags)
 
 ### Accessors
 
-* [FileSize](defaultloggerimpl.md#filesize)
-* [LogFile](defaultloggerimpl.md#logfile)
-* [MaxBackups](defaultloggerimpl.md#maxbackups)
+* [FileSize](defaultloggerimpl#filesize)
+* [LogFile](defaultloggerimpl#logfile)
+* [MaxBackups](defaultloggerimpl#maxbackups)
 
 ### Methods
 
-* [LogDebug](defaultloggerimpl.md#logdebug)
-* [LogError](defaultloggerimpl.md#logerror)
+* [LogDebug](defaultloggerimpl#logdebug)
+* [LogError](defaultloggerimpl#logerror)
 
 ---
 
@@ -42,13 +42,13 @@ Default logger implementation.
 
 ###  constructor
 
-⊕ **new DefaultLoggerImpl**(): [DefaultLoggerImpl](defaultloggerimpl.md)
+⊕ **new DefaultLoggerImpl**(): [DefaultLoggerImpl](defaultloggerimpl)
 
 *Defined in Logger/DefaultLoggerImpl.ts:24*
 
 Initializes new instance.
 
-**Returns:** [DefaultLoggerImpl](defaultloggerimpl.md)
+**Returns:** [DefaultLoggerImpl](defaultloggerimpl)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 **● IsDebugEnabled**: *`boolean`* = false
 
-*Implementation of [ILogger](../interfaces/ilogger.md).[IsDebugEnabled](../interfaces/ilogger.md#isdebugenabled)*
+*Implementation of [ILogger](ilogger).[IsDebugEnabled](ilogger#isdebugenabled)*
 
 *Defined in Logger/DefaultLoggerImpl.ts:17*
 
@@ -71,9 +71,9 @@ ___
 
 ###  LogFlags
 
-**● LogFlags**: *[LogFlagsEnum](../enums/logflagsenum.md)*
+**● LogFlags**: *[LogFlagsEnum](logflagsenum)*
 
-*Implementation of [ILogger](../interfaces/ilogger.md).[LogFlags](../interfaces/ilogger.md#logflags)*
+*Implementation of [ILogger](ilogger).[LogFlags](ilogger#logflags)*
 
 *Defined in Logger/DefaultLoggerImpl.ts:24*
 
@@ -174,7 +174,7 @@ ___
 
 ▸ **LogDebug**(message: *`string`*): `void`
 
-*Implementation of [ILogger](../interfaces/ilogger.md).[LogDebug](../interfaces/ilogger.md#logdebug)*
+*Implementation of [ILogger](ilogger).[LogDebug](ilogger#logdebug)*
 
 *Defined in Logger/DefaultLoggerImpl.ts:37*
 
@@ -195,7 +195,7 @@ ___
 
 ▸ **LogError**(message: *`string`*, exception: *`Exception`*): `void`
 
-*Implementation of [ILogger](../interfaces/ilogger.md).[LogError](../interfaces/ilogger.md#logerror)*
+*Implementation of [ILogger](ilogger).[LogError](ilogger#logerror)*
 
 *Defined in Logger/DefaultLoggerImpl.ts:48*
 

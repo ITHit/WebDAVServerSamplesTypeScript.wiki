@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [DavContextBase](../classes/davcontextbase.md)
+[ithit.webdav.server](README) > [DavContextBase](davcontextbase)
 
 # Class: DavContextBase
 
@@ -62,21 +62,21 @@ class Program
 
 ### Constructors
 
-* [constructor](davcontextbase.md#constructor)
+* [constructor](davcontextbase#constructor)
 
 ### Properties
 
-* [Engine](davcontextbase.md#engine)
-* [Exception](davcontextbase.md#exception)
-* [Request](davcontextbase.md#request)
-* [Response](davcontextbase.md#response)
+* [Engine](davcontextbase#engine)
+* [Exception](davcontextbase#exception)
+* [Request](davcontextbase#request)
+* [Response](davcontextbase#response)
 
 ### Methods
 
-* [BeforeResponseAsync](davcontextbase.md#beforeresponseasync)
-* [EnsureBeforeResponseWasCalledAsync](davcontextbase.md#ensurebeforeresponsewascalledasync)
-* [GetHierarchyItemAsync](davcontextbase.md#gethierarchyitemasync)
-* [LocalizeSatus](davcontextbase.md#localizesatus)
+* [BeforeResponseAsync](davcontextbase#beforeresponseasync)
+* [EnsureBeforeResponseWasCalledAsync](davcontextbase#ensurebeforeresponsewascalledasync)
+* [GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync)
+* [LocalizeSatus](davcontextbase#localizesatus)
 
 ---
 
@@ -86,7 +86,7 @@ class Program
 
 ###  constructor
 
-⊕ **new DavContextBase**(request: *[DavRequest](davrequest.md)*, response: *[DavResponse](davresponse.md)*): [DavContextBase](davcontextbase.md)
+⊕ **new DavContextBase**(request: *[DavRequest](davrequest)*, response: *[DavResponse](davresponse)*): [DavContextBase](davcontextbase)
 
 *Defined in [DavContextBase.ts:88](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavContextBase.ts#L88)*
 
@@ -96,10 +96,10 @@ Initializes a new instance of the WebDAV context. Initializes @see Request and @
 
 | Param | Type |
 | ------ | ------ |
-| request | [DavRequest](davrequest.md) |
-| response | [DavResponse](davresponse.md) |
+| request | [DavRequest](davrequest) |
+| response | [DavResponse](davresponse) |
 
-**Returns:** [DavContextBase](davcontextbase.md)
+**Returns:** [DavContextBase](davcontextbase)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 ###  Engine
 
-**● Engine**: *[DavEngine](davengine.md)*
+**● Engine**: *[DavEngine](davengine)*
 
 *Defined in [DavContextBase.ts:103](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavContextBase.ts#L103)*
 
@@ -134,7 +134,7 @@ ___
 
 ###  Request
 
-**● Request**: *[DavRequest](davrequest.md)*
+**● Request**: *[DavRequest](davrequest)*
 
 *Defined in [DavContextBase.ts:80](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavContextBase.ts#L80)*
 
@@ -146,7 +146,7 @@ ___
 
 ###  Response
 
-**● Response**: *[DavResponse](davresponse.md)*
+**● Response**: *[DavResponse](davresponse)*
 
 *Defined in [DavContextBase.ts:88](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavContextBase.ts#L88)*
 
@@ -215,7 +215,7 @@ ___
 
 ###  LocalizeSatus
 
-▸ **LocalizeSatus**(status: *[DavStatus](davstatus.md)*): [DavStatus](davstatus.md)
+▸ **LocalizeSatus**(status: *[DavStatus](davstatus)*): [DavStatus](davstatus)
 
 *Defined in [DavContextBase.ts:138](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavContextBase.ts#L138)*
 
@@ -225,9 +225,9 @@ May be overriden to localize HTTP status message.
 
 | Param | Type |
 | ------ | ------ |
-| status | [DavStatus](davstatus.md) |
+| status | [DavStatus](davstatus) |
 
-**Returns:** [DavStatus](davstatus.md)
+**Returns:** [DavStatus](davstatus)
 Localized status which will be written to the response.
 
 ___

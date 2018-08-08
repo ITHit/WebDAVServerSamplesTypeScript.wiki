@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Content](../classes/content.md)
+[ithit.webdav.server](README) > [Content](content)
 
 # Class: Content
 
@@ -10,24 +10,24 @@ Base interface for items that have content, like @see IFileAsync.
 
 ## Implements
 
-* [IContent](../interfaces/icontent.md)
+* [IContent](icontent)
 
 ## Index
 
 ### Constructors
 
-* [constructor](content.md#constructor)
+* [constructor](content#constructor)
 
 ### Accessors
 
-* [ContentLength](content.md#contentlength)
-* [ContentType](content.md#contenttype)
-* [Etag](content.md#etag)
+* [ContentLength](content#contentlength)
+* [ContentType](content#contenttype)
+* [Etag](content#etag)
 
 ### Methods
 
-* [Read](content.md#read)
-* [Write](content.md#write)
+* [Read](content#read)
+* [Write](content#write)
 
 ---
 
@@ -37,13 +37,13 @@ Base interface for items that have content, like @see IFileAsync.
 
 ###  constructor
 
-⊕ **new Content**(): [Content](content.md)
+⊕ **new Content**(): [Content](content)
 
 *Defined in [Content.ts:10](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Content.ts#L10)*
 
 Initializes new instance.
 
-**Returns:** [Content](content.md)
+**Returns:** [Content](content)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 ▸ **Read**(output: *`ReadableStream`*, startIndex: *`number`*, count: *`number`*): `Promise`<`any`>
 
-*Implementation of [IContent](../interfaces/icontent.md).[Read](../interfaces/icontent.md#read)*
+*Implementation of [IContent](icontent).[Read](icontent#read)*
 
 *Defined in [Content.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Content.ts#L60)*
 
@@ -128,7 +128,7 @@ ___
 
 ▸ **Write**(content: *`WriteStream`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
-*Implementation of [IContent](../interfaces/icontent.md).[Write](../interfaces/icontent.md#write)*
+*Implementation of [IContent](icontent).[Write](icontent#write)*
 
 *Defined in [Content.ts:110](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Content.ts#L110)*
 

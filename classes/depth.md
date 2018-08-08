@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Depth](../classes/depth.md)
+[ithit.webdav.server](README) > [Depth](depth)
 
 # Class: Depth
 
@@ -10,7 +10,7 @@
 
 ### Properties
 
-* [INFINITY](depth.md#infinity)
+* [INFINITY](depth#infinity)
 
 ---
 

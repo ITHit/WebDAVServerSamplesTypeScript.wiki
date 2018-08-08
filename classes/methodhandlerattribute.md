@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [MethodHandlerAttribute](../classes/methodhandlerattribute.md)
+[ithit.webdav.server](README) > [MethodHandlerAttribute](methodhandlerattribute)
 
 # Class: MethodHandlerAttribute
 
@@ -12,11 +12,11 @@
 
 ### Constructors
 
-* [constructor](methodhandlerattribute.md#constructor)
+* [constructor](methodhandlerattribute#constructor)
 
 ### Properties
 
-* [MethodName](methodhandlerattribute.md#methodname)
+* [MethodName](methodhandlerattribute#methodname)
 
 ---
 
@@ -26,7 +26,7 @@
 
 ###  constructor
 
-⊕ **new MethodHandlerAttribute**(methodName: *`string`*): [MethodHandlerAttribute](methodhandlerattribute.md)
+⊕ **new MethodHandlerAttribute**(methodName: *`string`*): [MethodHandlerAttribute](methodhandlerattribute)
 
 *Defined in Impl/MethodHandlers/MethodHandlerAttribute.ts:6*
 
@@ -36,7 +36,7 @@
 | ------ | ------ |
 | methodName | `string` |
 
-**Returns:** [MethodHandlerAttribute](methodhandlerattribute.md)
+**Returns:** [MethodHandlerAttribute](methodhandlerattribute)
 
 ___
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [DavEngine](../classes/davengine.md)
+[ithit.webdav.server](README) > [DavEngine](davengine)
 
 # Class: DavEngine
 
@@ -50,27 +50,27 @@ class Program
 
 ### Constructors
 
-* [constructor](davengine.md#constructor)
+* [constructor](davengine#constructor)
 
 ### Properties
 
-* [AllowOffice12Versioning](davengine.md#allowoffice12versioning)
-* [AutoPutUnderVersionControl](davengine.md#autoputunderversioncontrol)
-* [CalculateContentLength](davengine.md#calculatecontentlength)
-* [ContentEncoding](davengine.md#contentencoding)
-* [CorsAllowedFor](davengine.md#corsallowedfor)
-* [License](davengine.md#license)
-* [Logger](davengine.md#logger)
-* [OutputXmlFormatting](davengine.md#outputxmlformatting)
-* [UseFullUris](davengine.md#usefulluris)
+* [AllowOffice12Versioning](davengine#allowoffice12versioning)
+* [AutoPutUnderVersionControl](davengine#autoputunderversioncontrol)
+* [CalculateContentLength](davengine#calculatecontentlength)
+* [ContentEncoding](davengine#contentencoding)
+* [CorsAllowedFor](davengine#corsallowedfor)
+* [License](davengine#license)
+* [Logger](davengine#logger)
+* [OutputXmlFormatting](davengine#outputxmlformatting)
+* [UseFullUris](davengine#usefulluris)
 
 ### Methods
 
-* [RegisterMethodHandler](davengine.md#registermethodhandler)
-* [RegisterOptionsHandler](davengine.md#registeroptionshandler)
-* [RegisterPropertyHandler](davengine.md#registerpropertyhandler)
-* [RegisterReportHandler](davengine.md#registerreporthandler)
-* [RunAsync](davengine.md#runasync)
+* [RegisterMethodHandler](davengine#registermethodhandler)
+* [RegisterOptionsHandler](davengine#registeroptionshandler)
+* [RegisterPropertyHandler](davengine#registerpropertyhandler)
+* [RegisterReportHandler](davengine#registerreporthandler)
+* [RunAsync](davengine#runasync)
 
 ---
 
@@ -80,13 +80,13 @@ class Program
 
 ###  constructor
 
-⊕ **new DavEngine**(): [DavEngine](davengine.md)
+⊕ **new DavEngine**(): [DavEngine](davengine)
 
 *Defined in [DavEngine.ts:138](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L138)*
 
 Initializes a new instance of the DavEngine class.
 
-**Returns:** [DavEngine](davengine.md)
+**Returns:** [DavEngine](davengine)
 
 ___
 
@@ -128,13 +128,13 @@ ___
 Indicates if response content length is calculated. Default is true.
 *__value__*: Boolean value indicating if content length will be calculated in @see RunAsync method. Default is true.
 
-*__remarks__*: If this property is set to @b true engine will calculate output content length and set @see DavResponse.ContentLength property before returning from @see RunAsync method. If you would like to send chunked responses you must set this property to false.
+*__remarks__*: If this property is set to true engine will calculate output content length and set @see DavResponse.ContentLength property before returning from @see RunAsync method. If you would like to send chunked responses you must set this property to false.
 
 *__remarks__*: ASP.NET will send chunked responses only to GET verb if HttpContext.Current.Response.BufferOutput = false and request is HTTP 1.1. Responses to all other verbs will not be chunked.
 
-*__remarks__*: To send chunked responses from HttpListener you must set this property to false and set HttpListenerContext.Response.SendChunked = true. If SendChunked=false and CalculateContentLength=false than @b HttpListener will not send any response because the content length will be unknown.
+*__remarks__*: To send chunked responses from HttpListener you must set this property to false and set HttpListenerContext.Response.SendChunked = true. If SendChunked=false and CalculateContentLength=false than HttpListener will not send any response because the content length will be unknown.
 
-*__remarks__*: Responses must not include both @b Content-Length header and @b Transfer-Encoding: chunked header. If server is sending chunked response client application will not be able to detect content length. Downloading a large file using download manager client will not be able to see the entire content length and evaluate time required for download.
+*__remarks__*: Responses must not include both Content-Length header and Transfer-Encoding: chunked header. If server is sending chunked response client application will not be able to detect content length. Downloading a large file using download manager client will not be able to see the entire content length and evaluate time required for download.
 
 ___
 <a id="contentencoding"></a>
@@ -189,7 +189,7 @@ ___
 
 ###  Logger
 
-**● Logger**: *[ILogger](../interfaces/ilogger.md)*
+**● Logger**: *[ILogger](ilogger)*
 
 *Defined in [DavEngine.ts:131](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L131)*
 
@@ -227,7 +227,7 @@ ___
 
 ###  RegisterMethodHandler
 
-▸ **RegisterMethodHandler**(method: *`string`*, handler: *[IMethodHandler](../interfaces/imethodhandler.md)*): [IMethodHandler](../interfaces/imethodhandler.md)
+▸ **RegisterMethodHandler**(method: *`string`*, handler: *[IMethodHandler](imethodhandler)*): [IMethodHandler](imethodhandler)
 
 *Defined in [DavEngine.ts:173](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L173)*
 
@@ -251,9 +251,9 @@ engine.Run(context);
 | Param | Type |
 | ------ | ------ |
 | method | `string` |
-| handler | [IMethodHandler](../interfaces/imethodhandler.md) |
+| handler | [IMethodHandler](imethodhandler) |
 
-**Returns:** [IMethodHandler](../interfaces/imethodhandler.md)
+**Returns:** [IMethodHandler](imethodhandler)
 Original handler if any.
 
 ___
@@ -261,7 +261,7 @@ ___
 
 ###  RegisterOptionsHandler
 
-▸ **RegisterOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](../interfaces/ioptionshandler.md)*): [IOptionsHandler](../interfaces/ioptionshandler.md)
+▸ **RegisterOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ioptionshandler)*): [IOptionsHandler](ioptionshandler)
 
 *Defined in [DavEngine.ts:204](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L204)*
 
@@ -273,9 +273,9 @@ Registers custom options handler.
 | Param | Type |
 | ------ | ------ |
 | name | `string` |
-| handler | [IOptionsHandler](../interfaces/ioptionshandler.md) |
+| handler | [IOptionsHandler](ioptionshandler) |
 
-**Returns:** [IOptionsHandler](../interfaces/ioptionshandler.md)
+**Returns:** [IOptionsHandler](ioptionshandler)
 Original handler if any.
 
 ___
@@ -283,7 +283,7 @@ ___
 
 ###  RegisterPropertyHandler
 
-▸ **RegisterPropertyHandler**(propName: *[PropertyName](propertyname.md)*, handler: *[IPropertyHandler](../interfaces/ipropertyhandler.md)*): [IPropertyHandler](../interfaces/ipropertyhandler.md)
+▸ **RegisterPropertyHandler**(propName: *[PropertyName](propertyname)*, handler: *[IPropertyHandler](ipropertyhandler)*): [IPropertyHandler](ipropertyhandler)
 
 *Defined in [DavEngine.ts:190](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L190)*
 
@@ -294,10 +294,10 @@ Registers custom property handler.
 
 | Param | Type |
 | ------ | ------ |
-| propName | [PropertyName](propertyname.md) |
-| handler | [IPropertyHandler](../interfaces/ipropertyhandler.md) |
+| propName | [PropertyName](propertyname) |
+| handler | [IPropertyHandler](ipropertyhandler) |
 
-**Returns:** [IPropertyHandler](../interfaces/ipropertyhandler.md)
+**Returns:** [IPropertyHandler](ipropertyhandler)
 Original handler if any.
 
 ___
@@ -305,7 +305,7 @@ ___
 
 ###  RegisterReportHandler
 
-▸ **RegisterReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](../interfaces/ireporthandler.md)*): [IReportHandler](../interfaces/ireporthandler.md)
+▸ **RegisterReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ireporthandler)*): [IReportHandler](ireporthandler)
 
 *Defined in [DavEngine.ts:220](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L220)*
 
@@ -318,9 +318,9 @@ Registers custom report handler.
 | ------ | ------ |
 | name | `string` |
 | namespace | `string` |
-| handler | [IReportHandler](../interfaces/ireporthandler.md) |
+| handler | [IReportHandler](ireporthandler) |
 
-**Returns:** [IReportHandler](../interfaces/ireporthandler.md)
+**Returns:** [IReportHandler](ireporthandler)
 Original handler if any.
 
 ___
@@ -328,7 +328,7 @@ ___
 
 ###  RunAsync
 
-▸ **RunAsync**(context: *[DavContextBase](davcontextbase.md)*): `Promise`<`any`>
+▸ **RunAsync**(context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
 
 *Defined in [DavEngine.ts:241](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/DavEngine.ts#L241)*
 
@@ -347,7 +347,7 @@ engine.Run(context);
 
 | Param | Type |
 | ------ | ------ |
-| context | [DavContextBase](davcontextbase.md) |
+| context | [DavContextBase](davcontextbase) |
 
 **Returns:** `Promise`<`any`>
 

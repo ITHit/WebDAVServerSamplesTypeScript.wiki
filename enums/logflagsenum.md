@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [LogFlagsEnum](../enums/logflagsenum.md)
+[ithit.webdav.server](README) > [LogFlagsEnum](logflagsenum)
 
 # Enumeration: LogFlagsEnum
 
@@ -8,8 +8,8 @@ Logging options.
 
 ### Enumeration members
 
-* [LogGetResponseBody](logflagsenum.md#loggetresponsebody)
-* [LogPutRequestBody](logflagsenum.md#logputrequestbody)
+* [LogGetResponseBody](logflagsenum#loggetresponsebody)
+* [LogPutRequestBody](logflagsenum#logputrequestbody)
 
 ---
 

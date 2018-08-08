@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Sharing](../modules/sharing.md)
+[ithit.webdav.server](README) > [Sharing](sharing)
 
 # Module: Sharing
 
@@ -8,8 +8,8 @@ WebDAV constants
 
 ### Classes
 
-* [Constants](../classes/sharing.constants.md)
-* [XmlElements](../classes/sharing.xmlelements.md)
+* [Constants](sharing.constants)
+* [XmlElements](sharing.xmlelements)
 
 ---
 

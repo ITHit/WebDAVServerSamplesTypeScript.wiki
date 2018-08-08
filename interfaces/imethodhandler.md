@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [IMethodHandler](../interfaces/imethodhandler.md)
+[ithit.webdav.server](README) > [IMethodHandler](imethodhandler)
 
 # Interface: IMethodHandler
 
@@ -17,14 +17,14 @@ Represents HTTP method handler.
 
 ### Properties
 
-* [EnableInputDebugLogging](imethodhandler.md#enableinputdebuglogging)
-* [EnableOutputBuffering](imethodhandler.md#enableoutputbuffering)
-* [EnableOutputDebugLogging](imethodhandler.md#enableoutputdebuglogging)
+* [EnableInputDebugLogging](imethodhandler#enableinputdebuglogging)
+* [EnableOutputBuffering](imethodhandler#enableoutputbuffering)
+* [EnableOutputDebugLogging](imethodhandler#enableoutputdebuglogging)
 
 ### Methods
 
-* [AppliesTo](imethodhandler.md#appliesto)
-* [ProcessRequestAsync](imethodhandler.md#processrequestasync)
+* [AppliesTo](imethodhandler#appliesto)
+* [ProcessRequestAsync](imethodhandler#processrequestasync)
 
 ---
 
@@ -73,7 +73,7 @@ ___
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
 *Defined in [Extensibility/IMethodHandler.ts:41](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/IMethodHandler.ts#L41)*
 
@@ -83,7 +83,7 @@ Determines whether this method shall be enlisted in 'supported-method-set' for i
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |  Hierarchy item returned from @see DavContextBaseAsync.GetHierarchyItemAsync or null. |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from @see DavContextBaseAsync.GetHierarchyItemAsync or null. |
 
 **Returns:** `boolean`
 indicating whether this handler implementation can handle request for the item.
@@ -93,7 +93,7 @@ ___
 
 ###  ProcessRequestAsync
 
-▸ **ProcessRequestAsync**(context: *[DavContextBase](../classes/davcontextbase.md)*, item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*): `Promise`<`any`>
+▸ **ProcessRequestAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `Promise`<`any`>
 
 *Defined in [Extensibility/IMethodHandler.ts:34](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/IMethodHandler.ts#L34)*
 
@@ -104,8 +104,8 @@ Enables processing of HTTP Web requests by a custom handler.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| context | [DavContextBase](../classes/davcontextbase.md) |  Instance of your context class derived from @see DavContextBaseAsync class. |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |  Hierarchy item returned from @see DavContextBaseAsync.GetHierarchyItemAsync or null. |
+| context | [DavContextBase](davcontextbase) |  Instance of your context class derived from @see DavContextBaseAsync class. |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from @see DavContextBaseAsync.GetHierarchyItemAsync or null. |
 
 **Returns:** `Promise`<`any`>
 

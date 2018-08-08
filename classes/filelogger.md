@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [FileLogger](../classes/filelogger.md)
+[ithit.webdav.server](README) > [FileLogger](filelogger)
 
 # Class: FileLogger
 
@@ -15,14 +15,14 @@ Provides static methods for writing to a log file.
 
 ### Accessors
 
-* [FileSize](filelogger.md#filesize)
-* [Level](filelogger.md#level)
-* [LogFile](filelogger.md#logfile)
-* [MaxBackups](filelogger.md#maxbackups)
+* [FileSize](filelogger#filesize)
+* [Level](filelogger#level)
+* [LogFile](filelogger#logfile)
+* [MaxBackups](filelogger#maxbackups)
 
 ### Methods
 
-* [WriteMessage](filelogger.md#writemessage)
+* [WriteMessage](filelogger#writemessage)
 
 ---
 
@@ -60,7 +60,7 @@ ___
 
 ### `<Static>` Level
 
-getLevel(): [LogLevel](../enums/loglevel.md)setLevel(value: *[LogLevel](../enums/loglevel.md)*): `void`
+getLevel(): [LogLevel](loglevel)setLevel(value: *[LogLevel](loglevel)*): `void`
 
 *Defined in Logger/FileLogger.ts:60*
 
@@ -69,7 +69,7 @@ Gets and sets how much information is written to log file.
 
 *__remarks__*: Provides the method of limiting amount of logging output. During the development you will usually set @c LogLevel to @see LogLevel.All or @see LogLevel.Debug level, while deploying you can set it to @see LogLevel.Error or @see LogLevel.Fatal .
 
-**Returns:** [LogLevel](../enums/loglevel.md)
+**Returns:** [LogLevel](loglevel)
 
 *Defined in Logger/FileLogger.ts:63*
 
@@ -79,7 +79,7 @@ Gets and sets how much information is written to log file.
 
 | Param | Type |
 | ------ | ------ |
-| value | [LogLevel](../enums/loglevel.md) |
+| value | [LogLevel](loglevel) |
 
 **Returns:** `void`
 
@@ -161,7 +161,7 @@ ___
 
 ### `<Static>` WriteMessage
 
-▸ **WriteMessage**(message: *`string`*, level?: *[LogLevel](../enums/loglevel.md)*): `void`
+▸ **WriteMessage**(message: *`string`*, level?: *[LogLevel](loglevel)*): `void`
 
 *Defined in Logger/FileLogger.ts:104*
 
@@ -179,7 +179,7 @@ FileLogger.WriteMessage("My info message"); // this message will not be written 
 | Param | Type | Default value |
 | ------ | ------ | ------ |
 | message | `string` | - |
-| `Default value` level | [LogLevel](../enums/loglevel.md) |  LogLevel.Info |
+| `Default value` level | [LogLevel](loglevel) |  LogLevel.Info |
 
 **Returns:** `void`
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [IPropertyHandler](../interfaces/ipropertyhandler.md)
+[ithit.webdav.server](README) > [IPropertyHandler](ipropertyhandler)
 
 # Interface: IPropertyHandler
 
@@ -13,14 +13,14 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
 ### Properties
 
-* [IncludeInAllProp](ipropertyhandler.md#includeinallprop)
-* [IsReadonly](ipropertyhandler.md#isreadonly)
+* [IncludeInAllProp](ipropertyhandler#includeinallprop)
+* [IsReadonly](ipropertyhandler#isreadonly)
 
 ### Methods
 
-* [AppliesTo](ipropertyhandler.md#appliesto)
-* [UpdateAsync](ipropertyhandler.md#updateasync)
-* [WriteAsync](ipropertyhandler.md#writeasync)
+* [AppliesTo](ipropertyhandler#appliesto)
+* [UpdateAsync](ipropertyhandler#updateasync)
+* [WriteAsync](ipropertyhandler#writeasync)
 
 ---
 
@@ -55,7 +55,7 @@ ___
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
 *Defined in Extensibility/IPropertyHandler.ts:40*
 
@@ -65,7 +65,7 @@ Determines whether this property can be set/retrieved form an item.
 
 | Param | Type |
 | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |
 
 **Returns:** `boolean`
 true if the property applies to the item.
@@ -75,7 +75,7 @@ ___
 
 ###  UpdateAsync
 
-▸ **UpdateAsync**(context: *[DavContextBase](../classes/davcontextbase.md)*, item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*, value: *`string`*): `Promise`<`any`>
+▸ **UpdateAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, value: *`string`*): `Promise`<`any`>
 
 *Defined in Extensibility/IPropertyHandler.ts:33*
 
@@ -85,8 +85,8 @@ Updates value of property.
 
 | Param | Type |
 | ------ | ------ |
-| context | [DavContextBase](../classes/davcontextbase.md) |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |
+| context | [DavContextBase](davcontextbase) |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |
 | value | `string` |
 
 **Returns:** `Promise`<`any`>
@@ -96,7 +96,7 @@ ___
 
 ###  WriteAsync
 
-▸ **WriteAsync**(writer: *`WriteStream`*, item: *[IHierarchyItemAsync](ihierarchyitemasync.md)*, context: *[DavContextBase](../classes/davcontextbase.md)*): `Promise`<`any`>
+▸ **WriteAsync**(writer: *`WriteStream`*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
 
 *Defined in Extensibility/IPropertyHandler.ts:25*
 
@@ -108,8 +108,8 @@ Writes property value to xml writer.
 | Param | Type |
 | ------ | ------ |
 | writer | `WriteStream` |
-| item | [IHierarchyItemAsync](ihierarchyitemasync.md) |
-| context | [DavContextBase](../classes/davcontextbase.md) |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |
+| context | [DavContextBase](davcontextbase) |
 
 **Returns:** `Promise`<`any`>
 

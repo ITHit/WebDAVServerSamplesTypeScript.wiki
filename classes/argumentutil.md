@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [ArgumentUtil](../classes/argumentutil.md)
+[ithit.webdav.server](README) > [ArgumentUtil](argumentutil)
 
 # Class: ArgumentUtil
 
@@ -12,8 +12,8 @@ Utility to check arguments.
 
 ### Methods
 
-* [CheckArgument](argumentutil.md#checkargument)
-* [CheckArgumentNotNull](argumentutil.md#checkargumentnotnull)
+* [CheckArgument](argumentutil#checkargument)
+* [CheckArgumentNotNull](argumentutil#checkargumentnotnull)
 
 ---
 

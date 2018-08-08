@@ -1,9 +1,11 @@
-[ithit.webdav.server](../README.md) > [LogLevel](../enums/loglevel.md)
+[ithit.webdav.server](README) > [LogLevel](loglevel)
 
 # Enumeration: LogLevel
 
 Type of information being logged.
-*__example__*: ```
+*__example__*: *
+
+```
 FileLogger.LogFile = "C:\WebDAV\WebDAVServerLog.txt"; // C:\WebDAV\ must exist and the application must have enough permission to write and create files in this folder
 FileLogger.Level = LogLevel.Warn;
 FileLogger.WriteMessage("My error message", LogLevel.Error); // this message will be written to the log file
@@ -15,13 +17,13 @@ FileLogger.WriteMessage("My info message"); // this message will not be written 
 
 ### Enumeration members
 
-* [All](loglevel.md#all)
-* [Debug](loglevel.md#debug)
-* [Error](loglevel.md#error)
-* [Fatal](loglevel.md#fatal)
-* [Info](loglevel.md#info)
-* [Off](loglevel.md#off)
-* [Warn](loglevel.md#warn)
+* [All](loglevel#all)
+* [Debug](loglevel#debug)
+* [Error](loglevel#error)
+* [Fatal](loglevel#fatal)
+* [Info](loglevel#info)
+* [Off](loglevel#off)
+* [Warn](loglevel#warn)
 
 ---
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [ILogger](../interfaces/ilogger.md)
+[ithit.webdav.server](README) > [ILogger](ilogger)
 
 # Interface: ILogger
 
@@ -10,19 +10,19 @@ Engine uses this interface to perform logging.
 
 ## Implemented by
 
-* [DefaultLoggerImpl](../classes/defaultloggerimpl.md)
+* [DefaultLoggerImpl](defaultloggerimpl)
 
 ## Index
 
 ### Properties
 
-* [IsDebugEnabled](ilogger.md#isdebugenabled)
-* [LogFlags](ilogger.md#logflags)
+* [IsDebugEnabled](ilogger#isdebugenabled)
+* [LogFlags](ilogger#logflags)
 
 ### Methods
 
-* [LogDebug](ilogger.md#logdebug)
-* [LogError](ilogger.md#logerror)
+* [LogDebug](ilogger#logdebug)
+* [LogError](ilogger#logerror)
 
 ---
 
@@ -43,7 +43,7 @@ ___
 
 ###  LogFlags
 
-**● LogFlags**: *[LogFlagsEnum](../enums/logflagsenum.md)*
+**● LogFlags**: *[LogFlagsEnum](logflagsenum)*
 
 *Defined in ILogger.ts:35*
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [DavResponse](../classes/davresponse.md)
+[ithit.webdav.server](README) > [DavResponse](davresponse)
 
 # Class: DavResponse
 
@@ -13,18 +13,18 @@ Represents HTTP response.
 
 ### Accessors
 
-* [ContentEncoding](davresponse.md#contentencoding)
-* [ContentLength](davresponse.md#contentlength)
-* [ContentType](davresponse.md#contenttype)
-* [IsClientConnected](davresponse.md#isclientconnected)
-* [OutputStream](davresponse.md#outputstream)
-* [StatusCode](davresponse.md#statuscode)
-* [StatusDescription](davresponse.md#statusdescription)
+* [ContentEncoding](davresponse#contentencoding)
+* [ContentLength](davresponse#contentlength)
+* [ContentType](davresponse#contenttype)
+* [IsClientConnected](davresponse#isclientconnected)
+* [OutputStream](davresponse#outputstream)
+* [StatusCode](davresponse#statuscode)
+* [StatusDescription](davresponse#statusdescription)
 
 ### Methods
 
-* [AddHeader](davresponse.md#addheader)
-* [Clear](davresponse.md#clear)
+* [AddHeader](davresponse#addheader)
+* [Clear](davresponse#clear)
 
 ---
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Headers](../classes/headers.md)
+[ithit.webdav.server](README) > [Headers](headers)
 
 # Class: Headers
 
@@ -10,18 +10,18 @@
 
 ### Properties
 
-* [ACCEPT_RANGES](headers.md#accept_ranges)
-* [CACHE_CONTROL](headers.md#cache_control)
-* [IF](headers.md#if)
-* [IF_MATCH](headers.md#if_match)
-* [IF_MODIFIED_SINCE](headers.md#if_modified_since)
-* [IF_NONE_MATCH](headers.md#if_none_match)
-* [IF_RANGE](headers.md#if_range)
-* [IF_UNMODIFIED_SINCE](headers.md#if_unmodified_since)
-* [LOCATION](headers.md#location)
-* [LOCK_TOKEN](headers.md#lock_token)
-* [RANGE](headers.md#range)
-* [TIMEOUT](headers.md#timeout)
+* [ACCEPT_RANGES](headers#accept_ranges)
+* [CACHE_CONTROL](headers#cache_control)
+* [IF](headers#if)
+* [IF_MATCH](headers#if_match)
+* [IF_MODIFIED_SINCE](headers#if_modified_since)
+* [IF_NONE_MATCH](headers#if_none_match)
+* [IF_RANGE](headers#if_range)
+* [IF_UNMODIFIED_SINCE](headers#if_unmodified_since)
+* [LOCATION](headers#location)
+* [LOCK_TOKEN](headers#lock_token)
+* [RANGE](headers#range)
+* [TIMEOUT](headers#timeout)
 
 ---
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [PropertyNames](../classes/propertynames.md)
+[ithit.webdav.server](README) > [PropertyNames](propertynames)
 
 # Class: PropertyNames
 
@@ -12,25 +12,25 @@ WebDAV Live Properties
 
 ### Properties
 
-* [ADDRESSBOOK](propertynames.md#addressbook)
-* [CALENDAR](propertynames.md#calendar)
-* [CREATIONDATE](propertynames.md#creationdate)
-* [DISPLAYNAME](propertynames.md#displayname)
-* [GETCONTENTLENGTH](propertynames.md#getcontentlength)
-* [GETCONTENTTYPE](propertynames.md#getcontenttype)
-* [GETETAG](propertynames.md#getetag)
-* [GETLASTMODIFIED](propertynames.md#getlastmodified)
-* [ISCOLLECTION](propertynames.md#iscollection)
-* [ISFOLDER](propertynames.md#isfolder)
-* [ISHIDDEN](propertynames.md#ishidden)
-* [LOCKDISCOVERY](propertynames.md#lockdiscovery)
-* [QUOTA_AVAILABLE_BYTES](propertynames.md#quota_available_bytes)
-* [QUOTA_USED_BYTES](propertynames.md#quota_used_bytes)
-* [RESOURCETYPE](propertynames.md#resourcetype)
-* [SCHEDULE_INBOX](propertynames.md#schedule_inbox)
-* [SCHEDULE_OUTBOX](propertynames.md#schedule_outbox)
-* [SUPPORTEDLOCK](propertynames.md#supportedlock)
-* [WIN32FILEATTRIBUTES](propertynames.md#win32fileattributes)
+* [ADDRESSBOOK](propertynames#addressbook)
+* [CALENDAR](propertynames#calendar)
+* [CREATIONDATE](propertynames#creationdate)
+* [DISPLAYNAME](propertynames#displayname)
+* [GETCONTENTLENGTH](propertynames#getcontentlength)
+* [GETCONTENTTYPE](propertynames#getcontenttype)
+* [GETETAG](propertynames#getetag)
+* [GETLASTMODIFIED](propertynames#getlastmodified)
+* [ISCOLLECTION](propertynames#iscollection)
+* [ISFOLDER](propertynames#isfolder)
+* [ISHIDDEN](propertynames#ishidden)
+* [LOCKDISCOVERY](propertynames#lockdiscovery)
+* [QUOTA_AVAILABLE_BYTES](propertynames#quota_available_bytes)
+* [QUOTA_USED_BYTES](propertynames#quota_used_bytes)
+* [RESOURCETYPE](propertynames#resourcetype)
+* [SCHEDULE_INBOX](propertynames#schedule_inbox)
+* [SCHEDULE_OUTBOX](propertynames#schedule_outbox)
+* [SUPPORTEDLOCK](propertynames#supportedlock)
+* [WIN32FILEATTRIBUTES](propertynames#win32fileattributes)
 
 ---
 

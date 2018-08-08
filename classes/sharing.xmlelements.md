@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Sharing](../modules/sharing.md) > [XmlElements](../classes/sharing.xmlelements.md)
+[ithit.webdav.server](README) > [Sharing](sharing) > [XmlElements](sharing.xmlelements)
 
 # Class: XmlElements
 
@@ -10,18 +10,18 @@
 
 ### Properties
 
-* [ACCESS](sharing.xmlelements.md#access)
-* [CAN_BE_PUBLISHED](sharing.xmlelements.md#can_be_published)
-* [CAN_BE_SHARED](sharing.xmlelements.md#can_be_shared)
-* [COMMONNAME](sharing.xmlelements.md#commonname)
-* [READ](sharing.xmlelements.md#read)
-* [READWRITE](sharing.xmlelements.md#readwrite)
-* [REMOVE](sharing.xmlelements.md#remove)
-* [SET](sharing.xmlelements.md#set)
-* [SHARED](sharing.xmlelements.md#shared)
-* [SHARED_OWNER](sharing.xmlelements.md#shared_owner)
-* [SUMMARY](sharing.xmlelements.md#summary)
-* [USER](sharing.xmlelements.md#user)
+* [ACCESS](sharing.xmlelements#access)
+* [CAN_BE_PUBLISHED](sharing.xmlelements#can_be_published)
+* [CAN_BE_SHARED](sharing.xmlelements#can_be_shared)
+* [COMMONNAME](sharing.xmlelements#commonname)
+* [READ](sharing.xmlelements#read)
+* [READWRITE](sharing.xmlelements#readwrite)
+* [REMOVE](sharing.xmlelements#remove)
+* [SET](sharing.xmlelements#set)
+* [SHARED](sharing.xmlelements#shared)
+* [SHARED_OWNER](sharing.xmlelements#shared_owner)
+* [SUMMARY](sharing.xmlelements#summary)
+* [USER](sharing.xmlelements#user)
 
 ---
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [IHierarchyItemAsync](../interfaces/ihierarchyitemasync.md)
+[ithit.webdav.server](README) > [IHierarchyItemAsync](ihierarchyitemasync)
 
 # Interface: IHierarchyItemAsync
 
@@ -11,27 +11,27 @@ Represents one item (file, folder) in the WebDAV repository.
 
 **IHierarchyItemAsync**
 
-↳  [IItemCollectionAsync](iitemcollectionasync.md)
+↳  [IItemCollectionAsync](iitemcollectionasync)
 
-↳  [IFileAsync](ifileasync.md)
+↳  [IFileAsync](ifileasync)
 
 ## Index
 
 ### Properties
 
-* [Created](ihierarchyitemasync.md#created)
-* [Modified](ihierarchyitemasync.md#modified)
-* [Name](ihierarchyitemasync.md#name)
-* [Path](ihierarchyitemasync.md#path)
+* [Created](ihierarchyitemasync#created)
+* [Modified](ihierarchyitemasync#modified)
+* [Name](ihierarchyitemasync#name)
+* [Path](ihierarchyitemasync#path)
 
 ### Methods
 
-* [CopyToAsync](ihierarchyitemasync.md#copytoasync)
-* [DeleteAsync](ihierarchyitemasync.md#deleteasync)
-* [GetPropertiesAsync](ihierarchyitemasync.md#getpropertiesasync)
-* [GetPropertyNamesAsync](ihierarchyitemasync.md#getpropertynamesasync)
-* [MoveToAsync](ihierarchyitemasync.md#movetoasync)
-* [UpdatePropertiesAsync](ihierarchyitemasync.md#updatepropertiesasync)
+* [CopyToAsync](ihierarchyitemasync#copytoasync)
+* [DeleteAsync](ihierarchyitemasync#deleteasync)
+* [GetPropertiesAsync](ihierarchyitemasync#getpropertiesasync)
+* [GetPropertyNamesAsync](ihierarchyitemasync#getpropertynamesasync)
+* [MoveToAsync](ihierarchyitemasync#movetoasync)
+* [UpdatePropertiesAsync](ihierarchyitemasync#updatepropertiesasync)
 
 ---
 
@@ -101,7 +101,7 @@ ___
 
 ###  CopyToAsync
 
-▸ **CopyToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync.md)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **CopyToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
 
 *Defined in IHierarchyItem.ts:59*
 
@@ -126,7 +126,7 @@ Creates a copy of this item with a new name in the destination folder.
 
 | Param | Type |
 | ------ | ------ |
-| destFolder | [IItemCollectionAsync](iitemcollectionasync.md) |
+| destFolder | [IItemCollectionAsync](iitemcollectionasync) |
 | destName | `string` |
 | deep | `boolean` |
 | multistatus | `Error` |
@@ -168,7 +168,7 @@ ___
 
 ###  GetPropertiesAsync
 
-▸ **GetPropertiesAsync**(props: *`Array`<[PropertyName](../classes/propertyname.md)>*, allprop: *`boolean`*): `Promise`<[PropertyValue](../classes/propertyvalue.md)>
+▸ **GetPropertiesAsync**(props: *`Array`<[PropertyName](propertyname)>*, allprop: *`boolean`*): `Promise`<[PropertyValue](propertyvalue)>
 
 *Defined in IHierarchyItem.ts:107*
 
@@ -181,10 +181,10 @@ Gets values of all properties or selected properties for this item.
 
 | Param | Type |
 | ------ | ------ |
-| props | `Array`<[PropertyName](../classes/propertyname.md)> |
+| props | `Array`<[PropertyName](propertyname)> |
 | allprop | `boolean` |
 
-**Returns:** `Promise`<[PropertyValue](../classes/propertyvalue.md)>
+**Returns:** `Promise`<[PropertyValue](propertyvalue)>
 Enumerable with property values.
 
 ___
@@ -192,14 +192,14 @@ ___
 
 ###  GetPropertyNamesAsync
 
-▸ **GetPropertyNamesAsync**(): `Promise`<[PropertyName](../classes/propertyname.md)>
+▸ **GetPropertyNamesAsync**(): `Promise`<[PropertyName](propertyname)>
 
 *Defined in IHierarchyItem.ts:115*
 
 Gets names of all properties for this item.
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
-**Returns:** `Promise`<[PropertyName](../classes/propertyname.md)>
+**Returns:** `Promise`<[PropertyName](propertyname)>
 Enumerable with available property names.
 
 ___
@@ -207,7 +207,7 @@ ___
 
 ###  MoveToAsync
 
-▸ **MoveToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync.md)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **MoveToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
 
 *Defined in IHierarchyItem.ts:79*
 
@@ -230,7 +230,7 @@ Moves this item to the destination folder under a new name.
 
 | Param | Type |
 | ------ | ------ |
-| destFolder | [IItemCollectionAsync](iitemcollectionasync.md) |
+| destFolder | [IItemCollectionAsync](iitemcollectionasync) |
 | destName | `string` |
 | multistatus | `Error` |
 
@@ -241,7 +241,7 @@ ___
 
 ###  UpdatePropertiesAsync
 
-▸ **UpdatePropertiesAsync**(setProps: *`Array`<[PropertyValue](../classes/propertyvalue.md)>*, delProps: *`Array`<[PropertyName](../classes/propertyname.md)>*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **UpdatePropertiesAsync**(setProps: *`Array`<[PropertyValue](propertyvalue)>*, delProps: *`Array`<[PropertyName](propertyname)>*, multistatus: *`Error`*): `Promise`<`any`>
 
 *Defined in IHierarchyItem.ts:153*
 
@@ -275,8 +275,8 @@ Adds, modifies and removes properties for this item.
 
 | Param | Type |
 | ------ | ------ |
-| setProps | `Array`<[PropertyValue](../classes/propertyvalue.md)> |
-| delProps | `Array`<[PropertyName](../classes/propertyname.md)> |
+| setProps | `Array`<[PropertyValue](propertyvalue)> |
+| delProps | `Array`<[PropertyName](propertyname)> |
 | multistatus | `Error` |
 
 **Returns:** `Promise`<`any`>

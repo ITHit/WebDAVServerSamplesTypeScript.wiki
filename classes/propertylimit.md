@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [PropertyLimit](../classes/propertylimit.md)
+[ithit.webdav.server](README) > [PropertyLimit](propertylimit)
 
 # Class: PropertyLimit
 
@@ -12,8 +12,8 @@ WebDAV Limit Properties
 
 ### Properties
 
-* [NRESULTS](propertylimit.md#nresults)
-* [OFFSET](propertylimit.md#offset)
+* [NRESULTS](propertylimit#nresults)
+* [OFFSET](propertylimit#offset)
 
 ---
 

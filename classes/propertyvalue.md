@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [PropertyValue](../classes/propertyvalue.md)
+[ithit.webdav.server](README) > [PropertyValue](propertyvalue)
 
 # Class: PropertyValue
 
@@ -12,12 +12,12 @@ Describes one property associated with hierarchy item object.
 
 ### Constructors
 
-* [constructor](propertyvalue.md#constructor)
+* [constructor](propertyvalue#constructor)
 
 ### Accessors
 
-* [QualifiedName](propertyvalue.md#qualifiedname)
-* [Value](propertyvalue.md#value)
+* [QualifiedName](propertyvalue#qualifiedname)
+* [Value](propertyvalue#value)
 
 ---
 
@@ -27,7 +27,7 @@ Describes one property associated with hierarchy item object.
 
 ###  constructor
 
-⊕ **new PropertyValue**(name?: *[PropertyName](propertyname.md)*, value?: * `undefined` &#124; `string`*): [PropertyValue](propertyvalue.md)
+⊕ **new PropertyValue**(name?: *[PropertyName](propertyname)*, value?: * `undefined` &#124; `string`*): [PropertyValue](propertyvalue)
 
 *Defined in [PropertyValue.ts:18](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L18)*
 
@@ -37,10 +37,10 @@ Initializes new instance.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| `Optional` name | [PropertyName](propertyname.md) |  Property name. |
+| `Optional` name | [PropertyName](propertyname) |  Property name. |
 | `Optional` value |  `undefined` &#124; `string`|  Property value. |
 
-**Returns:** [PropertyValue](propertyvalue.md)
+**Returns:** [PropertyValue](propertyvalue)
 
 ___
 
@@ -50,11 +50,11 @@ ___
 
 ###  QualifiedName
 
-getQualifiedName(): [PropertyName](propertyname.md)setQualifiedName(value: *[PropertyName](propertyname.md)*): `void`
+getQualifiedName(): [PropertyName](propertyname)setQualifiedName(value: *[PropertyName](propertyname)*): `void`
 
 *Defined in [PropertyValue.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L37)*
 
-**Returns:** [PropertyName](propertyname.md)
+**Returns:** [PropertyName](propertyname)
 
 *Defined in [PropertyValue.ts:40](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L40)*
 
@@ -62,7 +62,7 @@ getQualifiedName(): [PropertyName](propertyname.md)setQualifiedName(value: *[Pro
 
 | Param | Type |
 | ------ | ------ |
-| value | [PropertyName](propertyname.md) |
+| value | [PropertyName](propertyname) |
 
 **Returns:** `void`
 

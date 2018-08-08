@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [IContent](../interfaces/icontent.md)
+[ithit.webdav.server](README) > [IContent](icontent)
 
 # Interface: IContent
 
@@ -8,24 +8,24 @@ Base interface for items that have content, like @see IFileAsync.
 
 **IContent**
 
-↳  [IFileAsync](ifileasync.md)
+↳  [IFileAsync](ifileasync)
 
 ## Implemented by
 
-* [Content](../classes/content.md)
+* [Content](content)
 
 ## Index
 
 ### Properties
 
-* [ContentLength](icontent.md#contentlength)
-* [ContentType](icontent.md#contenttype)
-* [Etag](icontent.md#etag)
+* [ContentLength](icontent#contentlength)
+* [ContentType](icontent#contenttype)
+* [Etag](icontent#etag)
 
 ### Methods
 
-* [Read](icontent.md#read)
-* [Write](icontent.md#write)
+* [Read](icontent#read)
+* [Write](icontent#write)
 
 ---
 

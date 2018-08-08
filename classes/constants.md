@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Constants](../classes/constants.md)
+[ithit.webdav.server](README) > [Constants](constants)
 
 # Class: Constants
 
@@ -12,11 +12,11 @@ WebDAV constants
 
 ### Properties
 
-* [CalDAV](constants.md#caldav)
-* [CardDAV](constants.md#carddav)
-* [DAV](constants.md#dav)
-* [OPAQUE_SCHEME](constants.md#opaque_scheme)
-* [Z](constants.md#z)
+* [CalDAV](constants#caldav)
+* [CardDAV](constants#carddav)
+* [DAV](constants#dav)
+* [OPAQUE_SCHEME](constants#opaque_scheme)
+* [Z](constants#z)
 
 ---
 

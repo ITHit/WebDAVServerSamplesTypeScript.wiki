@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [Sharing](../modules/sharing.md) > [Constants](../classes/sharing.constants.md)
+[ithit.webdav.server](README) > [Sharing](sharing) > [Constants](sharing.constants)
 
 # Class: Constants
 
@@ -10,7 +10,7 @@
 
 ### Properties
 
-* [CalendarServer](sharing.constants.md#calendarserver)
+* [CalendarServer](sharing.constants#calendarserver)
 
 ---
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [DavRequest](../classes/davrequest.md)
+[ithit.webdav.server](README) > [DavRequest](davrequest)
 
 # Class: DavRequest
 
@@ -19,17 +19,17 @@ Represents an incoming HTTP request.
 
 ### Accessors
 
-* [ApplicationPath](davrequest.md#applicationpath)
-* [ClientLockTokens](davrequest.md#clientlocktokens)
-* [ContentEncoding](davrequest.md#contentencoding)
-* [ContentLength](davrequest.md#contentlength)
-* [ContentType](davrequest.md#contenttype)
-* [Headers](davrequest.md#headers)
-* [HttpMethod](davrequest.md#httpmethod)
-* [InputStream](davrequest.md#inputstream)
-* [RawUrl](davrequest.md#rawurl)
-* [UrlPrefix](davrequest.md#urlprefix)
-* [UserAgent](davrequest.md#useragent)
+* [ApplicationPath](davrequest#applicationpath)
+* [ClientLockTokens](davrequest#clientlocktokens)
+* [ContentEncoding](davrequest#contentencoding)
+* [ContentLength](davrequest#contentlength)
+* [ContentType](davrequest#contenttype)
+* [Headers](davrequest#headers)
+* [HttpMethod](davrequest#httpmethod)
+* [InputStream](davrequest#inputstream)
+* [RawUrl](davrequest#rawurl)
+* [UrlPrefix](davrequest#urlprefix)
+* [UserAgent](davrequest#useragent)
 
 ---
 

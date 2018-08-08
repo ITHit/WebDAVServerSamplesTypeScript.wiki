@@ -1,4 +1,4 @@
-[ithit.webdav.server](../README.md) > [PropertyName](../classes/propertyname.md)
+[ithit.webdav.server](README) > [PropertyName](propertyname)
 
 # Class: PropertyName
 
@@ -10,61 +10,61 @@ Describes property name.
 
 ## Implements
 
-* `IEquatable`<[PropertyName](propertyname.md)>
+* `IEquatable`<[PropertyName](propertyname)>
 
 ## Index
 
 ### Constructors
 
-* [constructor](propertyname.md#constructor)
+* [constructor](propertyname#constructor)
 
 ### Properties
 
-* [Name](propertyname.md#name)
-* [Namespace](propertyname.md#namespace)
-* [AUTO_VERSION](propertyname.md#auto_version)
-* [CREATOR_DISPLAYNAME](propertyname.md#creator_displayname)
-* [CURRENT_USER_PRINCIPAL](propertyname.md#current_user_principal)
-* [CURRENT_USER_PRIVILEGE_SET](propertyname.md#current_user_privilege_set)
-* [DISPLAYNAME](propertyname.md#displayname)
-* [GETCONTENTLANGUAGE](propertyname.md#getcontentlanguage)
-* [GETCONTENTLENGTH](propertyname.md#getcontentlength)
-* [GETCONTENTTYPE](propertyname.md#getcontenttype)
-* [GETCTAG](propertyname.md#getctag)
-* [GETLASTMODIFIED](propertyname.md#getlastmodified)
-* [GROUP](propertyname.md#group)
-* [GROUP_MEMBERSHIP](propertyname.md#group_membership)
-* [GROUP_MEMBER_SET](propertyname.md#group_member_set)
-* [INHERITED_ACL_SET](propertyname.md#inherited_acl_set)
-* [LOCKDISCOVERY](propertyname.md#lockdiscovery)
-* [OWNER](propertyname.md#owner)
-* [PRINCIPAL_COLLECTION_SET](propertyname.md#principal_collection_set)
-* [PRINCIPAL_URL](propertyname.md#principal_url)
-* [QUOTA_AVAILABLE_BYTES](propertyname.md#quota_available_bytes)
-* [QUOTA_USED_BYTES](propertyname.md#quota_used_bytes)
-* [RESOURCE_TYPE](propertyname.md#resource_type)
-* [SUPPORTED_LOCK](propertyname.md#supported_lock)
-* [SUPPORTED_PRIVILEDGE_SET](propertyname.md#supported_priviledge_set)
-* [SUPPORTED_PRIVILEGE_SET](propertyname.md#supported_privilege_set)
-* [VERSION_HISTORY](propertyname.md#version_history)
-* [nsCalDav](propertyname.md#nscaldav)
-* [nsCalendarServer](propertyname.md#nscalendarserver)
-* [nsCardDav](propertyname.md#nscarddav)
-* [nsDav](propertyname.md#nsdav)
-* [readonlyACL](propertyname.md#readonlyacl)
-* [readonlyACL_RESTRICTIONS](propertyname.md#readonlyacl_restrictions)
-* [readonlyALTERNATE_URI_SET](propertyname.md#readonlyalternate_uri_set)
-* [readonlyCOMMENT](propertyname.md#readonlycomment)
-* [readonlyCREATIONDATE](propertyname.md#readonlycreationdate)
-* [readonlyGETETAG](propertyname.md#readonlygetetag)
-* [readonlyVERSION_NAME](propertyname.md#readonlyversion_name)
+* [Name](propertyname#name)
+* [Namespace](propertyname#namespace)
+* [ACL](propertyname#acl)
+* [ACL_RESTRICTIONS](propertyname#acl_restrictions)
+* [ALTERNATE_URI_SET](propertyname#alternate_uri_set)
+* [AUTO_VERSION](propertyname#auto_version)
+* [COMMENT](propertyname#comment)
+* [CREATIONDATE](propertyname#creationdate)
+* [CREATOR_DISPLAYNAME](propertyname#creator_displayname)
+* [CURRENT_USER_PRINCIPAL](propertyname#current_user_principal)
+* [CURRENT_USER_PRIVILEGE_SET](propertyname#current_user_privilege_set)
+* [DISPLAYNAME](propertyname#displayname)
+* [GETCONTENTLANGUAGE](propertyname#getcontentlanguage)
+* [GETCONTENTLENGTH](propertyname#getcontentlength)
+* [GETCONTENTTYPE](propertyname#getcontenttype)
+* [GETCTAG](propertyname#getctag)
+* [GETETAG](propertyname#getetag)
+* [GETLASTMODIFIED](propertyname#getlastmodified)
+* [GROUP](propertyname#group)
+* [GROUP_MEMBERSHIP](propertyname#group_membership)
+* [GROUP_MEMBER_SET](propertyname#group_member_set)
+* [INHERITED_ACL_SET](propertyname#inherited_acl_set)
+* [LOCKDISCOVERY](propertyname#lockdiscovery)
+* [OWNER](propertyname#owner)
+* [PRINCIPAL_COLLECTION_SET](propertyname#principal_collection_set)
+* [PRINCIPAL_URL](propertyname#principal_url)
+* [QUOTA_AVAILABLE_BYTES](propertyname#quota_available_bytes)
+* [QUOTA_USED_BYTES](propertyname#quota_used_bytes)
+* [RESOURCE_TYPE](propertyname#resource_type)
+* [SUPPORTED_LOCK](propertyname#supported_lock)
+* [SUPPORTED_PRIVILEDGE_SET](propertyname#supported_priviledge_set)
+* [SUPPORTED_PRIVILEGE_SET](propertyname#supported_privilege_set)
+* [VERSION_HISTORY](propertyname#version_history)
+* [VERSION_NAME](propertyname#version_name)
+* [nsCalDav](propertyname#nscaldav)
+* [nsCalendarServer](propertyname#nscalendarserver)
+* [nsCardDav](propertyname#nscarddav)
+* [nsDav](propertyname#nsdav)
 
 ### Methods
 
-* [GetHashCode](propertyname.md#gethashcode)
-* [ToString](propertyname.md#tostring)
-* [equals](propertyname.md#equals)
-* [Operator](propertyname.md#operator)
+* [GetHashCode](propertyname#gethashcode)
+* [ToString](propertyname#tostring)
+* [equals](propertyname#equals)
+* [Operator](propertyname#operator)
 
 ---
 
@@ -74,7 +74,7 @@ Describes property name.
 
 ###  constructor
 
-⊕ **new PropertyName**(name?: * `undefined` &#124; `string`*, propNamespace?: * `undefined` &#124; `string`*): [PropertyName](propertyname.md)
+⊕ **new PropertyName**(name?: * `undefined` &#124; `string`*, propNamespace?: * `undefined` &#124; `string`*): [PropertyName](propertyname)
 
 *Defined in PropertyName.ts:208*
 
@@ -87,7 +87,7 @@ Initializes new instance.
 | `Optional` name |  `undefined` &#124; `string`|
 | `Optional` propNamespace |  `undefined` &#124; `string`|
 
-**Returns:** [PropertyName](propertyname.md)
+**Returns:** [PropertyName](propertyname)
 
 ___
 
@@ -115,22 +115,77 @@ ___
 Property namespace.
 
 ___
+<a id="acl"></a>
+
+### `<Static>` ACL
+
+**● ACL**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:27*
+
+Refers to @see IAclHierarchyItemAsync.GetAclAsync @see IAclHierarchyItemAsync.SetAclAsync .
+
+___
+<a id="acl_restrictions"></a>
+
+### `<Static>` ACL_RESTRICTIONS
+
+**● ACL_RESTRICTIONS**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:32*
+
+Refers to @see IAclHierarchyItemAsync.GetAclRestrictionsAsync .
+
+___
+<a id="alternate_uri_set"></a>
+
+### `<Static>` ALTERNATE_URI_SET
+
+**● ALTERNATE_URI_SET**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:35*
+
+Is not supported.
+
+___
 <a id="auto_version"></a>
 
 ### `<Static>` AUTO_VERSION
 
-**● AUTO_VERSION**: *[PropertyName](propertyname.md)*
+**● AUTO_VERSION**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:165*
 
 Refers to @see IVersionableItemAsync.GetAutoVersionAsync
 
 ___
+<a id="comment"></a>
+
+### `<Static>` COMMENT
+
+**● COMMENT**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:45*
+
+Refers to @see IDeltaVItemAsync.GetCommentAsync .
+
+___
+<a id="creationdate"></a>
+
+### `<Static>` CREATIONDATE
+
+**● CREATIONDATE**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:50*
+
+Refers to @see IHierarchyItemAsync.Created .
+
+___
 <a id="creator_displayname"></a>
 
 ### `<Static>` CREATOR_DISPLAYNAME
 
-**● CREATOR_DISPLAYNAME**: *[PropertyName](propertyname.md)*
+**● CREATOR_DISPLAYNAME**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:55*
 
@@ -141,7 +196,7 @@ ___
 
 ### `<Static>` CURRENT_USER_PRINCIPAL
 
-**● CURRENT_USER_PRINCIPAL**: *[PropertyName](propertyname.md)*
+**● CURRENT_USER_PRINCIPAL**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:198*
 
@@ -152,7 +207,7 @@ ___
 
 ### `<Static>` CURRENT_USER_PRIVILEGE_SET
 
-**● CURRENT_USER_PRIVILEGE_SET**: *[PropertyName](propertyname.md)*
+**● CURRENT_USER_PRIVILEGE_SET**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:60*
 
@@ -163,7 +218,7 @@ ___
 
 ### `<Static>` DISPLAYNAME
 
-**● DISPLAYNAME**: *[PropertyName](propertyname.md)*
+**● DISPLAYNAME**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:63*
 
@@ -174,7 +229,7 @@ ___
 
 ### `<Static>` GETCONTENTLANGUAGE
 
-**● GETCONTENTLANGUAGE**: *[PropertyName](propertyname.md)*
+**● GETCONTENTLANGUAGE**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:66*
 
@@ -185,7 +240,7 @@ ___
 
 ### `<Static>` GETCONTENTLENGTH
 
-**● GETCONTENTLENGTH**: *[PropertyName](propertyname.md)*
+**● GETCONTENTLENGTH**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:71*
 
@@ -196,7 +251,7 @@ ___
 
 ### `<Static>` GETCONTENTTYPE
 
-**● GETCONTENTTYPE**: *[PropertyName](propertyname.md)*
+**● GETCONTENTTYPE**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:76*
 
@@ -207,16 +262,27 @@ ___
 
 ### `<Static>` GETCTAG
 
-**● GETCTAG**: *[PropertyName](propertyname.md)*
+**● GETCTAG**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:146*
+
+___
+<a id="getetag"></a>
+
+### `<Static>` GETETAG
+
+**● GETETAG**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:40*
+
+Refers to @see IContentAsync.Etag .
 
 ___
 <a id="getlastmodified"></a>
 
 ### `<Static>` GETLASTMODIFIED
 
-**● GETLASTMODIFIED**: *[PropertyName](propertyname.md)*
+**● GETLASTMODIFIED**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:81*
 
@@ -227,7 +293,7 @@ ___
 
 ### `<Static>` GROUP
 
-**● GROUP**: *[PropertyName](propertyname.md)*
+**● GROUP**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:86*
 
@@ -238,7 +304,7 @@ ___
 
 ### `<Static>` GROUP_MEMBERSHIP
 
-**● GROUP_MEMBERSHIP**: *[PropertyName](propertyname.md)*
+**● GROUP_MEMBERSHIP**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:96*
 
@@ -249,7 +315,7 @@ ___
 
 ### `<Static>` GROUP_MEMBER_SET
 
-**● GROUP_MEMBER_SET**: *[PropertyName](propertyname.md)*
+**● GROUP_MEMBER_SET**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:91*
 
@@ -260,7 +326,7 @@ ___
 
 ### `<Static>` INHERITED_ACL_SET
 
-**● INHERITED_ACL_SET**: *[PropertyName](propertyname.md)*
+**● INHERITED_ACL_SET**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:101*
 
@@ -271,7 +337,7 @@ ___
 
 ### `<Static>` LOCKDISCOVERY
 
-**● LOCKDISCOVERY**: *[PropertyName](propertyname.md)*
+**● LOCKDISCOVERY**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:106*
 
@@ -282,7 +348,7 @@ ___
 
 ### `<Static>` OWNER
 
-**● OWNER**: *[PropertyName](propertyname.md)*
+**● OWNER**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:111*
 
@@ -293,7 +359,7 @@ ___
 
 ### `<Static>` PRINCIPAL_COLLECTION_SET
 
-**● PRINCIPAL_COLLECTION_SET**: *[PropertyName](propertyname.md)*
+**● PRINCIPAL_COLLECTION_SET**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:116*
 
@@ -304,7 +370,7 @@ ___
 
 ### `<Static>` PRINCIPAL_URL
 
-**● PRINCIPAL_URL**: *[PropertyName](propertyname.md)*
+**● PRINCIPAL_URL**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:121*
 
@@ -315,7 +381,7 @@ ___
 
 ### `<Static>` QUOTA_AVAILABLE_BYTES
 
-**● QUOTA_AVAILABLE_BYTES**: *[PropertyName](propertyname.md)*
+**● QUOTA_AVAILABLE_BYTES**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:208*
 
@@ -326,7 +392,7 @@ ___
 
 ### `<Static>` QUOTA_USED_BYTES
 
-**● QUOTA_USED_BYTES**: *[PropertyName](propertyname.md)*
+**● QUOTA_USED_BYTES**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:203*
 
@@ -337,7 +403,7 @@ ___
 
 ### `<Static>` RESOURCE_TYPE
 
-**● RESOURCE_TYPE**: *[PropertyName](propertyname.md)* =  new PropertyName(WebdavConstants.PropertyNames.RESOURCETYPE, PropertyName.nsDav)
+**● RESOURCE_TYPE**: *[PropertyName](propertyname)* =  new PropertyName(WebdavConstants.PropertyNames.RESOURCETYPE, PropertyName.nsDav)
 
 *Defined in PropertyName.ts:16*
 
@@ -346,7 +412,7 @@ ___
 
 ### `<Static>` SUPPORTED_LOCK
 
-**● SUPPORTED_LOCK**: *[PropertyName](propertyname.md)* =  new PropertyName(WebdavConstants.PropertyNames.SUPPORTEDLOCK, PropertyName.nsDav)
+**● SUPPORTED_LOCK**: *[PropertyName](propertyname)* =  new PropertyName(WebdavConstants.PropertyNames.SUPPORTEDLOCK, PropertyName.nsDav)
 
 *Defined in PropertyName.ts:17*
 
@@ -355,7 +421,7 @@ ___
 
 ### `<Static>` SUPPORTED_PRIVILEDGE_SET
 
-**● SUPPORTED_PRIVILEDGE_SET**: *[PropertyName](propertyname.md)*
+**● SUPPORTED_PRIVILEDGE_SET**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:126*
 
@@ -366,7 +432,7 @@ ___
 
 ### `<Static>` SUPPORTED_PRIVILEGE_SET
 
-**● SUPPORTED_PRIVILEGE_SET**: *[PropertyName](propertyname.md)*
+**● SUPPORTED_PRIVILEGE_SET**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:193*
 
@@ -377,11 +443,22 @@ ___
 
 ### `<Static>` VERSION_HISTORY
 
-**● VERSION_HISTORY**: *[PropertyName](propertyname.md)*
+**● VERSION_HISTORY**: *[PropertyName](propertyname)*
 
 *Defined in PropertyName.ts:188*
 
 Refers to @see IVersionableItemAsync.VersionHistory
+
+___
+<a id="version_name"></a>
+
+### `<Static>` VERSION_NAME
+
+**● VERSION_NAME**: *[PropertyName](propertyname)*
+
+*Defined in PropertyName.ts:22*
+
+Refers to @see IVersionAsync.VersionName .
 
 ___
 <a id="nscaldav"></a>
@@ -418,83 +495,6 @@ ___
 **● nsDav**: *`string`* =  WebdavConstants.Constants.DAV
 
 *Defined in PropertyName.ts:12*
-
-___
-<a id="readonlyacl"></a>
-
-### `<Static>` readonlyACL
-
-**● readonlyACL**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:27*
-
-Refers to @see IAclHierarchyItemAsync.GetAclAsync @see IAclHierarchyItemAsync.SetAclAsync .
-
-___
-<a id="readonlyacl_restrictions"></a>
-
-### `<Static>` readonlyACL_RESTRICTIONS
-
-**● readonlyACL_RESTRICTIONS**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:32*
-
-Refers to @see IAclHierarchyItemAsync.GetAclRestrictionsAsync .
-
-___
-<a id="readonlyalternate_uri_set"></a>
-
-### `<Static>` readonlyALTERNATE_URI_SET
-
-**● readonlyALTERNATE_URI_SET**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:35*
-
-Is not supported.
-
-___
-<a id="readonlycomment"></a>
-
-### `<Static>` readonlyCOMMENT
-
-**● readonlyCOMMENT**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:45*
-
-Refers to @see IDeltaVItemAsync.GetCommentAsync .
-
-___
-<a id="readonlycreationdate"></a>
-
-### `<Static>` readonlyCREATIONDATE
-
-**● readonlyCREATIONDATE**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:50*
-
-Refers to @see IHierarchyItemAsync.Created .
-
-___
-<a id="readonlygetetag"></a>
-
-### `<Static>` readonlyGETETAG
-
-**● readonlyGETETAG**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:40*
-
-Refers to @see IContentAsync.Etag .
-
-___
-<a id="readonlyversion_name"></a>
-
-### `<Static>` readonlyVERSION_NAME
-
-**● readonlyVERSION_NAME**: *[PropertyName](propertyname.md)*
-
-*Defined in PropertyName.ts:22*
-
-Refers to @see IVersionAsync.VersionName .
 
 ___
 
@@ -552,7 +552,7 @@ ___
 
 ### `<Static>` Operator
 
-▸ **Operator**(name1: *[PropertyName](propertyname.md)*, name2: *[PropertyName](propertyname.md)*): `boolean`
+▸ **Operator**(name1: *[PropertyName](propertyname)*, name2: *[PropertyName](propertyname)*): `boolean`
 
 *Defined in PropertyName.ts:240*
 
@@ -562,8 +562,8 @@ Unequality operator.
 
 | Param | Type |
 | ------ | ------ |
-| name1 | [PropertyName](propertyname.md) |
-| name2 | [PropertyName](propertyname.md) |
+| name1 | [PropertyName](propertyname) |
+| name2 | [PropertyName](propertyname) |
 
 **Returns:** `boolean`
 true if property names are not equal.
