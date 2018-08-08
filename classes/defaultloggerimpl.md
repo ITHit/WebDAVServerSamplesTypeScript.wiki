@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [DefaultLoggerImpl](defaultloggerimpl)
+[ithit.webdav.server](../wiki) > [DefaultLoggerImpl](defaultloggerimpl)
 
 # Class: DefaultLoggerImpl
 

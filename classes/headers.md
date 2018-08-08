@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [Headers](headers)
+[ithit.webdav.server](../wiki) > [Headers](headers)
 
 # Class: Headers
 

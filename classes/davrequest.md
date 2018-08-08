@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [DavRequest](davrequest)
+[ithit.webdav.server](../wiki) > [DavRequest](davrequest)
 
 # Class: DavRequest
 

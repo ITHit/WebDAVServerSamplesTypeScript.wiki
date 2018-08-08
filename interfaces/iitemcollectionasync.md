@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [IItemCollectionAsync](iitemcollectionasync)
+[ithit.webdav.server](../wiki) > [IItemCollectionAsync](iitemcollectionasync)
 
 # Interface: IItemCollectionAsync
 

@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [Constants](constants)
+[ithit.webdav.server](../wiki) > [Constants](constants)
 
 # Class: Constants
 

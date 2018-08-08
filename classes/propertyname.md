@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [PropertyName](propertyname)
+[ithit.webdav.server](../wiki) > [PropertyName](propertyname)
 
 # Class: PropertyName
 

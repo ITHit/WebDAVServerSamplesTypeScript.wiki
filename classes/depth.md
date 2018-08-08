@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [Depth](depth)
+[ithit.webdav.server](../wiki) > [Depth](depth)
 
 # Class: Depth
 

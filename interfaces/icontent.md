@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [IContent](icontent)
+[ithit.webdav.server](../wiki) > [IContent](icontent)
 
 # Interface: IContent
 

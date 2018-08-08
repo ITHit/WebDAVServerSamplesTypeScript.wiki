@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [Sharing](sharing)
+[ithit.webdav.server](../wiki) > [Sharing](sharing)
 
 # Module: Sharing
 

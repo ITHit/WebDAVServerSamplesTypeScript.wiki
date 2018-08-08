@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [Content](content)
+[ithit.webdav.server](../wiki) > [Content](content)
 
 # Class: Content
 

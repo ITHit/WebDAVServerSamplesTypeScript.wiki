@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [LogFlagsEnum](logflagsenum)
+[ithit.webdav.server](../wiki) > [LogFlagsEnum](logflagsenum)
 
 # Enumeration: LogFlagsEnum
 

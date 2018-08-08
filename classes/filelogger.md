@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [FileLogger](filelogger)
+[ithit.webdav.server](../wiki) > [FileLogger](filelogger)
 
 # Class: FileLogger
 

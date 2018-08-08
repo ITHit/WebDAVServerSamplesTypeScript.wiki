@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [DavStatus](davstatus)
+[ithit.webdav.server](../wiki) > [DavStatus](davstatus)
 
 # Class: DavStatus
 

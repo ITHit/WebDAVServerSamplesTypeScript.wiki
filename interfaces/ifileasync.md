@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [IFileAsync](ifileasync)
+[ithit.webdav.server](../wiki) > [IFileAsync](ifileasync)
 
 # Interface: IFileAsync
 

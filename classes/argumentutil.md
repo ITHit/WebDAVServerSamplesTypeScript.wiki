@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [ArgumentUtil](argumentutil)
+[ithit.webdav.server](../wiki) > [ArgumentUtil](argumentutil)
 
 # Class: ArgumentUtil
 

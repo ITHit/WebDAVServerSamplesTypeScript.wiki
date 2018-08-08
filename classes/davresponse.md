@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [DavResponse](davresponse)
+[ithit.webdav.server](../wiki) > [DavResponse](davresponse)
 
 # Class: DavResponse
 

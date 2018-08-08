@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [IReportHandler](ireporthandler)
+[ithit.webdav.server](../wiki) > [IReportHandler](ireporthandler)
 
 # Interface: IReportHandler
 

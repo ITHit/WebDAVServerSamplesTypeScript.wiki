@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [ILogger](ilogger)
+[ithit.webdav.server](../wiki) > [ILogger](ilogger)
 
 # Interface: ILogger
 

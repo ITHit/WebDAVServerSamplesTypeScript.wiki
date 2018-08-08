@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [IHierarchyItemAsync](ihierarchyitemasync)
+[ithit.webdav.server](../wiki) > [IHierarchyItemAsync](ihierarchyitemasync)
 
 # Interface: IHierarchyItemAsync
 

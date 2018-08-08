@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [IMethodHandler](imethodhandler)
+[ithit.webdav.server](../wiki) > [IMethodHandler](imethodhandler)
 
 # Interface: IMethodHandler
 

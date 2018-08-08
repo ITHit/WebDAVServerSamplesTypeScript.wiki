@@ -1,4 +1,4 @@
-[ithit.webdav.server](/) > [XmlElements](xmlelements)
+[ithit.webdav.server](../wiki) > [XmlElements](xmlelements)
 
 # Class: XmlElements
 
