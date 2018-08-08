@@ -1,4 +1,4 @@
-[ithit.webdav.server](../) > [IFolderAsync](ifolderasync)
+[ithit.webdav.server](/) > [IFolderAsync](ifolderasync)
 
 # Interface: IFolderAsync
 

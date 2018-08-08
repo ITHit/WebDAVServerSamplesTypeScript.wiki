@@ -1,4 +1,4 @@
-[ithit.webdav.server](../) > [Sharing](sharing) > [XmlElements](sharing.xmlelements)
+[ithit.webdav.server](/) > [Sharing](sharing) > [XmlElements](sharing.xmlelements)
 
 # Class: XmlElements
 
