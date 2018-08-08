@@ -1,4 +1,4 @@
-[ithit.webdav.server]() > [IContent](icontent)
+[ithit.webdav.server](../) > [IContent](icontent)
 
 # Interface: IContent
 

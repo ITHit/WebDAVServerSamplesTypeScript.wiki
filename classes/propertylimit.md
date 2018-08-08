@@ -1,4 +1,4 @@
-[ithit.webdav.server]() > [PropertyLimit](propertylimit)
+[ithit.webdav.server](../) > [PropertyLimit](propertylimit)
 
 # Class: PropertyLimit
 
