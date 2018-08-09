@@ -374,7 +374,7 @@ ___
 
 *Defined in PropertyName.ts:121*
 
-Is not directly supported. Is the same as {@link IHierarchyItemAsync#Path} .
+Is not directly supported. Is the same as {@link IHierarchyItem#Path} .
 
 ___
 <a id="quota_available_bytes"></a>

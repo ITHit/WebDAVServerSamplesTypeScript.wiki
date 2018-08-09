@@ -55,7 +55,7 @@ ___
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
 *Defined in Extensibility/IPropertyHandler.ts:40*
 
@@ -65,7 +65,7 @@ Determines whether this property can be set/retrieved form an item.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Item to determine whether property applies to it. |
+| item | [IHierarchyItem](ihierarchyitem) |  Item to determine whether property applies to it. |
 
 **Returns:** `boolean`
 true if the property applies to the item.
@@ -75,7 +75,7 @@ ___
 
 ###  UpdateAsync
 
-▸ **UpdateAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, value: *`string`*): `Promise`<`any`>
+▸ **UpdateAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, value: *`string`*): `Promise`<`any`>
 
 *Defined in Extensibility/IPropertyHandler.ts:33*
 
@@ -86,7 +86,7 @@ Updates value of property.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](davcontextbase) |  Context. |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Item in which to update property. |
+| item | [IHierarchyItem](ihierarchyitem) |  Item in which to update property. |
 | value | `string` |  Xml with property value. |
 
 **Returns:** `Promise`<`any`>
@@ -96,7 +96,7 @@ ___
 
 ###  WriteAsync
 
-▸ **WriteAsync**(writer: *`WriteStream`*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
+▸ **WriteAsync**(writer: *`WriteStream`*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
 
 *Defined in Extensibility/IPropertyHandler.ts:25*
 
@@ -108,7 +108,7 @@ Writes property value to xml writer.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | writer | `WriteStream` |  to which to write property value. |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Item for which to retrieve property. |
+| item | [IHierarchyItem](ihierarchyitem) |  Item for which to retrieve property. |
 | context | [DavContextBase](davcontextbase) |  Context. |
 
 **Returns:** `Promise`<`any`>

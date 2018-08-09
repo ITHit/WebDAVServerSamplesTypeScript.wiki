@@ -3,7 +3,7 @@
 # Class: DavEngine
 
 The DavEngine class provides the core implementation for WebDAV engine.
-*__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ({@link IHierarchyItem} , [IFolderAsync](ifolderasync), [IFileAsync](ifileasync) and other) and finally generates XML response.
+*__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItem](ihierarchyitem) , [IFolder](ifolder), [IFile](ifile) and other) and finally generates XML response.
 
 *__desc__*: In each HTTP request you will create separate instance of your class derived from [DavContextBase](davcontextbase) class and pass it to the {@link DavEngine#RunAsync} method. Via the context, engine receives all necessary information about hosting environment.
 

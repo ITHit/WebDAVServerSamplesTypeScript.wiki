@@ -5,7 +5,7 @@
 Represents HTTP method handler.
 *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call {@link DavEngine#RegisterMethodHandler} method passing HTTP method name and object instance implementing. The original handler, if any, is returned from {@link DavEngine#RegisterMethodHandler} method.
 
-*__desc__*: The {@link ProcessRequest} method of this interface is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from {@link DavContextBaseAsync#GetHierarchyItemAsync} is passed to ProcessRequest method as a parameter.
+*__desc__*: The {@link ProcessRequest} method of this interface is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} is passed to ProcessRequest method as a parameter.
 
 *__remarks__*: The handler must call {@link DavContextBase#BeforeResponseAsync} when all update methods have been called and the handler is about to start writing response.
 
@@ -73,7 +73,7 @@ ___
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
 *Defined in Extensibility/IMethodHandler.ts:41*
 
@@ -83,7 +83,7 @@ Determines whether this method shall be enlisted in 'supported-method-set' for i
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} or null. |
+| item | [IHierarchyItem](ihierarchyitem) |  Hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} or null. |
 
 **Returns:** `boolean`
 indicating whether this handler implementation can handle request for the item.
@@ -93,7 +93,7 @@ ___
 
 ###  ProcessRequestAsync
 
-▸ **ProcessRequestAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `Promise`<`any`>
+▸ **ProcessRequestAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*): `Promise`<`any`>
 
 *Defined in Extensibility/IMethodHandler.ts:34*
 
@@ -105,7 +105,7 @@ Enables processing of HTTP Web requests by a custom handler.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](davcontextbase) |  Instance of your context class derived from [DavContextBase](davcontextbase) class. |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} or null. |
+| item | [IHierarchyItem](ihierarchyitem) |  Hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} or null. |
 
 **Returns:** `Promise`<`any`>
 

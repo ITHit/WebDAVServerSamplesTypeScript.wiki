@@ -23,7 +23,7 @@ Provides point of extension to OPTIONS request.
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
 *Defined in Extensibility/IOptionsHandler.ts:23*
 
@@ -33,7 +33,7 @@ The method is called to determine if the option is available for the item and sh
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Item for which request is made. |
+| item | [IHierarchyItem](ihierarchyitem) |  Item for which request is made. |
 
 **Returns:** `boolean`
 true if option token shall be enlisted.

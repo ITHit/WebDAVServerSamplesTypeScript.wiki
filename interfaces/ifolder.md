@@ -1,98 +1,52 @@
-[ithit.webdav.server](../wiki) > [IFileAsync](ifileasync)
+[ithit.webdav.server](../wiki) > [IFolder](ifolder)
 
-# Interface: IFileAsync
+# Interface: IFolder
 
-Represents a file in the WebDAV repository.
-*__remarks__*: This interface represents a file in a repository. This is a marker interface derived from [IContent](icontent) and {@link IHierarchyItem} , it does not add any additional properties or methods. {@link IContent#ContentType} property must return the MIME type of the file.
+Represents a folder in the WebDAV repository.
+*__remarks__*: Defines the properties and methods that WebDAV server folder objects must implement. In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) and [IItemCollection](iitemcollection) this interface also provides methods for creating WebDAV items (folders and files).
 
 ## Hierarchy
 
- [IHierarchyItemAsync](ihierarchyitemasync)
+↳  [IItemCollection](iitemcollection)
 
- [IContent](icontent)
-
-**↳ IFileAsync**
+**↳ IFolder**
 
 ## Index
 
 ### Properties
 
-* [ContentLength](ifileasync#contentlength)
-* [ContentType](ifileasync#contenttype)
-* [Created](ifileasync#created)
-* [Etag](ifileasync#etag)
-* [Modified](ifileasync#modified)
-* [Name](ifileasync#name)
-* [Path](ifileasync#path)
+* [Created](ifolder#created)
+* [Modified](ifolder#modified)
+* [Name](ifolder#name)
+* [Path](ifolder#path)
 
 ### Methods
 
-* [CopyToAsync](ifileasync#copytoasync)
-* [DeleteAsync](ifileasync#deleteasync)
-* [GetPropertiesAsync](ifileasync#getpropertiesasync)
-* [GetPropertyNamesAsync](ifileasync#getpropertynamesasync)
-* [MoveToAsync](ifileasync#movetoasync)
-* [Read](ifileasync#read)
-* [UpdatePropertiesAsync](ifileasync#updatepropertiesasync)
-* [Write](ifileasync#write)
+* [CopyToAsync](ifolder#copytoasync)
+* [CreateFileAsync](ifolder#createfileasync)
+* [CreateFolderAsync](ifolder#createfolderasync)
+* [DeleteAsync](ifolder#deleteasync)
+* [GetChildrenAsync](ifolder#getchildrenasync)
+* [GetPropertiesAsync](ifolder#getpropertiesasync)
+* [GetPropertyNamesAsync](ifolder#getpropertynamesasync)
+* [MoveToAsync](ifolder#movetoasync)
+* [UpdatePropertiesAsync](ifolder#updatepropertiesasync)
 
 ---
 
 ## Properties
 
-<a id="contentlength"></a>
-
-###  ContentLength
-
-**● ContentLength**: *`number`*
-
-*Inherited from [IContent](icontent).[ContentLength](icontent#contentlength)*
-
-*Defined in IContent.ts:23*
-
-Gets the size of the file content in bytes.
-*__returns__*: Length of the file content in bytes.
-
-___
-<a id="contenttype"></a>
-
-###  ContentType
-
-**● ContentType**: *`string`*
-
-*Inherited from [IContent](icontent).[ContentType](icontent#contenttype)*
-
-*Defined in IContent.ts:18*
-
-Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
-*__returns__*: The MIME type of the file.
-
-___
 <a id="created"></a>
 
 ###  Created
 
 **● Created**: *`Date`*
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Created](ihierarchyitemasync#created)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[Created](ihierarchyitem#created)*
 
 *Defined in IHierarchyItem.ts:27*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
-
-___
-<a id="etag"></a>
-
-###  Etag
-
-**● Etag**: *`string`*
-
-*Inherited from [IContent](icontent).[Etag](icontent#etag)*
-
-*Defined in IContent.ts:74*
-
-Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
-*__returns__*: null to indicate that server doesn't support etags.
 
 ___
 <a id="modified"></a>
@@ -101,7 +55,7 @@ ___
 
 **● Modified**: *`Date`*
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Modified](ihierarchyitemasync#modified)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[Modified](ihierarchyitem#modified)*
 
 *Defined in IHierarchyItem.ts:34*
 
@@ -115,7 +69,7 @@ ___
 
 **● Name**: *`string`*
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Name](ihierarchyitemasync#name)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[Name](ihierarchyitem#name)*
 
 *Defined in IHierarchyItem.ts:22*
 
@@ -128,12 +82,12 @@ ___
 
 **● Path**: *`string`*
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Path](ihierarchyitemasync#path)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[Path](ihierarchyitem#path)*
 
 *Defined in IHierarchyItem.ts:166*
 
 Unique item path in the repository relative to storage root.
-*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](ifileasync#path) property.
+*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](ifolder#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
 
@@ -147,9 +101,9 @@ ___
 
 ###  CopyToAsync
 
-▸ **CopyToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **CopyToAsync**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[CopyToAsync](ihierarchyitemasync#copytoasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[CopyToAsync](ihierarchyitem#copytoasync)*
 
 *Defined in IHierarchyItem.ts:59*
 
@@ -172,10 +126,64 @@ Creates a copy of this item with a new name in the destination folder.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| destFolder | [IItemCollectionAsync](iitemcollectionasync) |  Destination folder. |
+| destFolder | [IItemCollection](iitemcollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
 | multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string, DavException)} . |
+
+**Returns:** `Promise`<`any`>
+
+___
+<a id="createfileasync"></a>
+
+###  CreateFileAsync
+
+▸ **CreateFileAsync**(name: *`string`*): `Promise`<[IFile](ifile)>
+
+*Defined in Class1/IFolder.ts:25*
+
+Creates new WebDAV file with the specified name in this folder.
+*__exception__*: LockedException This folder was locked. Client did not provide the lock token.
+
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
+
+*__exception__*: InsufficientStorageException Quota limit is reached.
+
+*__exception__*: DavException In other cases.
+
+*__remarks__*: You must create a file in your repository during this call. After calling this method Engine calls {@link IContent#WriteAsync}.
+
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| name | `string` |  Name of the file to create. |
+
+**Returns:** `Promise`<[IFile](ifile)>
+
+___
+<a id="createfolderasync"></a>
+
+###  CreateFolderAsync
+
+▸ **CreateFolderAsync**(name: *`string`*): `Promise`<`any`>
+
+*Defined in Class1/IFolder.ts:36*
+
+Creates new WebDAV folder with the specified name in this folder.
+*__exception__*: LockedException This folder was locked. Client did not provide the lock token.
+
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
+
+*__exception__*: InsufficientStorageException Quota limit is reached.
+
+*__exception__*: DavException In other cases.
+
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| name | `string` |  Name of the folder to create. |
 
 **Returns:** `Promise`<`any`>
 
@@ -186,7 +194,7 @@ ___
 
 ▸ **DeleteAsync**(multistatus: *`Error`*): `Promise`<`any`>
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[DeleteAsync](ihierarchyitemasync#deleteasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[DeleteAsync](ihierarchyitem#deleteasync)*
 
 *Defined in IHierarchyItem.ts:95*
 
@@ -210,13 +218,35 @@ Deletes this item.
 **Returns:** `Promise`<`any`>
 
 ___
+<a id="getchildrenasync"></a>
+
+###  GetChildrenAsync
+
+▸ **GetChildrenAsync**(propNames: *`Array`<[PropertyName](propertyname)>*): `Promise`<[IHierarchyItem](ihierarchyitem)>
+
+*Inherited from [IItemCollection](iitemcollection).[GetChildrenAsync](iitemcollection#getchildrenasync)*
+
+*Defined in IItemCollection.ts:19*
+
+Gets direct children of this folder.
+
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| propNames | `Array`<[PropertyName](propertyname)> |  List of properties requested by the client. |
+
+**Returns:** `Promise`<[IHierarchyItem](ihierarchyitem)>
+with {@link IHierarchyItem}  items. Each item is a file or folder item.
+
+___
 <a id="getpropertiesasync"></a>
 
 ###  GetPropertiesAsync
 
 ▸ **GetPropertiesAsync**(props: *`Array`<[PropertyName](propertyname)>*, allprop: *`boolean`*): `Promise`<[PropertyValue](propertyvalue)>
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[GetPropertiesAsync](ihierarchyitemasync#getpropertiesasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertiesAsync](ihierarchyitem#getpropertiesasync)*
 
 *Defined in IHierarchyItem.ts:107*
 
@@ -242,7 +272,7 @@ ___
 
 ▸ **GetPropertyNamesAsync**(): `Promise`<[PropertyName](propertyname)>
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[GetPropertyNamesAsync](ihierarchyitemasync#getpropertynamesasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertyNamesAsync](ihierarchyitem#getpropertynamesasync)*
 
 *Defined in IHierarchyItem.ts:115*
 
@@ -257,9 +287,9 @@ ___
 
 ###  MoveToAsync
 
-▸ **MoveToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **MoveToAsync**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[MoveToAsync](ihierarchyitemasync#movetoasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[MoveToAsync](ihierarchyitem#movetoasync)*
 
 *Defined in IHierarchyItem.ts:79*
 
@@ -280,35 +310,9 @@ Moves this item to the destination folder under a new name.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| destFolder | [IItemCollectionAsync](iitemcollectionasync) |  Destination folder. |
+| destFolder | [IItemCollection](iitemcollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,DavException)} . |
-
-**Returns:** `Promise`<`any`>
-
-___
-<a id="read"></a>
-
-###  Read
-
-▸ **Read**(output: *`ReadableStream`*, startIndex: *`number`*, count: *`number`*): `Promise`<`any`>
-
-*Inherited from [IContent](icontent).[Read](icontent#read)*
-
-*Defined in IContent.ts:37*
-
-Reads the file content from the repository and writes it to the specified stream. By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: Client application can request only a part of a file specifying @b Range header. Download managers may use this header to download single file using several threads at a time.
-*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
-
-*__exception__*: DavException In other cases.
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| output | `ReadableStream` |  Output stream. |
-| startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
-| count | `number` |  The number of bytes to be written to the output stream. |
 
 **Returns:** `Promise`<`any`>
 
@@ -319,7 +323,7 @@ ___
 
 ▸ **UpdatePropertiesAsync**(setProps: *`Array`<[PropertyValue](propertyvalue)>*, delProps: *`Array`<[PropertyName](propertyname)>*, multistatus: *`Error`*): `Promise`<`any`>
 
-*Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[UpdatePropertiesAsync](ihierarchyitemasync#updatepropertiesasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[UpdatePropertiesAsync](ihierarchyitem#updatepropertiesasync)*
 
 *Defined in IHierarchyItem.ts:153*
 
@@ -358,44 +362,6 @@ Adds, modifies and removes properties for this item.
 | multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBase#BeforeResponseAsync} , add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `Promise`<`any`>
-
-___
-<a id="write"></a>
-
-###  Write
-
-▸ **Write**(content: *`WriteStream`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
-
-*Inherited from [IContent](icontent).[Write](icontent#write)*
-
-*Defined in IContent.ts:66*
-
-Saves the content of the file from the specified stream to the WebDAV repository.
-*__exception__*: LockedException The file was locked and client did not provide lock token.
-
-*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
-
-*__exception__*: InsufficientStorageException Quota limit is reached.
-
-*__exception__*: DavException In other cases.
-
-*__desc__*: IIS and ASP.NET does not support files upload larger than 2Gb. If you need to upload files larger than 2Gb you must develop HttpListener-based WebDAV server or implement resumable upload interfaces. If you are creating HttpHandler-based WebDAV server you must specify the file maximum upload size in web.config of your web application. By default maximum upload size is set to 4096 KB (4 MB) by ASP.NET. This limit is used to prevent denial of service attacks caused by users posting large files to the server. To increase the upload limit add <httpRuntime> section to your web application web.config file and specify the limit in kilobytes
-
-*__desc__*: When client uploads file to IIS, ASP.NET first creates the file in a the temporary upload directory. Only when the entire file is uploaded to server you can read its content from stream. By default ASP.NET uploads files to @b %FrameworkInstallLocation%\\Temporary ASP.NET Files folder. You must make sure you have enough disk space to keep temporary files uploaded to your server. To change this folder location add the following section to your web.config file
-
-*__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload#PutUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| content | `WriteStream` |  Stream to read the content of the file from. |
-| contentType | `string` |  Indicates the media type of the file. |
-| startIndex | `number` |  Start offset to which content shall be saved. |
-| totalFileSize | `number` |  Entire length of the file. Is is not less then length of @paramref content stream. |
-
-**Returns:** `Promise`<`boolean`>
-Boolean value indicating whether entire stream was written. This value is used by engine to take decision whether autocheckin shall be performed.
 
 ___
 

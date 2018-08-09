@@ -24,7 +24,7 @@ Provides point of extension to REPORT requests.
 
 ###  AppliesTo
 
-▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
+▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
 *Defined in Extensibility/IReportHandler.ts:21*
 
@@ -34,7 +34,7 @@ Determines whether this report can be executed for an item.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Item to determine whether the report applies to it. |
+| item | [IHierarchyItem](ihierarchyitem) |  Item to determine whether the report applies to it. |
 
 **Returns:** `boolean`
 true if the report applies to the item.
@@ -44,7 +44,7 @@ ___
 
 ###  HandleReportAsync
 
-▸ **HandleReportAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, reportElement: *`string`*): `Promise`<`any`>
+▸ **HandleReportAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, reportElement: *`string`*): `Promise`<`any`>
 
 *Defined in Extensibility/IReportHandler.ts:29*
 
@@ -55,7 +55,7 @@ Generates report response.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](davcontextbase) |  Context. |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Item for which request is sent. |
+| item | [IHierarchyItem](ihierarchyitem) |  Item for which request is sent. |
 | reportElement | `string` |  Root request XML element. |
 
 **Returns:** `Promise`<`any`>

@@ -2,7 +2,7 @@
 
 # Class: Content
 
-Base interface for items that have content, like [IFileAsync](ifileasync).
+Base interface for items that have content, like [IFile](ifile).
 
 ## Hierarchy
 

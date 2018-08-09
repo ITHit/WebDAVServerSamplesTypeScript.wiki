@@ -35,10 +35,10 @@
 ### Interfaces
 
 * [IContent](icontent)
-* [IFileAsync](ifileasync)
-* [IFolderAsync](ifolderasync)
-* [IHierarchyItemAsync](ihierarchyitemasync)
-* [IItemCollectionAsync](iitemcollectionasync)
+* [IFile](ifile)
+* [IFolder](ifolder)
+* [IHierarchyItem](ihierarchyitem)
+* [IItemCollection](iitemcollection)
 * [ILogger](ilogger)
 * [IMethodHandler](imethodhandler)
 * [IOptionsHandler](ioptionshandler)

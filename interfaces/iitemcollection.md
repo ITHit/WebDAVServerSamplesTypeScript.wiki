@@ -1,35 +1,36 @@
-[ithit.webdav.server](../wiki) > [IHierarchyItemAsync](ihierarchyitemasync)
+[ithit.webdav.server](../wiki) > [IItemCollection](iitemcollection)
 
-# Interface: IHierarchyItemAsync
+# Interface: IItemCollection
 
-Represents one item (file, folder) in the WebDAV repository.
-*__remarks__*: Defines the properties and methods common to all WebDAV folders and files. {@link IHierarchyItem#Created} and {@link IHierarchyItem#Modified} properties must return Universal Coordinated Time (UTC). {@link IHierarchyItem#GetPropertiesAsync(IList, bool)} and {@link IHierarchyItem#UpdatePropertiesAsync(IList,IList, MultistatusException)} are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See {@link IHierarchyItem#CopyToAsync(IItemCollectionAsync, string, bool, MultistatusException)} , {@link IHierarchyItem#MoveToAsync(IItemCollectionAsync, string, MultistatusException)} and {@link IHierarchyItem#DeleteAsync(MultistatusException)} methods. Your file items must implement [IFileAsync](ifileasync) interface, folder items - [IFolderAsync](ifolderasync) interface.
+Base interface for folders.
+*__remarks__*: Base interface for all kinds of folders ([IFolder](ifolder) , {@link IPrincipalFolderAsync} etc.). In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) interface this interface also provides {@link IItemCollection#GetChildrenAsync} method to list all children of this folder.
 
 ## Hierarchy
 
-**IHierarchyItemAsync**
+ [IHierarchyItem](ihierarchyitem)
 
-↳  [IItemCollectionAsync](iitemcollectionasync)
+**↳ IItemCollection**
 
-↳  [IFileAsync](ifileasync)
+↳  [IFolder](ifolder)
 
 ## Index
 
 ### Properties
 
-* [Created](ihierarchyitemasync#created)
-* [Modified](ihierarchyitemasync#modified)
-* [Name](ihierarchyitemasync#name)
-* [Path](ihierarchyitemasync#path)
+* [Created](iitemcollection#created)
+* [Modified](iitemcollection#modified)
+* [Name](iitemcollection#name)
+* [Path](iitemcollection#path)
 
 ### Methods
 
-* [CopyToAsync](ihierarchyitemasync#copytoasync)
-* [DeleteAsync](ihierarchyitemasync#deleteasync)
-* [GetPropertiesAsync](ihierarchyitemasync#getpropertiesasync)
-* [GetPropertyNamesAsync](ihierarchyitemasync#getpropertynamesasync)
-* [MoveToAsync](ihierarchyitemasync#movetoasync)
-* [UpdatePropertiesAsync](ihierarchyitemasync#updatepropertiesasync)
+* [CopyToAsync](iitemcollection#copytoasync)
+* [DeleteAsync](iitemcollection#deleteasync)
+* [GetChildrenAsync](iitemcollection#getchildrenasync)
+* [GetPropertiesAsync](iitemcollection#getpropertiesasync)
+* [GetPropertyNamesAsync](iitemcollection#getpropertynamesasync)
+* [MoveToAsync](iitemcollection#movetoasync)
+* [UpdatePropertiesAsync](iitemcollection#updatepropertiesasync)
 
 ---
 
@@ -41,6 +42,8 @@ Represents one item (file, folder) in the WebDAV repository.
 
 **● Created**: *`Date`*
 
+*Inherited from [IHierarchyItem](ihierarchyitem).[Created](ihierarchyitem#created)*
+
 *Defined in IHierarchyItem.ts:27*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
@@ -51,6 +54,8 @@ ___
 ###  Modified
 
 **● Modified**: *`Date`*
+
+*Inherited from [IHierarchyItem](ihierarchyitem).[Modified](ihierarchyitem#modified)*
 
 *Defined in IHierarchyItem.ts:34*
 
@@ -64,6 +69,8 @@ ___
 
 **● Name**: *`string`*
 
+*Inherited from [IHierarchyItem](ihierarchyitem).[Name](ihierarchyitem#name)*
+
 *Defined in IHierarchyItem.ts:22*
 
 Gets the name of the item in repository.
@@ -75,10 +82,12 @@ ___
 
 **● Path**: *`string`*
 
+*Inherited from [IHierarchyItem](ihierarchyitem).[Path](ihierarchyitem#path)*
+
 *Defined in IHierarchyItem.ts:166*
 
 Unique item path in the repository relative to storage root.
-*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](ihierarchyitemasync#path) property.
+*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](iitemcollection#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
 
@@ -92,7 +101,9 @@ ___
 
 ###  CopyToAsync
 
-▸ **CopyToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **CopyToAsync**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
+
+*Inherited from [IHierarchyItem](ihierarchyitem).[CopyToAsync](ihierarchyitem#copytoasync)*
 
 *Defined in IHierarchyItem.ts:59*
 
@@ -115,7 +126,7 @@ Creates a copy of this item with a new name in the destination folder.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| destFolder | [IItemCollectionAsync](iitemcollectionasync) |  Destination folder. |
+| destFolder | [IItemCollection](iitemcollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
 | multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string, DavException)} . |
@@ -128,6 +139,8 @@ ___
 ###  DeleteAsync
 
 ▸ **DeleteAsync**(multistatus: *`Error`*): `Promise`<`any`>
+
+*Inherited from [IHierarchyItem](ihierarchyitem).[DeleteAsync](ihierarchyitem#deleteasync)*
 
 *Defined in IHierarchyItem.ts:95*
 
@@ -151,11 +164,33 @@ Deletes this item.
 **Returns:** `Promise`<`any`>
 
 ___
+<a id="getchildrenasync"></a>
+
+###  GetChildrenAsync
+
+▸ **GetChildrenAsync**(propNames: *`Array`<[PropertyName](propertyname)>*): `Promise`<[IHierarchyItem](ihierarchyitem)>
+
+*Defined in IItemCollection.ts:19*
+
+Gets direct children of this folder.
+
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| propNames | `Array`<[PropertyName](propertyname)> |  List of properties requested by the client. |
+
+**Returns:** `Promise`<[IHierarchyItem](ihierarchyitem)>
+with {@link IHierarchyItem}  items. Each item is a file or folder item.
+
+___
 <a id="getpropertiesasync"></a>
 
 ###  GetPropertiesAsync
 
 ▸ **GetPropertiesAsync**(props: *`Array`<[PropertyName](propertyname)>*, allprop: *`boolean`*): `Promise`<[PropertyValue](propertyvalue)>
+
+*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertiesAsync](ihierarchyitem#getpropertiesasync)*
 
 *Defined in IHierarchyItem.ts:107*
 
@@ -181,6 +216,8 @@ ___
 
 ▸ **GetPropertyNamesAsync**(): `Promise`<[PropertyName](propertyname)>
 
+*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertyNamesAsync](ihierarchyitem#getpropertynamesasync)*
+
 *Defined in IHierarchyItem.ts:115*
 
 Gets names of all properties for this item.
@@ -194,7 +231,9 @@ ___
 
 ###  MoveToAsync
 
-▸ **MoveToAsync**(destFolder: *[IItemCollectionAsync](iitemcollectionasync)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **MoveToAsync**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
+
+*Inherited from [IHierarchyItem](ihierarchyitem).[MoveToAsync](ihierarchyitem#movetoasync)*
 
 *Defined in IHierarchyItem.ts:79*
 
@@ -215,7 +254,7 @@ Moves this item to the destination folder under a new name.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| destFolder | [IItemCollectionAsync](iitemcollectionasync) |  Destination folder. |
+| destFolder | [IItemCollection](iitemcollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,DavException)} . |
 
@@ -227,6 +266,8 @@ ___
 ###  UpdatePropertiesAsync
 
 ▸ **UpdatePropertiesAsync**(setProps: *`Array`<[PropertyValue](propertyvalue)>*, delProps: *`Array`<[PropertyName](propertyname)>*, multistatus: *`Error`*): `Promise`<`any`>
+
+*Inherited from [IHierarchyItem](ihierarchyitem).[UpdatePropertiesAsync](ihierarchyitem#updatepropertiesasync)*
 
 *Defined in IHierarchyItem.ts:153*
 

@@ -2,13 +2,13 @@
 
 # Interface: IContent
 
-Base interface for items that have content, like [IFileAsync](ifileasync).
+Base interface for items that have content, like [IFile](ifile).
 
 ## Hierarchy
 
 **IContent**
 
-↳  [IFileAsync](ifileasync)
+↳  [IFile](ifile)
 
 ## Implemented by
 
