@@ -25,7 +25,7 @@ Utility to check arguments.
 
 ▸ **CheckArgument**(b: *`boolean`*, s: *`string`*): `void`
 
-*Defined in [Impl/ArgumentUtil.ts:26](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/ArgumentUtil.ts#L26)*
+*Defined in Impl/ArgumentUtil.ts:26*
 
 Checks argument for certain condition.
 
@@ -45,7 +45,7 @@ ___
 
 ▸ **CheckArgumentNotNull**(obj: *`Object`*, paramName: *`string`*): `void`
 
-*Defined in [Impl/ArgumentUtil.ts:15](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/ArgumentUtil.ts#L15)*
+*Defined in Impl/ArgumentUtil.ts:15*
 
 Checks that argument is not null.
 

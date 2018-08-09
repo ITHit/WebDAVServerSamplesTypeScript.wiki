@@ -47,7 +47,7 @@ Serves as the abstract base class for WebDAV context.
 
 ⊕ **new DavContextBase**(request: *[DavRequest](davrequest)*, response: *[DavResponse](davresponse)*): [DavContextBase](davcontextbase)
 
-*Defined in [DavContextBase.ts:48](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L48)*
+*Defined in DavContextBase.ts:48*
 
 Initializes a new instance of the WebDAV context. Initializes [Request](davcontextbase#request) and [Response](davcontextbase#response) properties.
 
@@ -70,7 +70,7 @@ ___
 
 **● Engine**: *[DavEngine](davengine)*
 
-*Defined in [DavContextBase.ts:63](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L63)*
+*Defined in DavContextBase.ts:63*
 
 Instance of DavEngine which is currently executing the request.
 
@@ -81,7 +81,7 @@ ___
 
 **● Exception**: *`Exception`*
 
-*Defined in [DavContextBase.ts:32](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L32)*
+*Defined in DavContextBase.ts:32*
 
 Exception which occurred during request execution.
 *__remarks__*: This can be either exception raised by your implementation or exception raised be engine internally. In your {@link BeforeResponse} implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
@@ -95,7 +95,7 @@ ___
 
 **● Request**: *[DavRequest](davrequest)*
 
-*Defined in [DavContextBase.ts:40](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L40)*
+*Defined in DavContextBase.ts:40*
 
 Object representing current request.
 *__remarks__*: This may not be necesserily the request that was passed to the constructor because engine may wraps the request and response.
@@ -107,7 +107,7 @@ ___
 
 **● Response**: *[DavResponse](davresponse)*
 
-*Defined in [DavContextBase.ts:48](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L48)*
+*Defined in DavContextBase.ts:48*
 
 Object representing current response.
 *__remarks__*: This may not be necesserily the response that was passed to the constructor because engine may wrap the request and response.
@@ -122,7 +122,7 @@ ___
 
 ▸ **BeforeResponseAsync**(): `Promise`<`void`>
 
-*Defined in [DavContextBase.ts:75](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L75)*
+*Defined in DavContextBase.ts:75*
 
 This method is called right before engine starts writing response.
 *__remarks__*: Specifically this method is called when the request is parsed, engine has called all methods which shall change state of an item and is ready to start writing response.
@@ -142,7 +142,7 @@ ___
 
 ▸ **EnsureBeforeResponseWasCalledAsync**(): `Promise`<`void`>
 
-*Defined in [DavContextBase.ts:83](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L83)*
+*Defined in DavContextBase.ts:83*
 
 Calls [BeforeResponseAsync](davcontextbase#beforeresponseasync) only first time this method is invoked.
 
@@ -155,7 +155,7 @@ ___
 
 ▸ **GetHierarchyItemAsync**(path: *`string`*): `Promise`<`void`>
 
-*Defined in [DavContextBase.ts:112](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L112)*
+*Defined in DavContextBase.ts:112*
 
 Implementation of this abstract method is used by WebDAV engine to find hierarchy item objects by path.
 *__remarks__*: When you inherit from the WebDAV Context class, you must override this abstract method. For WebDAV Class 1 and Class 2 server in this method implementation you will search for file or folder in your storage by path provided and return it to WebDAV engine. For DeltaV server in addition to folder or file item you will return version and history items.
@@ -176,7 +176,7 @@ ___
 
 ▸ **LocalizeSatus**(status: *[DavStatus](davstatus)*): [DavStatus](davstatus)
 
-*Defined in [DavContextBase.ts:98](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavContextBase.ts#L98)*
+*Defined in DavContextBase.ts:98*
 
 May be overriden to localize HTTP status message.
 

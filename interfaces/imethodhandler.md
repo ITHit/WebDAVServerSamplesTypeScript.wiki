@@ -36,7 +36,7 @@ Represents HTTP method handler.
 
 **● EnableInputDebugLogging**: *`boolean`*
 
-*Defined in [Extensibility/IMethodHandler.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IMethodHandler.ts#L60)*
+*Defined in Extensibility/IMethodHandler.ts:60*
 
 Determines whether input read by this handler shall be logged if debug logging is enabled.
 *__returns__*: Boolean indicating whether input shall be logged in debug mode.
@@ -48,7 +48,7 @@ ___
 
 **● EnableOutputBuffering**: *`boolean`*
 
-*Defined in [Extensibility/IMethodHandler.ts:48](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IMethodHandler.ts#L48)*
+*Defined in Extensibility/IMethodHandler.ts:48*
 
 Determines whether engine can buffer content to calculate content length.
 *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngineAsync.CalculateContentLength} is true.
@@ -60,7 +60,7 @@ ___
 
 **● EnableOutputDebugLogging**: *`boolean`*
 
-*Defined in [Extensibility/IMethodHandler.ts:54](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IMethodHandler.ts#L54)*
+*Defined in Extensibility/IMethodHandler.ts:54*
 
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
 *__returns__*: Boolean indicating whether output shall be logged in debug mode.
@@ -75,7 +75,7 @@ ___
 
 ▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
-*Defined in [Extensibility/IMethodHandler.ts:41](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IMethodHandler.ts#L41)*
+*Defined in Extensibility/IMethodHandler.ts:41*
 
 Determines whether this method shall be enlisted in 'supported-method-set' for item .
 
@@ -95,7 +95,7 @@ ___
 
 ▸ **ProcessRequestAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `Promise`<`any`>
 
-*Defined in [Extensibility/IMethodHandler.ts:34](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IMethodHandler.ts#L34)*
+*Defined in Extensibility/IMethodHandler.ts:34*
 
 Enables processing of HTTP Web requests by a custom handler.
 *__remarks__*: The [ProcessRequestAsync](imethodhandler#processrequestasync) method is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from {@link DavContextBaseAsync.GetHierarchyItemAsync} is passed to this method. If {@link DavContextBaseAsync.GetHierarchyItemAsync} returns null the null is passed.

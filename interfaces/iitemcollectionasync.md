@@ -44,7 +44,7 @@ Base interface for folders.
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Created](ihierarchyitemasync#created)*
 
-*Defined in [IHierarchyItem.ts:27](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L27)*
+*Defined in IHierarchyItem.ts:27*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
 
@@ -57,7 +57,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Modified](ihierarchyitemasync#modified)*
 
-*Defined in [IHierarchyItem.ts:34](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L34)*
+*Defined in IHierarchyItem.ts:34*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
 *__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
@@ -71,7 +71,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Name](ihierarchyitemasync#name)*
 
-*Defined in [IHierarchyItem.ts:22](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L22)*
+*Defined in IHierarchyItem.ts:22*
 
 Gets the name of the item in repository.
 
@@ -84,7 +84,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Path](ihierarchyitemasync#path)*
 
-*Defined in [IHierarchyItem.ts:166](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L166)*
+*Defined in IHierarchyItem.ts:166*
 
 Unique item path in the repository relative to storage root.
 *__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](iitemcollectionasync#path) property.
@@ -105,7 +105,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[CopyToAsync](ihierarchyitemasync#copytoasync)*
 
-*Defined in [IHierarchyItem.ts:59](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L59)*
+*Defined in IHierarchyItem.ts:59*
 
 Creates a copy of this item with a new name in the destination folder.
 *__exception__*: LockedException Destination item was locked and client did not provide lock token.
@@ -142,7 +142,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[DeleteAsync](ihierarchyitemasync#deleteasync)*
 
-*Defined in [IHierarchyItem.ts:95](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L95)*
+*Defined in IHierarchyItem.ts:95*
 
 Deletes this item.
 *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
@@ -170,7 +170,7 @@ ___
 
 ▸ **GetChildrenAsync**(propNames: *`Array`<[PropertyName](propertyname)>*): `Promise`<[IHierarchyItemAsync](ihierarchyitemasync)>
 
-*Defined in [IItemCollection.ts:19](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IItemCollection.ts#L19)*
+*Defined in IItemCollection.ts:19*
 
 Gets direct children of this folder.
 
@@ -192,7 +192,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[GetPropertiesAsync](ihierarchyitemasync#getpropertiesasync)*
 
-*Defined in [IHierarchyItem.ts:107](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L107)*
+*Defined in IHierarchyItem.ts:107*
 
 Gets values of all properties or selected properties for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -218,7 +218,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[GetPropertyNamesAsync](ihierarchyitemasync#getpropertynamesasync)*
 
-*Defined in [IHierarchyItem.ts:115](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L115)*
+*Defined in IHierarchyItem.ts:115*
 
 Gets names of all properties for this item.
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
@@ -235,7 +235,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[MoveToAsync](ihierarchyitemasync#movetoasync)*
 
-*Defined in [IHierarchyItem.ts:79](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L79)*
+*Defined in IHierarchyItem.ts:79*
 
 Moves this item to the destination folder under a new name.
 *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
@@ -269,7 +269,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[UpdatePropertiesAsync](ihierarchyitemasync#updatepropertiesasync)*
 
-*Defined in [IHierarchyItem.ts:153](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L153)*
+*Defined in IHierarchyItem.ts:153*
 
 Adds, modifies and removes properties for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.

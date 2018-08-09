@@ -33,7 +33,7 @@
 
 **● ACCEPT_RANGES**: *`string`* = "Accept-Ranges"
 
-*Defined in [Impl/WebdavConstants.ts:85](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L85)*
+*Defined in Impl/WebdavConstants.ts:85*
 
 ___
 <a id="cache_control"></a>
@@ -42,7 +42,7 @@ ___
 
 **● CACHE_CONTROL**: *`string`* = "Cache-Control"
 
-*Defined in [Impl/WebdavConstants.ts:86](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L86)*
+*Defined in Impl/WebdavConstants.ts:86*
 
 ___
 <a id="if"></a>
@@ -51,7 +51,7 @@ ___
 
 **● IF**: *`string`* = "If"
 
-*Defined in [Impl/WebdavConstants.ts:92](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L92)*
+*Defined in Impl/WebdavConstants.ts:92*
 
 ___
 <a id="if_match"></a>
@@ -60,7 +60,7 @@ ___
 
 **● IF_MATCH**: *`string`* = "If-Match"
 
-*Defined in [Impl/WebdavConstants.ts:90](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L90)*
+*Defined in Impl/WebdavConstants.ts:90*
 
 ___
 <a id="if_modified_since"></a>
@@ -69,7 +69,7 @@ ___
 
 **● IF_MODIFIED_SINCE**: *`string`* = "If-Modified-Since"
 
-*Defined in [Impl/WebdavConstants.ts:87](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L87)*
+*Defined in Impl/WebdavConstants.ts:87*
 
 ___
 <a id="if_none_match"></a>
@@ -78,7 +78,7 @@ ___
 
 **● IF_NONE_MATCH**: *`string`* = "If-None-Match"
 
-*Defined in [Impl/WebdavConstants.ts:89](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L89)*
+*Defined in Impl/WebdavConstants.ts:89*
 
 ___
 <a id="if_range"></a>
@@ -87,7 +87,7 @@ ___
 
 **● IF_RANGE**: *`string`* = "If-Range"
 
-*Defined in [Impl/WebdavConstants.ts:91](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L91)*
+*Defined in Impl/WebdavConstants.ts:91*
 
 ___
 <a id="if_unmodified_since"></a>
@@ -96,7 +96,7 @@ ___
 
 **● IF_UNMODIFIED_SINCE**: *`string`* = "If-Unmodified-Since"
 
-*Defined in [Impl/WebdavConstants.ts:88](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L88)*
+*Defined in Impl/WebdavConstants.ts:88*
 
 ___
 <a id="location"></a>
@@ -105,7 +105,7 @@ ___
 
 **● LOCATION**: *`string`* = "Location"
 
-*Defined in [Impl/WebdavConstants.ts:96](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L96)*
+*Defined in Impl/WebdavConstants.ts:96*
 
 ___
 <a id="lock_token"></a>
@@ -114,7 +114,7 @@ ___
 
 **● LOCK_TOKEN**: *`string`* = "Lock-Token"
 
-*Defined in [Impl/WebdavConstants.ts:93](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L93)*
+*Defined in Impl/WebdavConstants.ts:93*
 
 ___
 <a id="range"></a>
@@ -123,7 +123,7 @@ ___
 
 **● RANGE**: *`string`* = "Range"
 
-*Defined in [Impl/WebdavConstants.ts:94](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L94)*
+*Defined in Impl/WebdavConstants.ts:94*
 
 ___
 <a id="timeout"></a>
@@ -132,7 +132,7 @@ ___
 
 **● TIMEOUT**: *`string`* = "Timeout"
 
-*Defined in [Impl/WebdavConstants.ts:95](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L95)*
+*Defined in Impl/WebdavConstants.ts:95*
 
 ___
 

@@ -33,7 +33,7 @@
 
 **● ACCESS**: *`string`* = "access"
 
-*Defined in [Impl/SharingConstants.ts:18](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L18)*
+*Defined in Impl/SharingConstants.ts:18*
 
 ___
 <a id="can_be_published"></a>
@@ -42,7 +42,7 @@ ___
 
 **● CAN_BE_PUBLISHED**: *`string`* = "can-be-published"
 
-*Defined in [Impl/SharingConstants.ts:16](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L16)*
+*Defined in Impl/SharingConstants.ts:16*
 
 ___
 <a id="can_be_shared"></a>
@@ -51,7 +51,7 @@ ___
 
 **● CAN_BE_SHARED**: *`string`* = "can-be-shared"
 
-*Defined in [Impl/SharingConstants.ts:15](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L15)*
+*Defined in Impl/SharingConstants.ts:15*
 
 ___
 <a id="commonname"></a>
@@ -60,7 +60,7 @@ ___
 
 **● COMMONNAME**: *`string`* = "common-name"
 
-*Defined in [Impl/SharingConstants.ts:11](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L11)*
+*Defined in Impl/SharingConstants.ts:11*
 
 ___
 <a id="read"></a>
@@ -69,7 +69,7 @@ ___
 
 **● READ**: *`string`* = "read"
 
-*Defined in [Impl/SharingConstants.ts:13](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L13)*
+*Defined in Impl/SharingConstants.ts:13*
 
 ___
 <a id="readwrite"></a>
@@ -78,7 +78,7 @@ ___
 
 **● READWRITE**: *`string`* = "read-write"
 
-*Defined in [Impl/SharingConstants.ts:14](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L14)*
+*Defined in Impl/SharingConstants.ts:14*
 
 ___
 <a id="remove"></a>
@@ -87,7 +87,7 @@ ___
 
 **● REMOVE**: *`string`* = "remove"
 
-*Defined in [Impl/SharingConstants.ts:10](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L10)*
+*Defined in Impl/SharingConstants.ts:10*
 
 ___
 <a id="set"></a>
@@ -96,7 +96,7 @@ ___
 
 **● SET**: *`string`* = "set"
 
-*Defined in [Impl/SharingConstants.ts:9](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L9)*
+*Defined in Impl/SharingConstants.ts:9*
 
 ___
 <a id="shared"></a>
@@ -105,7 +105,7 @@ ___
 
 **● SHARED**: *`string`* = "shared"
 
-*Defined in [Impl/SharingConstants.ts:20](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L20)*
+*Defined in Impl/SharingConstants.ts:20*
 
 ___
 <a id="shared_owner"></a>
@@ -114,7 +114,7 @@ ___
 
 **● SHARED_OWNER**: *`string`* = "shared-owner"
 
-*Defined in [Impl/SharingConstants.ts:19](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L19)*
+*Defined in Impl/SharingConstants.ts:19*
 
 ___
 <a id="summary"></a>
@@ -123,7 +123,7 @@ ___
 
 **● SUMMARY**: *`string`* = "summary"
 
-*Defined in [Impl/SharingConstants.ts:12](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L12)*
+*Defined in Impl/SharingConstants.ts:12*
 
 ___
 <a id="user"></a>
@@ -132,7 +132,7 @@ ___
 
 **● USER**: *`string`* = "user"
 
-*Defined in [Impl/SharingConstants.ts:17](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/SharingConstants.ts#L17)*
+*Defined in Impl/SharingConstants.ts:17*
 
 ___
 

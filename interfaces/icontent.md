@@ -37,7 +37,7 @@ Base interface for items that have content, like [IFileAsync](ifileasync).
 
 **● ContentLength**: *`number`*
 
-*Defined in [IContent.ts:23](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L23)*
+*Defined in IContent.ts:23*
 
 Gets the size of the file content in bytes.
 *__returns__*: Length of the file content in bytes.
@@ -49,7 +49,7 @@ ___
 
 **● ContentType**: *`string`*
 
-*Defined in [IContent.ts:18](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L18)*
+*Defined in IContent.ts:18*
 
 Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
 *__returns__*: The MIME type of the file.
@@ -61,7 +61,7 @@ ___
 
 **● Etag**: *`string`*
 
-*Defined in [IContent.ts:74](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L74)*
+*Defined in IContent.ts:74*
 
 Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
 *__returns__*: null to indicate that server doesn't support etags.
@@ -76,7 +76,7 @@ ___
 
 ▸ **Read**(output: *`ReadableStream`*, startIndex: *`number`*, count: *`number`*): `Promise`<`any`>
 
-*Defined in [IContent.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L37)*
+*Defined in IContent.ts:37*
 
 Reads the file content from the repository and writes it to the specified stream. By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: Client application can request only a part of a file specifying @b Range header. Download managers may use this header to download single file using several threads at a time.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -100,7 +100,7 @@ ___
 
 ▸ **Write**(content: *`WriteStream`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
-*Defined in [IContent.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L66)*
+*Defined in IContent.ts:66*
 
 Saves the content of the file from the specified stream to the WebDAV repository.
 *__exception__*: LockedException The file was locked and client did not provide lock token.

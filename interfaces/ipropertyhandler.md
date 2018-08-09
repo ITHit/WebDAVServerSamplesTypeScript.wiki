@@ -32,7 +32,7 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
 **● IncludeInAllProp**: *`boolean`*
 
-*Defined in [Extensibility/IPropertyHandler.ts:50](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IPropertyHandler.ts#L50)*
+*Defined in Extensibility/IPropertyHandler.ts:50*
 
 Gets a value indicating whether the property shall be included in 'allprop' response.
 
@@ -43,7 +43,7 @@ ___
 
 **● IsReadonly**: *`boolean`*
 
-*Defined in [Extensibility/IPropertyHandler.ts:45](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IPropertyHandler.ts#L45)*
+*Defined in Extensibility/IPropertyHandler.ts:45*
 
 Gets a value indicating whether the property is readonly and cannot be updated.
 
@@ -57,7 +57,7 @@ ___
 
 ▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
-*Defined in [Extensibility/IPropertyHandler.ts:40](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IPropertyHandler.ts#L40)*
+*Defined in Extensibility/IPropertyHandler.ts:40*
 
 Determines whether this property can be set/retrieved form an item.
 
@@ -77,7 +77,7 @@ ___
 
 ▸ **UpdateAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, value: *`string`*): `Promise`<`any`>
 
-*Defined in [Extensibility/IPropertyHandler.ts:33](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IPropertyHandler.ts#L33)*
+*Defined in Extensibility/IPropertyHandler.ts:33*
 
 Updates value of property.
 
@@ -98,7 +98,7 @@ ___
 
 ▸ **WriteAsync**(writer: *`WriteStream`*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
 
-*Defined in [Extensibility/IPropertyHandler.ts:25](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IPropertyHandler.ts#L25)*
+*Defined in Extensibility/IPropertyHandler.ts:25*
 
 Writes property value to xml writer.
 *__remarks__*: Property writer shall retrieve and validate all values first and only then write anything to writer. Otherwise exception may be thrown while retrieving properties and output XML will be broken.

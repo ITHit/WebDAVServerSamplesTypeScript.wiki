@@ -53,7 +53,7 @@ The DavEngine class provides the core implementation for WebDAV engine.
 
 ⊕ **new DavEngine**(): [DavEngine](davengine)
 
-*Defined in [DavEngine.ts:105](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L105)*
+*Defined in DavEngine.ts:105*
 
 Initializes a new instance of the DavEngine class.
 
@@ -69,7 +69,7 @@ ___
 
 **● AllowOffice12Versioning**: *`boolean`*
 
-*Defined in [DavEngine.ts:105](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L105)*
+*Defined in DavEngine.ts:105*
 
 ___
 <a id="autoputunderversioncontrol"></a>
@@ -78,7 +78,7 @@ ___
 
 **● AutoPutUnderVersionControl**: *`boolean`*
 
-*Defined in [DavEngine.ts:79](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L79)*
+*Defined in DavEngine.ts:79*
 
 Determines if placing file under version control is automatic.
 *__value__*: Boolean value indicating if items must be put under version control before content or properties update. Default is true.
@@ -94,7 +94,7 @@ ___
 
 **● CalculateContentLength**: *`boolean`*
 
-*Defined in [DavEngine.ts:57](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L57)*
+*Defined in DavEngine.ts:57*
 
 Indicates if response content length is calculated. Default is true.
 *__value__*: Boolean value indicating if content length will be calculated in [RunAsync](davengine#runasync) method. Default is true.
@@ -114,7 +114,7 @@ ___
 
 **● ContentEncoding**: *`BufferEncoding`*
 
-*Defined in [DavEngine.ts:86](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L86)*
+*Defined in DavEngine.ts:86*
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
 *__value__*: A Encoding object that contains information about the character set of the response. Default is UTF-8.
@@ -126,7 +126,7 @@ ___
 
 **● CorsAllowedFor**: *`string`*
 
-*Defined in [DavEngine.ts:68](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L68)*
+*Defined in DavEngine.ts:68*
 
 Enables or disables CORS.
 *__remarks__*: If this property is set to _CORS will be enabled for in all domains. In this case, if the Origin request header is available the Engine will extract the value of the Origin header and set the Access-Control-Allow-Origin header to the value of the Origin header. If Origin header is not available the Access-Control-Allow-Origin header will be set to '_'.
@@ -144,7 +144,7 @@ ___
 
 **● License**: *`string`*
 
-*Defined in [DavEngine.ts:41](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L41)*
+*Defined in DavEngine.ts:41*
 
 Gets or sets the license text.
 *__value__*: License string.
@@ -156,7 +156,7 @@ ___
 
 **● Logger**: *[ILogger](ilogger)*
 
-*Defined in [DavEngine.ts:98](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L98)*
+*Defined in DavEngine.ts:98*
 
 ILogger instance which engine will use for logging.
 *__remarks__*: By default this is [DefaultLoggerImpl](defaultloggerimpl) .
@@ -168,7 +168,7 @@ ___
 
 **● OutputXmlFormatting**: *`boolean`*
 
-*Defined in [DavEngine.ts:103](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L103)*
+*Defined in DavEngine.ts:103*
 
 Specifies whether XML written to the output will be formatted. Default is @b false.
 
@@ -179,7 +179,7 @@ ___
 
 **● UseFullUris**: *`boolean`*
 
-*Defined in [DavEngine.ts:92](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L92)*
+*Defined in DavEngine.ts:92*
 
 Specifies whether engine shall use full or relative urls. Default is true.
 *__remarks__*: By default full urls are used.
@@ -194,7 +194,7 @@ ___
 
 ▸ **RegisterMethodHandler**(method: *`string`*, handler: *[IMethodHandler](imethodhandler)*): [IMethodHandler](imethodhandler)
 
-*Defined in [DavEngine.ts:129](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L129)*
+*Defined in DavEngine.ts:129*
 
 Registers custom method handler.
 *__remarks__*: Using this method you can register custom method handler to be called by the engine. If the handler for the specified method was already defined it is returned from this method.
@@ -216,7 +216,7 @@ ___
 
 ▸ **RegisterOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ioptionshandler)*): [IOptionsHandler](ioptionshandler)
 
-*Defined in [DavEngine.ts:160](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L160)*
+*Defined in DavEngine.ts:160*
 
 Registers custom options handler.
 *__remarks__*: Using this method you can register custom options handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
@@ -238,7 +238,7 @@ ___
 
 ▸ **RegisterPropertyHandler**(propName: *[PropertyName](propertyname)*, handler: *[IPropertyHandler](ipropertyhandler)*): [IPropertyHandler](ipropertyhandler)
 
-*Defined in [DavEngine.ts:146](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L146)*
+*Defined in DavEngine.ts:146*
 
 Registers custom property handler.
 *__remarks__*: Property handler allows formatting of property values to XML and reading property values from XML. Using this method you can register custom property handler to be called by the engine. If the handler for the specified property was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
@@ -260,7 +260,7 @@ ___
 
 ▸ **RegisterReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ireporthandler)*): [IReportHandler](ireporthandler)
 
-*Defined in [DavEngine.ts:176](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L176)*
+*Defined in DavEngine.ts:176*
 
 Registers custom report handler.
 *__remarks__*: Using this method you can register custom report handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
@@ -283,7 +283,7 @@ ___
 
 ▸ **RunAsync**(context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
 
-*Defined in [DavEngine.ts:190](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/DavEngine.ts#L190)*
+*Defined in DavEngine.ts:190*
 
 Processes WebDAV request and generates WebDAV response.
 *__example__*: You must call Run method in each request to your WebDAV server passing your context class derived from {@link DavContextBaseAsync} as input parameter.

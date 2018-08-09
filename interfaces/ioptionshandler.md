@@ -25,7 +25,7 @@ Provides point of extension to OPTIONS request.
 
 ▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
-*Defined in [Extensibility/IOptionsHandler.ts:23](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IOptionsHandler.ts#L23)*
+*Defined in Extensibility/IOptionsHandler.ts:23*
 
 The method is called to determine if the option is available for the item and shall be enlisted in DAV header for OPTIONS response.
 

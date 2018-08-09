@@ -48,7 +48,7 @@ Represents a file in the WebDAV repository.
 
 *Inherited from [IContent](icontent).[ContentLength](icontent#contentlength)*
 
-*Defined in [IContent.ts:23](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L23)*
+*Defined in IContent.ts:23*
 
 Gets the size of the file content in bytes.
 *__returns__*: Length of the file content in bytes.
@@ -62,7 +62,7 @@ ___
 
 *Inherited from [IContent](icontent).[ContentType](icontent#contenttype)*
 
-*Defined in [IContent.ts:18](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L18)*
+*Defined in IContent.ts:18*
 
 Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
 *__returns__*: The MIME type of the file.
@@ -76,7 +76,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Created](ihierarchyitemasync#created)*
 
-*Defined in [IHierarchyItem.ts:27](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L27)*
+*Defined in IHierarchyItem.ts:27*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
 
@@ -89,7 +89,7 @@ ___
 
 *Inherited from [IContent](icontent).[Etag](icontent#etag)*
 
-*Defined in [IContent.ts:74](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L74)*
+*Defined in IContent.ts:74*
 
 Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
 *__returns__*: null to indicate that server doesn't support etags.
@@ -103,7 +103,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Modified](ihierarchyitemasync#modified)*
 
-*Defined in [IHierarchyItem.ts:34](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L34)*
+*Defined in IHierarchyItem.ts:34*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
 *__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
@@ -117,7 +117,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Name](ihierarchyitemasync#name)*
 
-*Defined in [IHierarchyItem.ts:22](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L22)*
+*Defined in IHierarchyItem.ts:22*
 
 Gets the name of the item in repository.
 
@@ -130,7 +130,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[Path](ihierarchyitemasync#path)*
 
-*Defined in [IHierarchyItem.ts:166](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L166)*
+*Defined in IHierarchyItem.ts:166*
 
 Unique item path in the repository relative to storage root.
 *__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](ifileasync#path) property.
@@ -151,7 +151,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[CopyToAsync](ihierarchyitemasync#copytoasync)*
 
-*Defined in [IHierarchyItem.ts:59](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L59)*
+*Defined in IHierarchyItem.ts:59*
 
 Creates a copy of this item with a new name in the destination folder.
 *__exception__*: LockedException Destination item was locked and client did not provide lock token.
@@ -188,7 +188,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[DeleteAsync](ihierarchyitemasync#deleteasync)*
 
-*Defined in [IHierarchyItem.ts:95](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L95)*
+*Defined in IHierarchyItem.ts:95*
 
 Deletes this item.
 *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
@@ -218,7 +218,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[GetPropertiesAsync](ihierarchyitemasync#getpropertiesasync)*
 
-*Defined in [IHierarchyItem.ts:107](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L107)*
+*Defined in IHierarchyItem.ts:107*
 
 Gets values of all properties or selected properties for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -244,7 +244,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[GetPropertyNamesAsync](ihierarchyitemasync#getpropertynamesasync)*
 
-*Defined in [IHierarchyItem.ts:115](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L115)*
+*Defined in IHierarchyItem.ts:115*
 
 Gets names of all properties for this item.
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
@@ -261,7 +261,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[MoveToAsync](ihierarchyitemasync#movetoasync)*
 
-*Defined in [IHierarchyItem.ts:79](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L79)*
+*Defined in IHierarchyItem.ts:79*
 
 Moves this item to the destination folder under a new name.
 *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
@@ -295,7 +295,7 @@ ___
 
 *Inherited from [IContent](icontent).[Read](icontent#read)*
 
-*Defined in [IContent.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L37)*
+*Defined in IContent.ts:37*
 
 Reads the file content from the repository and writes it to the specified stream. By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: Client application can request only a part of a file specifying @b Range header. Download managers may use this header to download single file using several threads at a time.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -321,7 +321,7 @@ ___
 
 *Inherited from [IHierarchyItemAsync](ihierarchyitemasync).[UpdatePropertiesAsync](ihierarchyitemasync#updatepropertiesasync)*
 
-*Defined in [IHierarchyItem.ts:153](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IHierarchyItem.ts#L153)*
+*Defined in IHierarchyItem.ts:153*
 
 Adds, modifies and removes properties for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -368,7 +368,7 @@ ___
 
 *Inherited from [IContent](icontent).[Write](icontent#write)*
 
-*Defined in [IContent.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/IContent.ts#L66)*
+*Defined in IContent.ts:66*
 
 Saves the content of the file from the specified stream to the WebDAV repository.
 *__exception__*: LockedException The file was locked and client did not provide lock token.

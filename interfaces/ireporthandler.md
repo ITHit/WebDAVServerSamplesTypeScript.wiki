@@ -26,7 +26,7 @@ Provides point of extension to REPORT requests.
 
 ▸ **AppliesTo**(item: *[IHierarchyItemAsync](ihierarchyitemasync)*): `boolean`
 
-*Defined in [Extensibility/IReportHandler.ts:21](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IReportHandler.ts#L21)*
+*Defined in Extensibility/IReportHandler.ts:21*
 
 Determines whether this report can be executed for an item.
 
@@ -46,7 +46,7 @@ ___
 
 ▸ **HandleReportAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItemAsync](ihierarchyitemasync)*, reportElement: *`string`*): `Promise`<`any`>
 
-*Defined in [Extensibility/IReportHandler.ts:29](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/IReportHandler.ts#L29)*
+*Defined in Extensibility/IReportHandler.ts:29*
 
 Generates report response.
 

@@ -26,7 +26,7 @@ Type of information being logged.
 
 **All**: 
 
-*Defined in [Logger/LogLevel.ts:12](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L12)*
+*Defined in Logger/LogLevel.ts:12*
 
 All messages will be written to log.
 
@@ -37,7 +37,7 @@ ___
 
 **Debug**: 
 
-*Defined in [Logger/LogLevel.ts:17](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L17)*
+*Defined in Logger/LogLevel.ts:17*
 
 Messages with LogLevel.Debug level will be written to log.
 
@@ -48,7 +48,7 @@ ___
 
 **Error**: 
 
-*Defined in [Logger/LogLevel.ts:32](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L32)*
+*Defined in Logger/LogLevel.ts:32*
 
 Messages with LogLevel.Error level will be written to log.
 
@@ -59,7 +59,7 @@ ___
 
 **Fatal**: 
 
-*Defined in [Logger/LogLevel.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L37)*
+*Defined in Logger/LogLevel.ts:37*
 
 Messages with LogLevel.Fatal level will be written to log.
 
@@ -70,7 +70,7 @@ ___
 
 **Info**: 
 
-*Defined in [Logger/LogLevel.ts:22](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L22)*
+*Defined in Logger/LogLevel.ts:22*
 
 Messages with LogLevel.Info level will be written to log.
 
@@ -81,7 +81,7 @@ ___
 
 **Off**: 
 
-*Defined in [Logger/LogLevel.ts:42](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L42)*
+*Defined in Logger/LogLevel.ts:42*
 
 No messages will be written to log.
 
@@ -92,7 +92,7 @@ ___
 
 **Warn**: 
 
-*Defined in [Logger/LogLevel.ts:27](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L27)*
+*Defined in Logger/LogLevel.ts:27*
 
 Messages with LogLevel.Warn level will be written to log.
 

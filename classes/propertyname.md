@@ -76,7 +76,7 @@ Describes property name.
 
 ⊕ **new PropertyName**(name?: * `undefined` &#124; `string`*, propNamespace?: * `undefined` &#124; `string`*): [PropertyName](propertyname)
 
-*Defined in [PropertyName.ts:208](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L208)*
+*Defined in PropertyName.ts:208*
 
 Initializes new instance.
 
@@ -99,7 +99,7 @@ ___
 
 **● Name**: *`string`*
 
-*Defined in [PropertyName.ts:224](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L224)*
+*Defined in PropertyName.ts:224*
 
 Property local name.
 
@@ -110,7 +110,7 @@ ___
 
 **● Namespace**: *`string`*
 
-*Defined in [PropertyName.ts:221](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L221)*
+*Defined in PropertyName.ts:221*
 
 Property namespace.
 
@@ -121,7 +121,7 @@ ___
 
 **● ACL**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:27](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L27)*
+*Defined in PropertyName.ts:27*
 
 Refers to {@link IAclHierarchyItemAsync#GetAclAsync} {@link IAclHierarchyItemAsync#SetAclAsync} .
 
@@ -132,7 +132,7 @@ ___
 
 **● ACL_RESTRICTIONS**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:32](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L32)*
+*Defined in PropertyName.ts:32*
 
 Refers to {@link IAclHierarchyItemAsync#GetAclRestrictionsAsync} .
 
@@ -143,7 +143,7 @@ ___
 
 **● ALTERNATE_URI_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:35](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L35)*
+*Defined in PropertyName.ts:35*
 
 Is not supported.
 
@@ -154,7 +154,7 @@ ___
 
 **● AUTO_VERSION**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:165](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L165)*
+*Defined in PropertyName.ts:165*
 
 Refers to {@link IVersionableItemAsync#GetAutoVersionAsync}
 
@@ -165,7 +165,7 @@ ___
 
 **● COMMENT**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:45](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L45)*
+*Defined in PropertyName.ts:45*
 
 Refers to {@link IDeltaVItemAsync#GetCommentAsync} .
 
@@ -176,7 +176,7 @@ ___
 
 **● CREATIONDATE**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:50](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L50)*
+*Defined in PropertyName.ts:50*
 
 Refers to {@link IHierarchyItemAsync#Created} .
 
@@ -187,7 +187,7 @@ ___
 
 **● CREATOR_DISPLAYNAME**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:55](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L55)*
+*Defined in PropertyName.ts:55*
 
 Refers to {@link IDeltaVItemAsync#GetCreatorDisplayNameAsync} .
 
@@ -198,7 +198,7 @@ ___
 
 **● CURRENT_USER_PRINCIPAL**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:198](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L198)*
+*Defined in PropertyName.ts:198*
 
 Refers to {@link IAclHierarchyItemAsync#GetCurrentUserPrincipalAsync} .
 
@@ -209,7 +209,7 @@ ___
 
 **● CURRENT_USER_PRIVILEGE_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L60)*
+*Defined in PropertyName.ts:60*
 
 Refers to {@link IAclHierarchyItemAsync#GetCurrentUserPrivilegeSetAsync} .
 
@@ -220,7 +220,7 @@ ___
 
 **● DISPLAYNAME**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:63](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L63)*
+*Defined in PropertyName.ts:63*
 
 Not currently implemented.
 
@@ -231,7 +231,7 @@ ___
 
 **● GETCONTENTLANGUAGE**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L66)*
+*Defined in PropertyName.ts:66*
 
 Not currently implemented.
 
@@ -242,7 +242,7 @@ ___
 
 **● GETCONTENTLENGTH**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:71](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L71)*
+*Defined in PropertyName.ts:71*
 
 Refers to {@link IContentAsync#ContentLength} .
 
@@ -253,7 +253,7 @@ ___
 
 **● GETCONTENTTYPE**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:76](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L76)*
+*Defined in PropertyName.ts:76*
 
 Refers to {@link IContentAsync#ContentType} .
 
@@ -264,7 +264,7 @@ ___
 
 **● GETCTAG**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:146](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L146)*
+*Defined in PropertyName.ts:146*
 
 ___
 <a id="getetag"></a>
@@ -273,7 +273,7 @@ ___
 
 **● GETETAG**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:40](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L40)*
+*Defined in PropertyName.ts:40*
 
 Refers to {@link IContentAsync#Etag} .
 
@@ -284,7 +284,7 @@ ___
 
 **● GETLASTMODIFIED**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:81](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L81)*
+*Defined in PropertyName.ts:81*
 
 Refers to {@link IHierarchyItemAsync#Modified} .
 
@@ -295,7 +295,7 @@ ___
 
 **● GROUP**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:86](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L86)*
+*Defined in PropertyName.ts:86*
 
 Refers to {@link IAclHierarchyItemAsync#GetGroupAsync} .
 
@@ -306,7 +306,7 @@ ___
 
 **● GROUP_MEMBERSHIP**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:96](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L96)*
+*Defined in PropertyName.ts:96*
 
 Refers to {@link IPrincipalAsync#GetGroupMembershipAsync} .
 
@@ -317,7 +317,7 @@ ___
 
 **● GROUP_MEMBER_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:91](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L91)*
+*Defined in PropertyName.ts:91*
 
 Refers to {@link IPrincipalAsync#GetGroupMembersAsync} .
 
@@ -328,7 +328,7 @@ ___
 
 **● INHERITED_ACL_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:101](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L101)*
+*Defined in PropertyName.ts:101*
 
 Refers to {@link IAclHierarchyItemAsync#GetInheritedAclSetAsync} .
 
@@ -339,7 +339,7 @@ ___
 
 **● LOCKDISCOVERY**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:106](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L106)*
+*Defined in PropertyName.ts:106*
 
 Refers to {@link ILockAsync#GetActiveLocksAsync} .
 
@@ -350,7 +350,7 @@ ___
 
 **● OWNER**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:111](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L111)*
+*Defined in PropertyName.ts:111*
 
 Refers to {@link IAclHierarchyItemAsync#GetOwnerAsync} .
 
@@ -361,7 +361,7 @@ ___
 
 **● PRINCIPAL_COLLECTION_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:116](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L116)*
+*Defined in PropertyName.ts:116*
 
 Refers to {@link IAclHierarchyItemAsync#GetPrincipalCollectionSetAsync} .
 
@@ -372,7 +372,7 @@ ___
 
 **● PRINCIPAL_URL**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:121](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L121)*
+*Defined in PropertyName.ts:121*
 
 Is not directly supported. Is the same as {@link IHierarchyItemAsync#Path} .
 
@@ -383,7 +383,7 @@ ___
 
 **● QUOTA_AVAILABLE_BYTES**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:208](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L208)*
+*Defined in PropertyName.ts:208*
 
 Refers to {@link IQuotaAsync#GetAvailableBytesAsync()} .
 
@@ -394,7 +394,7 @@ ___
 
 **● QUOTA_USED_BYTES**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:203](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L203)*
+*Defined in PropertyName.ts:203*
 
 Refers to {@link IQuotaAsync#GetUsedBytesAsync()} .
 
@@ -405,7 +405,7 @@ ___
 
 **● RESOURCE_TYPE**: *[PropertyName](propertyname)* =  new PropertyName(WebdavConstants.PropertyNames.RESOURCETYPE, PropertyName.nsDav)
 
-*Defined in [PropertyName.ts:16](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L16)*
+*Defined in PropertyName.ts:16*
 
 ___
 <a id="supported_lock"></a>
@@ -414,7 +414,7 @@ ___
 
 **● SUPPORTED_LOCK**: *[PropertyName](propertyname)* =  new PropertyName(WebdavConstants.PropertyNames.SUPPORTEDLOCK, PropertyName.nsDav)
 
-*Defined in [PropertyName.ts:17](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L17)*
+*Defined in PropertyName.ts:17*
 
 ___
 <a id="supported_priviledge_set"></a>
@@ -423,7 +423,7 @@ ___
 
 **● SUPPORTED_PRIVILEDGE_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:126](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L126)*
+*Defined in PropertyName.ts:126*
 
 Refers to {@link IAclHierarchyItemAsync#GetSupportedPrivilegeSetAsync} .
 
@@ -434,7 +434,7 @@ ___
 
 **● SUPPORTED_PRIVILEGE_SET**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:193](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L193)*
+*Defined in PropertyName.ts:193*
 
 Refers to {@link IAclHierarchyItemAsync#GetSupportedPrivilegeSetAsync}
 
@@ -445,7 +445,7 @@ ___
 
 **● VERSION_HISTORY**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:188](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L188)*
+*Defined in PropertyName.ts:188*
 
 Refers to {@link IVersionableItemAsync#VersionHistory}
 
@@ -456,7 +456,7 @@ ___
 
 **● VERSION_NAME**: *[PropertyName](propertyname)*
 
-*Defined in [PropertyName.ts:22](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L22)*
+*Defined in PropertyName.ts:22*
 
 Refers to {@link IVersionAsync#VersionName} .
 
@@ -467,7 +467,7 @@ ___
 
 **● nsCalDav**: *`string`* =  WebdavConstants.Constants.CalDAV
 
-*Defined in [PropertyName.ts:13](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L13)*
+*Defined in PropertyName.ts:13*
 
 ___
 <a id="nscalendarserver"></a>
@@ -476,7 +476,7 @@ ___
 
 **● nsCalendarServer**: *`string`* =  Sharing.Constants.CalendarServer
 
-*Defined in [PropertyName.ts:14](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L14)*
+*Defined in PropertyName.ts:14*
 
 ___
 <a id="nscarddav"></a>
@@ -485,7 +485,7 @@ ___
 
 **● nsCardDav**: *`string`* =  WebdavConstants.Constants.CardDAV
 
-*Defined in [PropertyName.ts:15](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L15)*
+*Defined in PropertyName.ts:15*
 
 ___
 <a id="nsdav"></a>
@@ -494,7 +494,7 @@ ___
 
 **● nsDav**: *`string`* =  WebdavConstants.Constants.DAV
 
-*Defined in [PropertyName.ts:12](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L12)*
+*Defined in PropertyName.ts:12*
 
 ___
 
@@ -506,7 +506,7 @@ ___
 
 ▸ **GetHashCode**(): `number`
 
-*Defined in [PropertyName.ts:261](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L261)*
+*Defined in PropertyName.ts:261*
 
 Returns the hash code for this instance.
 
@@ -520,7 +520,7 @@ ___
 
 ▸ **ToString**(): `string`
 
-*Defined in [PropertyName.ts:230](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L230)*
+*Defined in PropertyName.ts:230*
 
 Returns property name as string.
 
@@ -534,7 +534,7 @@ ___
 
 ▸ **equals**(obj: *`Object`*): `boolean`
 
-*Defined in [PropertyName.ts:249](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L249)*
+*Defined in PropertyName.ts:249*
 
 Determines if two property names are equal.
 
@@ -554,7 +554,7 @@ ___
 
 ▸ **Operator**(name1: *[PropertyName](propertyname)*, name2: *[PropertyName](propertyname)*): `boolean`
 
-*Defined in [PropertyName.ts:240](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyName.ts#L240)*
+*Defined in PropertyName.ts:240*
 
 Unequality operator.
 

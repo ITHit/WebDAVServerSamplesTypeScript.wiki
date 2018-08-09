@@ -36,7 +36,7 @@ Represents HTTP response.
 
 setContentEncoding(value: *`BufferEncoding`*): `any`
 
-*Defined in [Extensibility/DavResponse.ts:39](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L39)*
+*Defined in Extensibility/DavResponse.ts:39*
 
 Sets the HTTP character set of the output stream.
 *__value__*: A Encoding object containing information about the character set of the current response.
@@ -56,7 +56,7 @@ ___
 
 setContentLength(value: *`number`*): `any`
 
-*Defined in [Extensibility/DavResponse.ts:45](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L45)*
+*Defined in Extensibility/DavResponse.ts:45*
 
 Sets the content length of the output stream.
 *__value__*: The value of the response's Content-Length header.
@@ -76,7 +76,7 @@ ___
 
 setContentType(value: *`string`*): `any`
 
-*Defined in [Extensibility/DavResponse.ts:33](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L33)*
+*Defined in Extensibility/DavResponse.ts:33*
 
 Sets the HTTP MIME type of the output stream.
 *__value__*: The HTTP MIME type of the output stream.
@@ -96,7 +96,7 @@ ___
 
 getIsClientConnected(): `boolean`
 
-*Defined in [Extensibility/DavResponse.ts:69](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L69)*
+*Defined in Extensibility/DavResponse.ts:69*
 
 Gets a valus indicating whether client is still connected.
 *__remarks__*: Most probably this property will be refreshed only when some data fails to send to client.
@@ -110,7 +110,7 @@ ___
 
 getOutputStream(): `Stream`
 
-*Defined in [Extensibility/DavResponse.ts:51](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L51)*
+*Defined in Extensibility/DavResponse.ts:51*
 
 Enables binary output to the outgoing HTTP content body.
 *__value__*: An IO {@link System.IO.Stream} representing the raw contents of the outgoing HTTP content body.
@@ -124,14 +124,14 @@ ___
 
 getStatusCode(): `number`setStatusCode(value: *`number`*): `any`
 
-*Defined in [Extensibility/DavResponse.ts:20](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L20)*
+*Defined in Extensibility/DavResponse.ts:20*
 
 Gets or sets the HTTP status code of the output returned to the client.
 *__value__*: An Integer representing the status of the HTTP output returned to the client.
 
 **Returns:** `number`
 
-*Defined in [Extensibility/DavResponse.ts:21](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L21)*
+*Defined in Extensibility/DavResponse.ts:21*
 
 Gets or sets the HTTP status code of the output returned to the client.
 
@@ -150,7 +150,7 @@ ___
 
 setStatusDescription(value: *`string`*): `any`
 
-*Defined in [Extensibility/DavResponse.ts:27](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L27)*
+*Defined in Extensibility/DavResponse.ts:27*
 
 Sets the HTTP status string of the output returned to the client.
 *__value__*: A string describing the status of the HTTP output returned to the client.
@@ -173,7 +173,7 @@ ___
 
 ▸ **AddHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in [Extensibility/DavResponse.ts:58](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L58)*
+*Defined in Extensibility/DavResponse.ts:58*
 
 Adds the specified header and value to the HTTP headers for this response.
 
@@ -193,7 +193,7 @@ ___
 
 ▸ **Clear**(): `void`
 
-*Defined in [Extensibility/DavResponse.ts:63](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavResponse.ts#L63)*
+*Defined in Extensibility/DavResponse.ts:63*
 
 Clears all content output from the buffer stream.
 

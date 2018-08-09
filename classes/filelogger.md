@@ -34,7 +34,7 @@ Provides static methods for writing to a log file.
 
 getFileSize(): `number`setFileSize(value: *`number`*): `void`
 
-*Defined in [Logger/FileLogger.ts:61](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L61)*
+*Defined in Logger/FileLogger.ts:61*
 
 Gets and sets maximum log file size in bytes.
 *__value__*: Maximum log file size in bytes. Default is 1048576 bytes.
@@ -43,7 +43,7 @@ Gets and sets maximum log file size in bytes.
 
 **Returns:** `number`
 
-*Defined in [Logger/FileLogger.ts:64](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L64)*
+*Defined in Logger/FileLogger.ts:64*
 
 Gets and sets maximum log file size in bytes.
 
@@ -62,7 +62,7 @@ ___
 
 getLevel(): [LogLevel](loglevel)setLevel(value: *[LogLevel](loglevel)*): `void`
 
-*Defined in [Logger/FileLogger.ts:49](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L49)*
+*Defined in Logger/FileLogger.ts:49*
 
 Gets and sets how much information is written to log file.
 *__value__*: Logging level. Default is Info
@@ -71,7 +71,7 @@ Gets and sets how much information is written to log file.
 
 **Returns:** [LogLevel](loglevel)
 
-*Defined in [Logger/FileLogger.ts:52](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L52)*
+*Defined in Logger/FileLogger.ts:52*
 
 Gets and sets how much information is written to log file.
 
@@ -90,7 +90,7 @@ ___
 
 getLogFile(): `string`setLogFile(value: *`string`*): `void`
 
-*Defined in [Logger/FileLogger.ts:35](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L35)*
+*Defined in Logger/FileLogger.ts:35*
 
 Gets and sets log file name and path.
 *__value__*: Log file name and path.
@@ -101,7 +101,7 @@ Gets and sets log file name and path.
 
 **Returns:** `string`
 
-*Defined in [Logger/FileLogger.ts:38](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L38)*
+*Defined in Logger/FileLogger.ts:38*
 
 Gets and sets log file name and path.
 
@@ -120,7 +120,7 @@ ___
 
 getMaxBackups(): `number`setMaxBackups(value: *`number`*): `void`
 
-*Defined in [Logger/FileLogger.ts:73](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L73)*
+*Defined in Logger/FileLogger.ts:73*
 
 Gets and sets Maximum number of log file backups.
 *__value__*: Amount of log file backups. Default is 1.
@@ -129,7 +129,7 @@ Gets and sets Maximum number of log file backups.
 
 **Returns:** `number`
 
-*Defined in [Logger/FileLogger.ts:76](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L76)*
+*Defined in Logger/FileLogger.ts:76*
 
 Gets and sets Maximum number of log file backups.
 
@@ -151,7 +151,7 @@ ___
 
 ▸ **WriteMessage**(message: *`string`*, level?: *[LogLevel](loglevel)*): `void`
 
-*Defined in [Logger/FileLogger.ts:85](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L85)*
+*Defined in Logger/FileLogger.ts:85*
 
 Wrights a message to a log file with a specified log level.
 
