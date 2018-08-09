@@ -5,9 +5,9 @@
 Represents HTTP method handler.
 *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call {@link DavEngine#RegisterMethodHandler} method passing HTTP method name and object instance implementing. The original handler, if any, is returned from {@link DavEngine#RegisterMethodHandler} method.
 
-*__desc__*: The [ProcessRequestAsync](imethodhandler#processrequestasync) method of this interface is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from {@link DavContextBaseAsync.GetHierarchyItemAsync} is passed to ProcessRequest method as a parameter.
+*__desc__*: The {@link ProcessRequest} method of this interface is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from {@link DavContextBaseAsync#GetHierarchyItemAsync} is passed to ProcessRequest method as a parameter.
 
-*__remarks__*: The handler must call {@link DavContextBaseAsync.BeforeResponseAsync} when all update methods have been called and the handler is about to start writing response.
+*__remarks__*: The handler must call {@link DavContextBase#BeforeResponseAsync} when all update methods have been called and the handler is about to start writing response.
 
 ## Hierarchy
 
@@ -51,7 +51,7 @@ ___
 *Defined in Extensibility/IMethodHandler.ts:48*
 
 Determines whether engine can buffer content to calculate content length.
-*__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngineAsync.CalculateContentLength} is true.
+*__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngine#CalculateContentLength} is true.
 
 ___
 <a id="enableoutputdebuglogging"></a>
@@ -83,7 +83,7 @@ Determines whether this method shall be enlisted in 'supported-method-set' for i
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from {@link DavContextBaseAsync.GetHierarchyItemAsync} or null. |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} or null. |
 
 **Returns:** `boolean`
 indicating whether this handler implementation can handle request for the item.
@@ -98,14 +98,14 @@ ___
 *Defined in Extensibility/IMethodHandler.ts:34*
 
 Enables processing of HTTP Web requests by a custom handler.
-*__remarks__*: The [ProcessRequestAsync](imethodhandler#processrequestasync) method is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from {@link DavContextBaseAsync.GetHierarchyItemAsync} is passed to this method. If {@link DavContextBaseAsync.GetHierarchyItemAsync} returns null the null is passed.
+*__remarks__*: The {@link IMethodHandler#ProcessRequestAsync} method is called by the engine during {@link DavEngine#Run} call. The hierarchy item returned from [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) is passed to this method. If {@link DavContextBase#GetHierarchyItemAsync} returns null the null is passed.
 
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| context | [DavContextBase](davcontextbase) |  Instance of your context class derived from {@link DavContextBaseAsync} class. |
-| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from {@link DavContextBaseAsync.GetHierarchyItemAsync} or null. |
+| context | [DavContextBase](davcontextbase) |  Instance of your context class derived from [DavContextBase](davcontextbase) class. |
+| item | [IHierarchyItemAsync](ihierarchyitemasync) |  Hierarchy item returned from {@link DavContextBase#GetHierarchyItemAsync} or null. |
 
 **Returns:** `Promise`<`any`>
 

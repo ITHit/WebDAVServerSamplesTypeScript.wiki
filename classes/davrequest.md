@@ -7,7 +7,7 @@ Represents an incoming HTTP request.
 
 *__param__*: [ClientLockTokens](davrequest#clientlocktokens) property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
 
-*__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of {@link DavContextBaseAsync} optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to {@link DavContextBaseAsync} constructor.
+*__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of [DavContextBase](davcontextbase) optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to [DavContextBase](davcontextbase) constructor.
 
 ## Hierarchy
 
@@ -58,7 +58,7 @@ getClientLockTokens(): `IList`<`string`>
 Gets a list of lock tokens submitted by client.
 *__value__*: StringCollection object containing collection of lock tokens submitted by client.
 
-*__remarks__*: ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILockAsync#LockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
+*__remarks__*: ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILock#LockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
 
 **Returns:** `IList`<`string`>
 

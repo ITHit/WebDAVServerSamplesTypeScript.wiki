@@ -3,7 +3,7 @@
 # Interface: IPropertyHandler
 
 Provides point of extension to PROPFIND, PROPPATCH requests.
-*__remarks__*: If you need to implement your own live property, implement this interface and register it with {@link DavEngineAsync#RegisterPropertyHandler} method. Engine will call this handler when it needs to read/write the property.
+*__remarks__*: If you need to implement your own live property, implement this interface and register it with {@link DavEngine#RegisterPropertyHandler} method. Engine will call this handler when it needs to read/write the property.
 
 ## Hierarchy
 

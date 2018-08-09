@@ -3,7 +3,7 @@
 # Interface: IFolderAsync
 
 Represents a folder in the WebDAV repository.
-*__remarks__*: Defines the properties and methods that WebDAV server folder objects must implement. In addition to methods and properties provided by [IHierarchyItemAsync](ihierarchyitemasync) and [IItemCollectionAsync](iitemcollectionasync) this interface also provides methods for creating WebDAV items (folders and files).
+*__remarks__*: Defines the properties and methods that WebDAV server folder objects must implement. In addition to methods and properties provided by {@link IHierarchyItem} and {@link IItemCollection} this interface also provides methods for creating WebDAV items (folders and files).
 
 ## Hierarchy
 
@@ -151,7 +151,7 @@ Creates new WebDAV file with the specified name in this folder.
 
 *__exception__*: DavException In other cases.
 
-*__remarks__*: You must create a file in your repository during this call. After calling this method Engine calls {@link IContentAsync#WriteAsync}.
+*__remarks__*: You must create a file in your repository during this call. After calling this method Engine calls {@link IContent#WriteAsync}.
 
 **Parameters:**
 
@@ -237,7 +237,7 @@ Gets direct children of this folder.
 | propNames | `Array`<[PropertyName](propertyname)> |  List of properties requested by the client. |
 
 **Returns:** `Promise`<[IHierarchyItemAsync](ihierarchyitemasync)>
-with {@link IHierarchyItemAsync}  items. Each item is a file or folder item.
+with {@link IHierarchyItem}  items. Each item is a file or folder item.
 
 ___
 <a id="getpropertiesasync"></a>
@@ -341,7 +341,7 @@ Adds, modifies and removes properties for this item.
 
 *__exception__*: DavException In other cases.
 
-*__remarks__*: In your [UpdatePropertiesAsync](ifolderasync#updatepropertiesasync) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
+*__remarks__*: In your {@link IHierarchyItem#UpdatePropertiesAsync} implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
 *   {@link IAclHierarchyItemAsync#SetOwnerAsync(IPrincipalAsync)}
 *   {@link IAclHierarchyItemAsync#SetGroupAsync(IPrincipalAsync)}
@@ -349,9 +349,9 @@ Adds, modifies and removes properties for this item.
 *   {@link IDeltaVItemAsync#SetCommentAsync(string)}
 *   {@link IDeltaVItemAsync#SetCreatorDisplayNameAsync(string)}
 *   {@link IPrincipalAsync#SetGroupMembersAsync(IList{IPrincipalAsync})}
-*   {@link IHierarchyItemAsync#UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status {@link DavStatus#FAILED_DEPENDENCY}
+*   {@link IHierarchyItem#UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status {@link DavStatus#FAILED_DEPENDENCY}
 
-*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in {@link DavContextBaseAsync#BeforeResponseAsync} .
+*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in {@link DavContextBase#BeforeResponseAsync} .
 
 **Parameters:**
 
@@ -359,7 +359,7 @@ Adds, modifies and removes properties for this item.
 | ------ | ------ | ------ |
 | setProps | `Array`<[PropertyValue](propertyvalue)> |  List of properties to be set. |
 | delProps | `Array`<[PropertyName](propertyname)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBaseAsync#BeforeResponseAsync} , add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBase#BeforeResponseAsync} , add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `Promise`<`any`>
 

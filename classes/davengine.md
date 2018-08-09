@@ -3,15 +3,15 @@
 # Class: DavEngine
 
 The DavEngine class provides the core implementation for WebDAV engine.
-*__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItemAsync](ihierarchyitemasync) , [IFolderAsync](ifolderasync), [IFileAsync](ifileasync) and other) and finally generates XML response.
+*__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ({@link IHierarchyItem} , [IFolderAsync](ifolderasync), [IFileAsync](ifileasync) and other) and finally generates XML response.
 
-*__desc__*: In each HTTP request you will create separate instance of your class derived from {@link DavContextBaseAsync} class and pass it to the {@link DavEngineAsync.RunAsync} method. Via the context, engine receives all necessary information about hosting environment.
+*__desc__*: In each HTTP request you will create separate instance of your class derived from [DavContextBase](davcontextbase) class and pass it to the {@link DavEngine#RunAsync} method. Via the context, engine receives all necessary information about hosting environment.
 
 *__desc__*: You must set [License](davengine#license) property before you can use the engine.
 
-*__desc__*: All updates invoked within one request execution shall be inside one transactions. Transaction can be committed or rollbacked in {@link DavContextBaseAsync.BeforeResponseAsync} method, which is called right before starting sending response to client. After this method is called, no methods of interfaces which update state will be called. However methods which read state can be called.
+*__desc__*: All updates invoked within one request execution shall be inside one transactions. Transaction can be committed or rollbacked in {@link DavContextBase#BeforeResponseAsync} method, which is called right before starting sending response to client. After this method is called, no methods of interfaces which update state will be called. However methods which read state can be called.
 
-*__threadsafety__*: Method [RunAsync](davengine#runasync) is threadsafe. All other members are not threadsafe. You can create a single instance of DavEngine, initialize it onces and use to serve all requests from different threads.
+*__threadsafety__*: Method {@link DavEngine#RunAsync} is threadsafe. All other members are not threadsafe. You can create a single instance of DavEngine, initialize it onces and use to serve all requests from different threads.
 
 ## Hierarchy
 
@@ -53,7 +53,7 @@ The DavEngine class provides the core implementation for WebDAV engine.
 
 ⊕ **new DavEngine**(): [DavEngine](davengine)
 
-*Defined in DavEngine.ts:105*
+*Defined in DavEngine.ts:106*
 
 Initializes a new instance of the DavEngine class.
 
@@ -69,7 +69,7 @@ ___
 
 **● AllowOffice12Versioning**: *`boolean`*
 
-*Defined in DavEngine.ts:105*
+*Defined in DavEngine.ts:106*
 
 ___
 <a id="autoputunderversioncontrol"></a>
@@ -78,14 +78,14 @@ ___
 
 **● AutoPutUnderVersionControl**: *`boolean`*
 
-*Defined in DavEngine.ts:79*
+*Defined in DavEngine.ts:80*
 
 Determines if placing file under version control is automatic.
 *__value__*: Boolean value indicating if items must be put under version control before content or properties update. Default is true.
 
 *__remarks__*: Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
 
-*__remarks__*: If this property is true the {@link IVersionableItemAsync.PutUnderVersionControlAsync} will be called after item is created and prior item content or properties update.
+*__remarks__*: If this property is true the {@link IVersionableItemAsync#PutUnderVersionControlAsync} will be called after item is created and prior item content or properties update.
 
 ___
 <a id="calculatecontentlength"></a>
@@ -94,12 +94,12 @@ ___
 
 **● CalculateContentLength**: *`boolean`*
 
-*Defined in DavEngine.ts:57*
+*Defined in DavEngine.ts:58*
 
 Indicates if response content length is calculated. Default is true.
-*__value__*: Boolean value indicating if content length will be calculated in [RunAsync](davengine#runasync) method. Default is true.
+*__value__*: Boolean value indicating if content length will be calculated in {@link DavEngine#RunAsync} method. Default is true.
 
-*__remarks__*: If this property is set to true engine will calculate output content length and set [DavResponse.ContentLength](davresponse#contentlength) property before returning from [RunAsync](davengine#runasync) method. If you would like to send chunked responses you must set this property to false.
+*__remarks__*: If this property is set to true engine will calculate output content length and set {@link DavResponse#ContentLength} property before returning from [RunAsync](davengine#runasync) method. If you would like to send chunked responses you must set this property to false.
 
 *__remarks__*: ASP.NET will send chunked responses only to GET verb if HttpContext.Current.Response.BufferOutput = false and request is HTTP 1.1. Responses to all other verbs will not be chunked.
 
@@ -114,7 +114,7 @@ ___
 
 **● ContentEncoding**: *`BufferEncoding`*
 
-*Defined in DavEngine.ts:86*
+*Defined in DavEngine.ts:87*
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
 *__value__*: A Encoding object that contains information about the character set of the response. Default is UTF-8.
@@ -126,7 +126,7 @@ ___
 
 **● CorsAllowedFor**: *`string`*
 
-*Defined in DavEngine.ts:68*
+*Defined in DavEngine.ts:69*
 
 Enables or disables CORS.
 *__remarks__*: If this property is set to _CORS will be enabled for in all domains. In this case, if the Origin request header is available the Engine will extract the value of the Origin header and set the Access-Control-Allow-Origin header to the value of the Origin header. If Origin header is not available the Access-Control-Allow-Origin header will be set to '_'.
@@ -144,7 +144,7 @@ ___
 
 **● License**: *`string`*
 
-*Defined in DavEngine.ts:41*
+*Defined in DavEngine.ts:42*
 
 Gets or sets the license text.
 *__value__*: License string.
@@ -156,7 +156,7 @@ ___
 
 **● Logger**: *[ILogger](ilogger)*
 
-*Defined in DavEngine.ts:98*
+*Defined in DavEngine.ts:99*
 
 ILogger instance which engine will use for logging.
 *__remarks__*: By default this is [DefaultLoggerImpl](defaultloggerimpl) .
@@ -168,7 +168,7 @@ ___
 
 **● OutputXmlFormatting**: *`boolean`*
 
-*Defined in DavEngine.ts:103*
+*Defined in DavEngine.ts:104*
 
 Specifies whether XML written to the output will be formatted. Default is @b false.
 
@@ -179,7 +179,7 @@ ___
 
 **● UseFullUris**: *`boolean`*
 
-*Defined in DavEngine.ts:92*
+*Defined in DavEngine.ts:93*
 
 Specifies whether engine shall use full or relative urls. Default is true.
 *__remarks__*: By default full urls are used.
@@ -194,7 +194,7 @@ ___
 
 ▸ **RegisterMethodHandler**(method: *`string`*, handler: *[IMethodHandler](imethodhandler)*): [IMethodHandler](imethodhandler)
 
-*Defined in DavEngine.ts:129*
+*Defined in DavEngine.ts:130*
 
 Registers custom method handler.
 *__remarks__*: Using this method you can register custom method handler to be called by the engine. If the handler for the specified method was already defined it is returned from this method.
@@ -204,7 +204,7 @@ Registers custom method handler.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | method | `string` |  HTTP verb. |
-| handler | [IMethodHandler](imethodhandler) |  Custom handled implementing {@link IMethodHandlerAsync} interface. |
+| handler | [IMethodHandler](imethodhandler) |  Custom handled implementing [IMethodHandler](imethodhandler) interface. |
 
 **Returns:** [IMethodHandler](imethodhandler)
 Original handler if any.
@@ -216,7 +216,7 @@ ___
 
 ▸ **RegisterOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ioptionshandler)*): [IOptionsHandler](ioptionshandler)
 
-*Defined in DavEngine.ts:160*
+*Defined in DavEngine.ts:161*
 
 Registers custom options handler.
 *__remarks__*: Using this method you can register custom options handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
@@ -238,7 +238,7 @@ ___
 
 ▸ **RegisterPropertyHandler**(propName: *[PropertyName](propertyname)*, handler: *[IPropertyHandler](ipropertyhandler)*): [IPropertyHandler](ipropertyhandler)
 
-*Defined in DavEngine.ts:146*
+*Defined in DavEngine.ts:147*
 
 Registers custom property handler.
 *__remarks__*: Property handler allows formatting of property values to XML and reading property values from XML. Using this method you can register custom property handler to be called by the engine. If the handler for the specified property was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
@@ -248,7 +248,7 @@ Registers custom property handler.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | propName | [PropertyName](propertyname) |  Property name. |
-| handler | [IPropertyHandler](ipropertyhandler) |  Custom handled implementing {@link IPropertyHandlerAsync} interface. |
+| handler | [IPropertyHandler](ipropertyhandler) |  Custom handled implementing [IPropertyHandler](ipropertyhandler) interface. |
 
 **Returns:** [IPropertyHandler](ipropertyhandler)
 Original handler if any.
@@ -260,7 +260,7 @@ ___
 
 ▸ **RegisterReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ireporthandler)*): [IReportHandler](ireporthandler)
 
-*Defined in DavEngine.ts:176*
+*Defined in DavEngine.ts:177*
 
 Registers custom report handler.
 *__remarks__*: Using this method you can register custom report handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
@@ -283,16 +283,16 @@ ___
 
 ▸ **RunAsync**(context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
 
-*Defined in DavEngine.ts:190*
+*Defined in DavEngine.ts:191*
 
 Processes WebDAV request and generates WebDAV response.
-*__example__*: You must call Run method in each request to your WebDAV server passing your context class derived from {@link DavContextBaseAsync} as input parameter.
+*__desc__*: You must call Run method in each request to your WebDAV server passing your context class derived from [DavContextBase](davcontextbase) as input parameter.
 
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| context | [DavContextBase](davcontextbase) |  Instance of your context class derived from {@link DavContextBaseAsync} class. |
+| context | [DavContextBase](davcontextbase) |  Instance of your context class derived from [DavContextBase](davcontextbase) class. |
 
 **Returns:** `Promise`<`any`>
 

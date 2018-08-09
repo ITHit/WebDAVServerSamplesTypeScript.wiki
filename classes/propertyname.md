@@ -178,7 +178,7 @@ ___
 
 *Defined in PropertyName.ts:50*
 
-Refers to {@link IHierarchyItemAsync#Created} .
+Refers to {@link IHierarchyItem#Created} .
 
 ___
 <a id="creator_displayname"></a>
@@ -244,7 +244,7 @@ ___
 
 *Defined in PropertyName.ts:71*
 
-Refers to {@link IContentAsync#ContentLength} .
+Refers to {@link IContent#ContentLength} .
 
 ___
 <a id="getcontenttype"></a>
@@ -255,7 +255,7 @@ ___
 
 *Defined in PropertyName.ts:76*
 
-Refers to {@link IContentAsync#ContentType} .
+Refers to {@link IContent#ContentType} .
 
 ___
 <a id="getctag"></a>
@@ -275,7 +275,7 @@ ___
 
 *Defined in PropertyName.ts:40*
 
-Refers to {@link IContentAsync#Etag} .
+Refers to {@link IContent#Etag} .
 
 ___
 <a id="getlastmodified"></a>
@@ -286,7 +286,7 @@ ___
 
 *Defined in PropertyName.ts:81*
 
-Refers to {@link IHierarchyItemAsync#Modified} .
+Refers to {@link IHierarchyItem#Modified} .
 
 ___
 <a id="group"></a>
@@ -458,7 +458,7 @@ ___
 
 *Defined in PropertyName.ts:22*
 
-Refers to {@link IVersionAsync#VersionName} .
+Refers to {@link IVersion#VersionName} .
 
 ___
 <a id="nscaldav"></a>

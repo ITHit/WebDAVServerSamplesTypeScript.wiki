@@ -3,7 +3,7 @@
 # Interface: IFileAsync
 
 Represents a file in the WebDAV repository.
-*__remarks__*: This interface represents a file in a repository. This is a marker interface derived from {@link IContentAsync} and [IHierarchyItemAsync](ihierarchyitemasync) , it does not add any additional properties or methods. {@link IContentAsync#ContentType} property must return the MIME type of the file.
+*__remarks__*: This interface represents a file in a repository. This is a marker interface derived from [IContent](icontent) and {@link IHierarchyItem} , it does not add any additional properties or methods. {@link IContent#ContentType} property must return the MIME type of the file.
 
 ## Hierarchy
 
@@ -337,7 +337,7 @@ Adds, modifies and removes properties for this item.
 
 *__exception__*: DavException In other cases.
 
-*__remarks__*: In your [UpdatePropertiesAsync](ifileasync#updatepropertiesasync) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
+*__remarks__*: In your {@link IHierarchyItem#UpdatePropertiesAsync} implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
 *   {@link IAclHierarchyItemAsync#SetOwnerAsync(IPrincipalAsync)}
 *   {@link IAclHierarchyItemAsync#SetGroupAsync(IPrincipalAsync)}
@@ -345,9 +345,9 @@ Adds, modifies and removes properties for this item.
 *   {@link IDeltaVItemAsync#SetCommentAsync(string)}
 *   {@link IDeltaVItemAsync#SetCreatorDisplayNameAsync(string)}
 *   {@link IPrincipalAsync#SetGroupMembersAsync(IList{IPrincipalAsync})}
-*   {@link IHierarchyItemAsync#UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status {@link DavStatus#FAILED_DEPENDENCY}
+*   {@link IHierarchyItem#UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status {@link DavStatus#FAILED_DEPENDENCY}
 
-*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in {@link DavContextBaseAsync#BeforeResponseAsync} .
+*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in {@link DavContextBase#BeforeResponseAsync} .
 
 **Parameters:**
 
@@ -355,7 +355,7 @@ Adds, modifies and removes properties for this item.
 | ------ | ------ | ------ |
 | setProps | `Array`<[PropertyValue](propertyvalue)> |  List of properties to be set. |
 | delProps | `Array`<[PropertyName](propertyname)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBaseAsync#BeforeResponseAsync} , add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBase#BeforeResponseAsync} , add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `Promise`<`any`>
 
