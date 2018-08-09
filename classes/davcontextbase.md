@@ -3,11 +3,11 @@
 # Class: DavContextBase
 
 Serves as the abstract base class for WebDAV context.
-*__remarks__*: Context holds request, response and provides item factory method {@link DavContextBase#GetHierarchyItemAsync} .
+*__remarks__*: Context holds request, response and provides item factory method [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) .
 
-*__remarks__*: When you inherit from WebDAV Context class, you must override {@link DavContextBase#GetHierarchyItemAsync} method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
+*__remarks__*: When you inherit from WebDAV Context class, you must override [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
 
-*__remarks__*: In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to {@link DavEngine#RunAsync}
+*__remarks__*: In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to [DavEngine.RunAsync](davengine#runasync)
 
 *__remarks__*: You can implement your own request and response classes to run the Engine in virtually any hosting environment.
 
@@ -84,7 +84,7 @@ ___
 *Defined in DavContextBase.ts:32*
 
 Exception which occurred during request execution.
-*__remarks__*: This can be either exception raised by your implementation or exception raised be engine internally. In your {@link DavContextBase#BeforeResponse} implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
+*__remarks__*: This can be either exception raised by your implementation or exception raised be engine internally. In your [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
 
 *__remarks__*: This exception will be sent to client.
 
@@ -131,7 +131,7 @@ This method is called right before engine starts writing response.
 
 *__remarks__*: This method can be overriden to either commit or rollback transaction.
 
-*__remarks__*: In your implementation of [IMethodHandler](imethodhandler) you need to call {@link DavContextBase#EnsureBeforeResponseWasCalledAsync} instead of this method to avoid double execution.
+*__remarks__*: In your implementation of [IMethodHandler](imethodhandler) you need to call [DavContextBase.EnsureBeforeResponseWasCalledAsync](davcontextbase#ensurebeforeresponsewascalledasync) instead of this method to avoid double execution.
 
 **Returns:** `Promise`<`void`>
 
@@ -144,7 +144,7 @@ ___
 
 *Defined in DavContextBase.ts:83*
 
-Calls {@link DavContextBase#BeforeResponseAsync} only first time this method is invoked.
+Calls [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) only first time this method is invoked.
 
 **Returns:** `Promise`<`void`>
 

@@ -123,7 +123,7 @@ ___
 
 *Defined in PropertyName.ts:27*
 
-Refers to {@link IAclHierarchyItemAsync#GetAclAsync} {@link IAclHierarchyItemAsync#SetAclAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetAclAsync} {@link IAclHierarchyItemAsync.SetAclAsync} .
 
 ___
 <a id="acl_restrictions"></a>
@@ -134,7 +134,7 @@ ___
 
 *Defined in PropertyName.ts:32*
 
-Refers to {@link IAclHierarchyItemAsync#GetAclRestrictionsAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetAclRestrictionsAsync} .
 
 ___
 <a id="alternate_uri_set"></a>
@@ -156,7 +156,7 @@ ___
 
 *Defined in PropertyName.ts:165*
 
-Refers to {@link IVersionableItemAsync#GetAutoVersionAsync}
+Refers to {@link IVersionableItemAsync.GetAutoVersionAsync}
 
 ___
 <a id="comment"></a>
@@ -167,7 +167,7 @@ ___
 
 *Defined in PropertyName.ts:45*
 
-Refers to {@link IDeltaVItemAsync#GetCommentAsync} .
+Refers to {@link IDeltaVItemAsync.GetCommentAsync} .
 
 ___
 <a id="creationdate"></a>
@@ -178,7 +178,7 @@ ___
 
 *Defined in PropertyName.ts:50*
 
-Refers to {@link IHierarchyItem#Created} .
+Refers to [IHierarchyItem.Created](ihierarchyitem#created) .
 
 ___
 <a id="creator_displayname"></a>
@@ -189,7 +189,7 @@ ___
 
 *Defined in PropertyName.ts:55*
 
-Refers to {@link IDeltaVItemAsync#GetCreatorDisplayNameAsync} .
+Refers to {@link IDeltaVItemAsync.GetCreatorDisplayNameAsync} .
 
 ___
 <a id="current_user_principal"></a>
@@ -200,7 +200,7 @@ ___
 
 *Defined in PropertyName.ts:198*
 
-Refers to {@link IAclHierarchyItemAsync#GetCurrentUserPrincipalAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetCurrentUserPrincipalAsync} .
 
 ___
 <a id="current_user_privilege_set"></a>
@@ -211,7 +211,7 @@ ___
 
 *Defined in PropertyName.ts:60*
 
-Refers to {@link IAclHierarchyItemAsync#GetCurrentUserPrivilegeSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetCurrentUserPrivilegeSetAsync} .
 
 ___
 <a id="displayname"></a>
@@ -244,7 +244,7 @@ ___
 
 *Defined in PropertyName.ts:71*
 
-Refers to {@link IContent#ContentLength} .
+Refers to [IContent.ContentLength](icontent#contentlength) .
 
 ___
 <a id="getcontenttype"></a>
@@ -255,7 +255,7 @@ ___
 
 *Defined in PropertyName.ts:76*
 
-Refers to {@link IContent#ContentType} .
+Refers to [IContent.ContentType](icontent#contenttype) .
 
 ___
 <a id="getctag"></a>
@@ -275,7 +275,7 @@ ___
 
 *Defined in PropertyName.ts:40*
 
-Refers to {@link IContent#Etag} .
+Refers to [IContent.Etag](icontent#etag) .
 
 ___
 <a id="getlastmodified"></a>
@@ -286,7 +286,7 @@ ___
 
 *Defined in PropertyName.ts:81*
 
-Refers to {@link IHierarchyItem#Modified} .
+Refers to [IHierarchyItem.Modified](ihierarchyitem#modified) .
 
 ___
 <a id="group"></a>
@@ -297,7 +297,7 @@ ___
 
 *Defined in PropertyName.ts:86*
 
-Refers to {@link IAclHierarchyItemAsync#GetGroupAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetGroupAsync} .
 
 ___
 <a id="group_membership"></a>
@@ -308,7 +308,7 @@ ___
 
 *Defined in PropertyName.ts:96*
 
-Refers to {@link IPrincipalAsync#GetGroupMembershipAsync} .
+Refers to {@link IPrincipalAsync.GetGroupMembershipAsync} .
 
 ___
 <a id="group_member_set"></a>
@@ -319,7 +319,7 @@ ___
 
 *Defined in PropertyName.ts:91*
 
-Refers to {@link IPrincipalAsync#GetGroupMembersAsync} .
+Refers to {@link IPrincipalAsync.GetGroupMembersAsync} .
 
 ___
 <a id="inherited_acl_set"></a>
@@ -330,7 +330,7 @@ ___
 
 *Defined in PropertyName.ts:101*
 
-Refers to {@link IAclHierarchyItemAsync#GetInheritedAclSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetInheritedAclSetAsync} .
 
 ___
 <a id="lockdiscovery"></a>
@@ -341,7 +341,7 @@ ___
 
 *Defined in PropertyName.ts:106*
 
-Refers to {@link ILockAsync#GetActiveLocksAsync} .
+Refers to {@link ILockAsync.GetActiveLocksAsync} .
 
 ___
 <a id="owner"></a>
@@ -352,7 +352,7 @@ ___
 
 *Defined in PropertyName.ts:111*
 
-Refers to {@link IAclHierarchyItemAsync#GetOwnerAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetOwnerAsync} .
 
 ___
 <a id="principal_collection_set"></a>
@@ -363,7 +363,7 @@ ___
 
 *Defined in PropertyName.ts:116*
 
-Refers to {@link IAclHierarchyItemAsync#GetPrincipalCollectionSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetPrincipalCollectionSetAsync} .
 
 ___
 <a id="principal_url"></a>
@@ -374,7 +374,7 @@ ___
 
 *Defined in PropertyName.ts:121*
 
-Is not directly supported. Is the same as {@link IHierarchyItem#Path} .
+Is not directly supported. Is the same as [IHierarchyItem.Path](ihierarchyitem#path) .
 
 ___
 <a id="quota_available_bytes"></a>
@@ -385,7 +385,7 @@ ___
 
 *Defined in PropertyName.ts:208*
 
-Refers to {@link IQuotaAsync#GetAvailableBytesAsync()} .
+Refers to {@link IQuotaAsync.GetAvailableBytesAsync()} .
 
 ___
 <a id="quota_used_bytes"></a>
@@ -396,7 +396,7 @@ ___
 
 *Defined in PropertyName.ts:203*
 
-Refers to {@link IQuotaAsync#GetUsedBytesAsync()} .
+Refers to {@link IQuotaAsync.GetUsedBytesAsync()} .
 
 ___
 <a id="resource_type"></a>
@@ -425,7 +425,7 @@ ___
 
 *Defined in PropertyName.ts:126*
 
-Refers to {@link IAclHierarchyItemAsync#GetSupportedPrivilegeSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetSupportedPrivilegeSetAsync} .
 
 ___
 <a id="supported_privilege_set"></a>
@@ -436,7 +436,7 @@ ___
 
 *Defined in PropertyName.ts:193*
 
-Refers to {@link IAclHierarchyItemAsync#GetSupportedPrivilegeSetAsync}
+Refers to {@link IAclHierarchyItemAsync.GetSupportedPrivilegeSetAsync}
 
 ___
 <a id="version_history"></a>
@@ -447,7 +447,7 @@ ___
 
 *Defined in PropertyName.ts:188*
 
-Refers to {@link IVersionableItemAsync#VersionHistory}
+Refers to {@link IVersionableItemAsync.VersionHistory}
 
 ___
 <a id="version_name"></a>
@@ -458,7 +458,7 @@ ___
 
 *Defined in PropertyName.ts:22*
 
-Refers to {@link IVersion#VersionName} .
+Refers to {@link IVersion.VersionName} .
 
 ___
 <a id="nscaldav"></a>

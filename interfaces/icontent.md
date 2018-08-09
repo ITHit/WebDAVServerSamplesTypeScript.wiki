@@ -115,7 +115,7 @@ Saves the content of the file from the specified stream to the WebDAV repository
 
 *__desc__*: When client uploads file to IIS, ASP.NET first creates the file in a the temporary upload directory. Only when the entire file is uploaded to server you can read its content from stream. By default ASP.NET uploads files to @b %FrameworkInstallLocation%\\Temporary ASP.NET Files folder. You must make sure you have enough disk space to keep temporary files uploaded to your server. To change this folder location add the following section to your web.config file
 
-*__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload#PutUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
+*__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload.PutUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
 
 **Parameters:**
 

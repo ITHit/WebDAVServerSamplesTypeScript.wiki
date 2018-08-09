@@ -5,13 +5,13 @@
 The DavEngine class provides the core implementation for WebDAV engine.
 *__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItem](ihierarchyitem) , [IFolder](ifolder), [IFile](ifile) and other) and finally generates XML response.
 
-*__desc__*: In each HTTP request you will create separate instance of your class derived from [DavContextBase](davcontextbase) class and pass it to the {@link DavEngine#RunAsync} method. Via the context, engine receives all necessary information about hosting environment.
+*__desc__*: In each HTTP request you will create separate instance of your class derived from [DavContextBase](davcontextbase) class and pass it to the [DavEngine.RunAsync](davengine#runasync) method. Via the context, engine receives all necessary information about hosting environment.
 
 *__desc__*: You must set [License](davengine#license) property before you can use the engine.
 
-*__desc__*: All updates invoked within one request execution shall be inside one transactions. Transaction can be committed or rollbacked in {@link DavContextBase#BeforeResponseAsync} method, which is called right before starting sending response to client. After this method is called, no methods of interfaces which update state will be called. However methods which read state can be called.
+*__desc__*: All updates invoked within one request execution shall be inside one transactions. Transaction can be committed or rollbacked in [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) method, which is called right before starting sending response to client. After this method is called, no methods of interfaces which update state will be called. However methods which read state can be called.
 
-*__threadsafety__*: Method {@link DavEngine#RunAsync} is threadsafe. All other members are not threadsafe. You can create a single instance of DavEngine, initialize it onces and use to serve all requests from different threads.
+*__threadsafety__*: Method [DavEngine.RunAsync](davengine#runasync) is threadsafe. All other members are not threadsafe. You can create a single instance of DavEngine, initialize it onces and use to serve all requests from different threads.
 
 ## Hierarchy
 
@@ -85,7 +85,7 @@ Determines if placing file under version control is automatic.
 
 *__remarks__*: Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
 
-*__remarks__*: If this property is true the {@link IVersionableItemAsync#PutUnderVersionControlAsync} will be called after item is created and prior item content or properties update.
+*__remarks__*: If this property is true the {@link IVersionableItemAsync.PutUnderVersionControlAsync} will be called after item is created and prior item content or properties update.
 
 ___
 <a id="calculatecontentlength"></a>
@@ -97,9 +97,9 @@ ___
 *Defined in DavEngine.ts:58*
 
 Indicates if response content length is calculated. Default is true.
-*__value__*: Boolean value indicating if content length will be calculated in {@link DavEngine#RunAsync} method. Default is true.
+*__value__*: Boolean value indicating if content length will be calculated in [DavEngine.RunAsync](davengine#runasync) method. Default is true.
 
-*__remarks__*: If this property is set to true engine will calculate output content length and set {@link DavResponse#ContentLength} property before returning from [RunAsync](davengine#runasync) method. If you would like to send chunked responses you must set this property to false.
+*__remarks__*: If this property is set to true engine will calculate output content length and set [DavResponse.ContentLength](davresponse#contentlength) property before returning from [RunAsync](davengine#runasync) method. If you would like to send chunked responses you must set this property to false.
 
 *__remarks__*: ASP.NET will send chunked responses only to GET verb if HttpContext.Current.Response.BufferOutput = false and request is HTTP 1.1. Responses to all other verbs will not be chunked.
 

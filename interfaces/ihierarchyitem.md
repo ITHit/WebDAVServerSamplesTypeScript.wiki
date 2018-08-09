@@ -3,7 +3,7 @@
 # Interface: IHierarchyItem
 
 Represents one item (file, folder) in the WebDAV repository.
-*__remarks__*: Defines the properties and methods common to all WebDAV folders and files. {@link IHierarchyItem#Created} and {@link IHierarchyItem#Modified} properties must return Universal Coordinated Time (UTC). {@link IHierarchyItem#GetPropertiesAsync(IList, bool)} and {@link IHierarchyItem#UpdatePropertiesAsync(IList,IList, MultistatusException)} are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See {@link IHierarchyItem#CopyToAsync(IItemCollection, string, bool, MultistatusException)} , {@link IHierarchyItem#MoveToAsync(IItemCollection, string, MultistatusException)} and {@link IHierarchyItem#DeleteAsync(MultistatusException)} methods. Your file items must implement [IFile](ifile) interface, folder items - [IFolder](ifolder) interface.
+*__remarks__*: Defines the properties and methods common to all WebDAV folders and files. [IHierarchyItem.Created](ihierarchyitem#created) and [IHierarchyItem.Modified](ihierarchyitem#modified) properties must return Universal Coordinated Time (UTC). {@link IHierarchyItem.GetPropertiesAsync(IList, bool)} and {@link IHierarchyItem.UpdatePropertiesAsync(IList,IList, MultistatusException)} are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See {@link IHierarchyItem.CopyToAsync(IItemCollection, string, bool, MultistatusException)} , {@link IHierarchyItem.MoveToAsync(IItemCollection, string, MultistatusException)} and {@link IHierarchyItem.DeleteAsync(MultistatusException)} methods. Your file items must implement [IFile](ifile) interface, folder items - [IFolder](ifolder) interface.
 
 ## Hierarchy
 
@@ -78,7 +78,7 @@ ___
 *Defined in IHierarchyItem.ts:166*
 
 Unique item path in the repository relative to storage root.
-*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest#ApplicationPath} property and attach it to url returned by [Path](ihierarchyitem#path) property.
+*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](davrequest#applicationpath) property and attach it to url returned by [Path](ihierarchyitem#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
 
@@ -105,7 +105,7 @@ Creates a copy of this item with a new name in the destination folder.
 
 *__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
 
-*__exception__*: DavException In other cases. Possible status value is {@link DavStatus#CONFLICT} if destination folder doesn't exist.
+*__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](davstatus#conflict) if destination folder doesn't exist.
 
 *__remarks__*: If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
 
@@ -118,7 +118,7 @@ Creates a copy of this item with a new name in the destination folder.
 | destFolder | [IItemCollection](iitemcollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string, DavException)} . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string, DavException)} . |
 
 **Returns:** `Promise`<`any`>
 
@@ -140,13 +140,13 @@ Deletes this item.
 
 *__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
 
-*__exception__*: DavException In other cases. Possible status value is {@link DavStatus#CONFLICT} if destination folder doesn't exist.
+*__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](davstatus#conflict) if destination folder doesn't exist.
 
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,DavException)} . |
+| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,DavException)} . |
 
 **Returns:** `Promise`<`any`>
 
@@ -207,7 +207,7 @@ Moves this item to the destination folder under a new name.
 
 *__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
 
-*__exception__*: DavException In other cases. Possible status value is {@link DavStatus#CONFLICT} if destination folder doesn't exist.
+*__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](davstatus#conflict) if destination folder doesn't exist.
 
 *__remarks__*: If the item is locked the server must not move any locks with the item. However, items must be added to an existing lock at the destination.
 
@@ -217,7 +217,7 @@ Moves this item to the destination folder under a new name.
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](iitemcollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,DavException)} . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,DavException)} . |
 
 **Returns:** `Promise`<`any`>
 
@@ -239,22 +239,22 @@ Adds, modifies and removes properties for this item.
 
 *__exception__*: MultistatusException The exception shall contain statuses for all properties that failed to update. Typical property error statuses:
 
-*   {@link DavStatus#CONFLICT} - the client has provided a value whose semantics are not appropriate for the property, this includes trying to set read-only properties.
-*   {@link DavStatus#FAILED_DEPENDENCY} - indicates this action would have succeeded if it were not for the conflict with updating/removing some other property.
+*   [DavStatus.CONFLICT](davstatus#conflict) \- the client has provided a value whose semantics are not appropriate for the property, this includes trying to set read-only properties.
+*   [DavStatus.FAILED_DEPENDENCY](davstatus#failed_dependency) \- indicates this action would have succeeded if it were not for the conflict with updating/removing some other property.
 
 *__exception__*: DavException In other cases.
 
-*__remarks__*: In your {@link IHierarchyItem#UpdatePropertiesAsync} implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
+*__remarks__*: In your [IHierarchyItem.UpdatePropertiesAsync](ihierarchyitem#updatepropertiesasync) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*   {@link IAclHierarchyItemAsync#SetOwnerAsync(IPrincipalAsync)}
-*   {@link IAclHierarchyItemAsync#SetGroupAsync(IPrincipalAsync)}
-*   {@link IVersionableItemAsync#SetAutoVersionAsync(AutoVersion)}
-*   {@link IDeltaVItemAsync#SetCommentAsync(string)}
-*   {@link IDeltaVItemAsync#SetCreatorDisplayNameAsync(string)}
-*   {@link IPrincipalAsync#SetGroupMembersAsync(IList{IPrincipalAsync})}
-*   {@link IHierarchyItem#UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status {@link DavStatus#FAILED_DEPENDENCY}
+*   {@link IAclHierarchyItemAsync.SetOwnerAsync(IPrincipalAsync)}
+*   {@link IAclHierarchyItemAsync.SetGroupAsync(IPrincipalAsync)}
+*   {@link IVersionableItemAsync.SetAutoVersionAsync(AutoVersion)}
+*   {@link IDeltaVItemAsync.SetCommentAsync(string)}
+*   {@link IDeltaVItemAsync.SetCreatorDisplayNameAsync(string)}
+*   {@link IPrincipalAsync.SetGroupMembersAsync(IList{IPrincipalAsync})}
+*   {@link IHierarchyItem.UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED_DEPENDENCY](davstatus#failed_dependency)
 
-*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in {@link DavContextBase#BeforeResponseAsync} .
+*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) .
 
 **Parameters:**
 
@@ -262,7 +262,7 @@ Adds, modifies and removes properties for this item.
 | ------ | ------ | ------ |
 | setProps | `Array`<[PropertyValue](propertyvalue)> |  List of properties to be set. |
 | delProps | `Array`<[PropertyName](propertyname)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBase#BeforeResponseAsync} , add information about the error into @paramref multistatus using {@link MultistatusException#AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) , add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `Promise`<`any`>
 

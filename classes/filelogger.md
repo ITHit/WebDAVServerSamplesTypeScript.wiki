@@ -67,7 +67,7 @@ getLevel(): [LogLevel](loglevel)setLevel(value: *[LogLevel](loglevel)*): `void`
 Gets and sets how much information is written to log file.
 *__value__*: Logging level. Default is Info
 
-*__remarks__*: Provides the method of limiting amount of logging output. During the development you will usually set @c LogLevel to {@link LogLevel#All} or {@link LogLevel#Debug} level, while deploying you can set it to {@link LogLevel#Error} or {@link LogLevel#Fatal} .
+*__remarks__*: Provides the method of limiting amount of logging output. During the development you will usually set @c LogLevel to [LogLevel.All](loglevel#all) or [LogLevel.Debug](loglevel#debug) level, while deploying you can set it to [LogLevel.Error](loglevel#error) or [LogLevel.Fatal](loglevel#fatal) .
 
 **Returns:** [LogLevel](loglevel)
 
