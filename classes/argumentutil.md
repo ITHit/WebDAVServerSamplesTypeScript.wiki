@@ -25,16 +25,16 @@ Utility to check arguments.
 
 ▸ **CheckArgument**(b: *`boolean`*, s: *`string`*): `void`
 
-*Defined in Impl/ArgumentUtil.ts:26*
+*Defined in [Impl/ArgumentUtil.ts:26](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/ArgumentUtil.ts#L26)*
 
 Checks argument for certain condition.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| b | `boolean` |
-| s | `string` |
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| b | `boolean` |  Condition result. |
+| s | `string` |  Argument name. |
 
 **Returns:** `void`
 
@@ -45,16 +45,16 @@ ___
 
 ▸ **CheckArgumentNotNull**(obj: *`Object`*, paramName: *`string`*): `void`
 
-*Defined in Impl/ArgumentUtil.ts:15*
+*Defined in [Impl/ArgumentUtil.ts:15](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/ArgumentUtil.ts#L15)*
 
 Checks that argument is not null.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| obj | `Object` |
-| paramName | `string` |
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| obj | `Object` |  Argument to check. |
+| paramName | `string` |  Argument name. |
 
 **Returns:** `void`
 

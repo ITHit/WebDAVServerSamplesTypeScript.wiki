@@ -3,15 +3,6 @@
 # Enumeration: LogLevel
 
 Type of information being logged.
-*__example__*: *
-
-```
-FileLogger.LogFile = "C:\WebDAV\WebDAVServerLog.txt"; // C:\WebDAV\ must exist and the application must have enough permission to write and create files in this folder
-FileLogger.Level = LogLevel.Warn;
-FileLogger.WriteMessage("My error message", LogLevel.Error); // this message will be written to the log file
-FileLogger.WriteMessage("My debug message", LogLevel.Debug); // this message will not be written to the log file
-FileLogger.WriteMessage("My info message"); // this message will not be written to the log file
-```
 
 ## Index
 
@@ -35,7 +26,7 @@ FileLogger.WriteMessage("My info message"); // this message will not be written 
 
 **All**: 
 
-*Defined in Logger/LogLevel.ts:20*
+*Defined in [Logger/LogLevel.ts:12](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L12)*
 
 All messages will be written to log.
 
@@ -46,7 +37,7 @@ ___
 
 **Debug**: 
 
-*Defined in Logger/LogLevel.ts:25*
+*Defined in [Logger/LogLevel.ts:17](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L17)*
 
 Messages with LogLevel.Debug level will be written to log.
 
@@ -57,7 +48,7 @@ ___
 
 **Error**: 
 
-*Defined in Logger/LogLevel.ts:40*
+*Defined in [Logger/LogLevel.ts:32](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L32)*
 
 Messages with LogLevel.Error level will be written to log.
 
@@ -68,7 +59,7 @@ ___
 
 **Fatal**: 
 
-*Defined in Logger/LogLevel.ts:45*
+*Defined in [Logger/LogLevel.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L37)*
 
 Messages with LogLevel.Fatal level will be written to log.
 
@@ -79,7 +70,7 @@ ___
 
 **Info**: 
 
-*Defined in Logger/LogLevel.ts:30*
+*Defined in [Logger/LogLevel.ts:22](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L22)*
 
 Messages with LogLevel.Info level will be written to log.
 
@@ -90,7 +81,7 @@ ___
 
 **Off**: 
 
-*Defined in Logger/LogLevel.ts:50*
+*Defined in [Logger/LogLevel.ts:42](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L42)*
 
 No messages will be written to log.
 
@@ -101,7 +92,7 @@ ___
 
 **Warn**: 
 
-*Defined in Logger/LogLevel.ts:35*
+*Defined in [Logger/LogLevel.ts:27](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/LogLevel.ts#L27)*
 
 Messages with LogLevel.Warn level will be written to log.
 

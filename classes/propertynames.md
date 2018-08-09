@@ -42,7 +42,7 @@ WebDAV Live Properties
 
 **● ADDRESSBOOK**: *`string`* = "addressbook"
 
-*Defined in [Impl/WebdavConstants.ts:73](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L73)*
+*Defined in [Impl/WebdavConstants.ts:73](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L73)*
 
 ___
 <a id="calendar"></a>
@@ -51,7 +51,7 @@ ___
 
 **● CALENDAR**: *`string`* = "calendar"
 
-*Defined in [Impl/WebdavConstants.ts:70](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L70)*
+*Defined in [Impl/WebdavConstants.ts:70](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L70)*
 
 ___
 <a id="creationdate"></a>
@@ -60,7 +60,7 @@ ___
 
 **● CREATIONDATE**: *`string`* = "creationdate"
 
-*Defined in [Impl/WebdavConstants.ts:55](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L55)*
+*Defined in [Impl/WebdavConstants.ts:55](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L55)*
 
 ___
 <a id="displayname"></a>
@@ -69,7 +69,7 @@ ___
 
 **● DISPLAYNAME**: *`string`* = "displayname"
 
-*Defined in [Impl/WebdavConstants.ts:56](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L56)*
+*Defined in [Impl/WebdavConstants.ts:56](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L56)*
 
 ___
 <a id="getcontentlength"></a>
@@ -78,7 +78,7 @@ ___
 
 **● GETCONTENTLENGTH**: *`string`* = "getcontentlength"
 
-*Defined in [Impl/WebdavConstants.ts:57](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L57)*
+*Defined in [Impl/WebdavConstants.ts:57](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L57)*
 
 ___
 <a id="getcontenttype"></a>
@@ -87,7 +87,7 @@ ___
 
 **● GETCONTENTTYPE**: *`string`* = "getcontenttype"
 
-*Defined in [Impl/WebdavConstants.ts:58](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L58)*
+*Defined in [Impl/WebdavConstants.ts:58](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L58)*
 
 ___
 <a id="getetag"></a>
@@ -96,7 +96,7 @@ ___
 
 **● GETETAG**: *`string`* = "getetag"
 
-*Defined in [Impl/WebdavConstants.ts:63](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L63)*
+*Defined in [Impl/WebdavConstants.ts:63](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L63)*
 
 ___
 <a id="getlastmodified"></a>
@@ -105,7 +105,7 @@ ___
 
 **● GETLASTMODIFIED**: *`string`* = "getlastmodified"
 
-*Defined in [Impl/WebdavConstants.ts:59](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L59)*
+*Defined in [Impl/WebdavConstants.ts:59](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L59)*
 
 ___
 <a id="iscollection"></a>
@@ -114,7 +114,7 @@ ___
 
 **● ISCOLLECTION**: *`string`* = "iscollection"
 
-*Defined in [Impl/WebdavConstants.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L66)*
+*Defined in [Impl/WebdavConstants.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L66)*
 
 ___
 <a id="isfolder"></a>
@@ -123,7 +123,7 @@ ___
 
 **● ISFOLDER**: *`string`* = "isFolder"
 
-*Defined in [Impl/WebdavConstants.ts:67](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L67)*
+*Defined in [Impl/WebdavConstants.ts:67](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L67)*
 
 ___
 <a id="ishidden"></a>
@@ -132,7 +132,7 @@ ___
 
 **● ISHIDDEN**: *`string`* = "ishidden"
 
-*Defined in [Impl/WebdavConstants.ts:68](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L68)*
+*Defined in [Impl/WebdavConstants.ts:68](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L68)*
 
 ___
 <a id="lockdiscovery"></a>
@@ -141,7 +141,7 @@ ___
 
 **● LOCKDISCOVERY**: *`string`* = "lockdiscovery"
 
-*Defined in [Impl/WebdavConstants.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L60)*
+*Defined in [Impl/WebdavConstants.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L60)*
 
 ___
 <a id="quota_available_bytes"></a>
@@ -150,7 +150,7 @@ ___
 
 **● QUOTA_AVAILABLE_BYTES**: *`string`* = "quota-available-bytes"
 
-*Defined in [Impl/WebdavConstants.ts:65](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L65)*
+*Defined in [Impl/WebdavConstants.ts:65](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L65)*
 
 ___
 <a id="quota_used_bytes"></a>
@@ -159,7 +159,7 @@ ___
 
 **● QUOTA_USED_BYTES**: *`string`* = "quota-used-bytes"
 
-*Defined in [Impl/WebdavConstants.ts:64](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L64)*
+*Defined in [Impl/WebdavConstants.ts:64](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L64)*
 
 ___
 <a id="resourcetype"></a>
@@ -168,7 +168,7 @@ ___
 
 **● RESOURCETYPE**: *`string`* = "resourcetype"
 
-*Defined in [Impl/WebdavConstants.ts:61](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L61)*
+*Defined in [Impl/WebdavConstants.ts:61](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L61)*
 
 ___
 <a id="schedule_inbox"></a>
@@ -177,7 +177,7 @@ ___
 
 **● SCHEDULE_INBOX**: *`string`* = "schedule-inbox"
 
-*Defined in [Impl/WebdavConstants.ts:72](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L72)*
+*Defined in [Impl/WebdavConstants.ts:72](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L72)*
 
 ___
 <a id="schedule_outbox"></a>
@@ -186,7 +186,7 @@ ___
 
 **● SCHEDULE_OUTBOX**: *`string`* = "schedule-outbox"
 
-*Defined in [Impl/WebdavConstants.ts:71](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L71)*
+*Defined in [Impl/WebdavConstants.ts:71](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L71)*
 
 ___
 <a id="supportedlock"></a>
@@ -195,7 +195,7 @@ ___
 
 **● SUPPORTEDLOCK**: *`string`* = "supportedlock"
 
-*Defined in [Impl/WebdavConstants.ts:62](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L62)*
+*Defined in [Impl/WebdavConstants.ts:62](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L62)*
 
 ___
 <a id="win32fileattributes"></a>
@@ -204,7 +204,7 @@ ___
 
 **● WIN32FILEATTRIBUTES**: *`string`* = "Win32FileAttributes"
 
-*Defined in [Impl/WebdavConstants.ts:69](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L69)*
+*Defined in [Impl/WebdavConstants.ts:69](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L69)*
 
 ___
 

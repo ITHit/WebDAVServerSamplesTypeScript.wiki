@@ -28,7 +28,7 @@
 
 ⊕ **new MethodHandlerAttribute**(methodName: *`string`*): [MethodHandlerAttribute](methodhandlerattribute)
 
-*Defined in Impl/MethodHandlers/MethodHandlerAttribute.ts:6*
+*Defined in [Impl/MethodHandlers/MethodHandlerAttribute.ts:6](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/MethodHandlers/MethodHandlerAttribute.ts#L6)*
 
 **Parameters:**
 
@@ -48,7 +48,7 @@ ___
 
 **● MethodName**: *`string`*
 
-*Defined in Impl/MethodHandlers/MethodHandlerAttribute.ts:6*
+*Defined in [Impl/MethodHandlers/MethodHandlerAttribute.ts:6](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/MethodHandlers/MethodHandlerAttribute.ts#L6)*
 
 ___
 

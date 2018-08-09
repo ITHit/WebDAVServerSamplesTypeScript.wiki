@@ -5,11 +5,9 @@
 Represents an incoming HTTP request.
 *__remarks__*: 
 
-*__param__*: 
+*__param__*: [ClientLockTokens](davrequest#clientlocktokens) property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
 
-*__see__*: ClientLockTokens property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
-
-*__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of @see DavContextBaseAsync optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to @see DavContextBaseAsync constructor.
+*__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of {@link DavContextBaseAsync} optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to {@link DavContextBaseAsync} constructor.
 
 ## Hierarchy
 
@@ -41,7 +39,7 @@ Represents an incoming HTTP request.
 
 getApplicationPath(): `string`
 
-*Defined in [Extensibility/DavRequest.ts:42](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L42)*
+*Defined in [Extensibility/DavRequest.ts:42](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L42)*
 
 Gets virtual application root path on the server.
 *__value__*: The virtual path of the current application.
@@ -55,12 +53,12 @@ ___
 
 getClientLockTokens(): `IList`<`string`>
 
-*Defined in [Extensibility/DavRequest.ts:97](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L97)*
+*Defined in [Extensibility/DavRequest.ts:97](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L97)*
 
 Gets a list of lock tokens submitted by client.
 *__value__*: StringCollection object containing collection of lock tokens submitted by client.
 
-*__remarks__*: ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your @see ILockAsync.LockAsync method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
+*__remarks__*: ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILockAsync#LockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
 
 **Returns:** `IList`<`string`>
 
@@ -71,7 +69,7 @@ ___
 
 getContentEncoding(): `BufferEncoding`
 
-*Defined in [Extensibility/DavRequest.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L66)*
+*Defined in [Extensibility/DavRequest.ts:66](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L66)*
 
 Gets the character set of the entity-body.
 *__value__*: An Encoding object representing the client's character set.
@@ -85,7 +83,7 @@ ___
 
 getContentLength(): `number`
 
-*Defined in [Extensibility/DavRequest.ts:72](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L72)*
+*Defined in [Extensibility/DavRequest.ts:72](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L72)*
 
 Specifies the length, in bytes, of content sent by the client.
 *__value__*: The length, in bytes, of content sent by the client.
@@ -99,7 +97,7 @@ ___
 
 getContentType(): `string`
 
-*Defined in [Extensibility/DavRequest.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L60)*
+*Defined in [Extensibility/DavRequest.ts:60](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L60)*
 
 Gets the MIME content type of the incoming request.
 *__value__*: A string representing the MIME content type of the incoming request, for example, "text/html".
@@ -113,7 +111,7 @@ ___
 
 getHeaders(): `IDictionary`<`string`, `string`>
 
-*Defined in [Extensibility/DavRequest.ts:54](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L54)*
+*Defined in [Extensibility/DavRequest.ts:54](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L54)*
 
 Gets a collection of HTTP headers.
 *__value__*: A NameValueCollection of headers.
@@ -127,7 +125,7 @@ ___
 
 getHttpMethod(): `string`
 
-*Defined in [Extensibility/DavRequest.ts:48](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L48)*
+*Defined in [Extensibility/DavRequest.ts:48](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L48)*
 
 Gets the HTTP method specified by the client.
 *__value__*: A String that contains the method used in the request.
@@ -141,7 +139,7 @@ ___
 
 getInputStream(): `ReadWriteStream`
 
-*Defined in [Extensibility/DavRequest.ts:78](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L78)*
+*Defined in [Extensibility/DavRequest.ts:78](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L78)*
 
 Gets the contents of the incoming HTTP entity body.
 *__value__*: A Stream object representing the contents of the incoming HTTP content body.
@@ -155,7 +153,7 @@ ___
 
 getRawUrl(): `string`
 
-*Defined in [Extensibility/DavRequest.ts:30](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L30)*
+*Defined in [Extensibility/DavRequest.ts:30](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L30)*
 
 Gets information about the URL of the current request.
 *__value__*: Url, like /somefolder/?query
@@ -169,7 +167,7 @@ ___
 
 getUrlPrefix(): `string`
 
-*Defined in [Extensibility/DavRequest.ts:36](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L36)*
+*Defined in [Extensibility/DavRequest.ts:36](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L36)*
 
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
 *__value__*: Concatenated scheme, host and port.
@@ -183,7 +181,7 @@ ___
 
 getUserAgent(): `string`
 
-*Defined in [Extensibility/DavRequest.ts:84](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Extensibility/DavRequest.ts#L84)*
+*Defined in [Extensibility/DavRequest.ts:84](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Extensibility/DavRequest.ts#L84)*
 
 Gets the User-Agent header.
 *__value__*: A string representing User-Agent header.

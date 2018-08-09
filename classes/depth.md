@@ -22,7 +22,7 @@
 
 **● INFINITY**: *`string`* = "infinity"
 
-*Defined in [Impl/WebdavConstants.ts:100](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L100)*
+*Defined in [Impl/WebdavConstants.ts:100](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L100)*
 
 ___
 

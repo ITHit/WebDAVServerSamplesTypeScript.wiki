@@ -28,7 +28,7 @@ WebDAV constants
 
 **● CalDAV**: *`string`* = "urn:ietf:params:xml:ns:caldav"
 
-*Defined in [Impl/WebdavConstants.ts:11](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L11)*
+*Defined in [Impl/WebdavConstants.ts:11](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L11)*
 
 ___
 <a id="carddav"></a>
@@ -37,7 +37,7 @@ ___
 
 **● CardDAV**: *`string`* = "urn:ietf:params:xml:ns:carddav"
 
-*Defined in [Impl/WebdavConstants.ts:12](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L12)*
+*Defined in [Impl/WebdavConstants.ts:12](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L12)*
 
 ___
 <a id="dav"></a>
@@ -46,7 +46,7 @@ ___
 
 **● DAV**: *`string`* = "DAV:"
 
-*Defined in [Impl/WebdavConstants.ts:9](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L9)*
+*Defined in [Impl/WebdavConstants.ts:9](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L9)*
 
 ___
 <a id="opaque_scheme"></a>
@@ -55,7 +55,7 @@ ___
 
 **● OPAQUE_SCHEME**: *`string`* = "opaquelocktoken:"
 
-*Defined in [Impl/WebdavConstants.ts:13](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L13)*
+*Defined in [Impl/WebdavConstants.ts:13](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L13)*
 
 ___
 <a id="z"></a>
@@ -64,7 +64,7 @@ ___
 
 **● Z**: *`string`* = "urn:schemas-microsoft-com:"
 
-*Defined in [Impl/WebdavConstants.ts:10](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/Impl/WebdavConstants.ts#L10)*
+*Defined in [Impl/WebdavConstants.ts:10](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Impl/WebdavConstants.ts#L10)*
 
 ___
 

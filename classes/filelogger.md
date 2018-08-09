@@ -3,7 +3,7 @@
 # Class: FileLogger
 
 Provides static methods for writing to a log file.
-*__remarks__*: By default the log file is not created if you did not specify log file name. You can specify the folder and file name setting @see LogFile property. Amount of output and maximum file size are controlled via @see Level and @see FileSize properties.
+*__remarks__*: By default the log file is not created if you did not specify log file name. You can specify the folder and file name setting [LogFile](filelogger#logfile) property. Amount of output and maximum file size are controlled via [Level](filelogger#level) and [FileSize](filelogger#filesize) properties.
 
 *__remarks__*: Important! If you host your server in IIS/ASP.NET make sure your log file is created outside of the \\bin folder. If your logfile will be created in a \\bin folder, your server will restart each time the logfile is updated, recycling application and session state.
 
@@ -34,7 +34,7 @@ Provides static methods for writing to a log file.
 
 getFileSize(): `number`setFileSize(value: *`number`*): `void`
 
-*Defined in Logger/FileLogger.ts:72*
+*Defined in [Logger/FileLogger.ts:61](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L61)*
 
 Gets and sets maximum log file size in bytes.
 *__value__*: Maximum log file size in bytes. Default is 1048576 bytes.
@@ -43,7 +43,7 @@ Gets and sets maximum log file size in bytes.
 
 **Returns:** `number`
 
-*Defined in Logger/FileLogger.ts:75*
+*Defined in [Logger/FileLogger.ts:64](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L64)*
 
 Gets and sets maximum log file size in bytes.
 
@@ -62,16 +62,16 @@ ___
 
 getLevel(): [LogLevel](loglevel)setLevel(value: *[LogLevel](loglevel)*): `void`
 
-*Defined in Logger/FileLogger.ts:60*
+*Defined in [Logger/FileLogger.ts:49](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L49)*
 
 Gets and sets how much information is written to log file.
 *__value__*: Logging level. Default is Info
 
-*__remarks__*: Provides the method of limiting amount of logging output. During the development you will usually set @c LogLevel to @see LogLevel.All or @see LogLevel.Debug level, while deploying you can set it to @see LogLevel.Error or @see LogLevel.Fatal .
+*__remarks__*: Provides the method of limiting amount of logging output. During the development you will usually set @c LogLevel to {@link LogLevel#All} or {@link LogLevel#Debug} level, while deploying you can set it to {@link LogLevel#Error} or {@link LogLevel#Fatal} .
 
 **Returns:** [LogLevel](loglevel)
 
-*Defined in Logger/FileLogger.ts:63*
+*Defined in [Logger/FileLogger.ts:52](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L52)*
 
 Gets and sets how much information is written to log file.
 
@@ -90,7 +90,7 @@ ___
 
 getLogFile(): `string`setLogFile(value: *`string`*): `void`
 
-*Defined in Logger/FileLogger.ts:46*
+*Defined in [Logger/FileLogger.ts:35](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L35)*
 
 Gets and sets log file name and path.
 *__value__*: Log file name and path.
@@ -99,21 +99,9 @@ Gets and sets log file name and path.
 
 *__remarks__*: If you are requesting your server with a WebDAV client and log file is not created, most likely there is no permissions for creating file or the web requests simply does not reach your application.
 
-```
-public class WebDAVHandler : IHttpHandler
-{
-  public void ProcessRequest(HttpContext context)
-  {
-    FileLogger.LogFile = context.Request.PhysicalApplicationPath + "WebDAVlog.txt";
-    ...
-  }
-  ...
-}
-```
-
 **Returns:** `string`
 
-*Defined in Logger/FileLogger.ts:49*
+*Defined in [Logger/FileLogger.ts:38](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L38)*
 
 Gets and sets log file name and path.
 
@@ -132,7 +120,7 @@ ___
 
 getMaxBackups(): `number`setMaxBackups(value: *`number`*): `void`
 
-*Defined in Logger/FileLogger.ts:84*
+*Defined in [Logger/FileLogger.ts:73](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L73)*
 
 Gets and sets Maximum number of log file backups.
 *__value__*: Amount of log file backups. Default is 1.
@@ -141,7 +129,7 @@ Gets and sets Maximum number of log file backups.
 
 **Returns:** `number`
 
-*Defined in Logger/FileLogger.ts:87*
+*Defined in [Logger/FileLogger.ts:76](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L76)*
 
 Gets and sets Maximum number of log file backups.
 
@@ -163,23 +151,16 @@ ___
 
 ▸ **WriteMessage**(message: *`string`*, level?: *[LogLevel](loglevel)*): `void`
 
-*Defined in Logger/FileLogger.ts:104*
+*Defined in [Logger/FileLogger.ts:85](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/Logger/FileLogger.ts#L85)*
 
 Wrights a message to a log file with a specified log level.
-*__example__*: ```
-FileLogger.LogFile = "C:\WebDAV\WebDAVServerLog.txt"; // C:\WebDAV\ must exist and the application must have enough permission to write and create files in this folder
-FileLogger.Level = LogLevel.Warn;
-FileLogger.WriteMessage("My error message", LogLevel.Error); // this message will be written to the log file
-FileLogger.WriteMessage("My debug message", LogLevel.Debug); // this message will not be written to the log file
-FileLogger.WriteMessage("My info message"); // this message will not be written to the log file
-```
 
 **Parameters:**
 
-| Param | Type | Default value |
-| ------ | ------ | ------ |
-| message | `string` | - |
-| `Default value` level | [LogLevel](loglevel) |  LogLevel.Info |
+| Param | Type | Default value | Description |
+| ------ | ------ | ------ | ------ |
+| message | `string` | - |  Message to be logged. |
+| `Default value` level | [LogLevel](loglevel) |  LogLevel.Info |  Logging level. |
 
 **Returns:** `void`
 

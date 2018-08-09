@@ -29,7 +29,7 @@ Describes one property associated with hierarchy item object.
 
 ⊕ **new PropertyValue**(name?: *[PropertyName](propertyname)*, value?: * `undefined` &#124; `string`*): [PropertyValue](propertyvalue)
 
-*Defined in [PropertyValue.ts:18](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L18)*
+*Defined in [PropertyValue.ts:18](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyValue.ts#L18)*
 
 Initializes new instance.
 
@@ -52,11 +52,11 @@ ___
 
 getQualifiedName(): [PropertyName](propertyname)setQualifiedName(value: *[PropertyName](propertyname)*): `void`
 
-*Defined in [PropertyValue.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L37)*
+*Defined in [PropertyValue.ts:37](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyValue.ts#L37)*
 
 **Returns:** [PropertyName](propertyname)
 
-*Defined in [PropertyValue.ts:40](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L40)*
+*Defined in [PropertyValue.ts:40](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyValue.ts#L40)*
 
 **Parameters:**
 
@@ -73,11 +73,11 @@ ___
 
 getValue(): `String`setValue(value: *`String`*): `void`
 
-*Defined in [PropertyValue.ts:30](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L30)*
+*Defined in [PropertyValue.ts:30](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyValue.ts#L30)*
 
 **Returns:** `String`
 
-*Defined in [PropertyValue.ts:33](https://github.com/ITHit/WebDAVServerTypeScript/blob/9abfe0e/PropertyValue.ts#L33)*
+*Defined in [PropertyValue.ts:33](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/PropertyValue.ts#L33)*
 
 **Parameters:**
 

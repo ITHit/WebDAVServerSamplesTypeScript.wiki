@@ -34,7 +34,7 @@ Engine uses this interface to perform logging.
 
 **● IsDebugEnabled**: *`boolean`*
 
-*Defined in ILogger.ts:29*
+*Defined in [ILogger.ts:29](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/ILogger.ts#L29)*
 
 Determines whether debug mode is enabled.
 
@@ -45,7 +45,7 @@ ___
 
 **● LogFlags**: *[LogFlagsEnum](logflagsenum)*
 
-*Defined in ILogger.ts:35*
+*Defined in [ILogger.ts:35](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/ILogger.ts#L35)*
 
 Logging flags.
 *__remarks__*: By default Engine does not log GET response body and PUT request body.
@@ -60,15 +60,15 @@ ___
 
 ▸ **LogDebug**(message: *`string`*): `void`
 
-*Defined in ILogger.ts:17*
+*Defined in [ILogger.ts:17](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/ILogger.ts#L17)*
 
 Logs message in debug mode.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| message | `string` |  Message to be logged. |
 
 **Returns:** `void`
 
@@ -79,16 +79,16 @@ ___
 
 ▸ **LogError**(message: *`string`*, exception: *`Exception`*): `void`
 
-*Defined in ILogger.ts:24*
+*Defined in [ILogger.ts:24](https://github.com/ITHit/WebDAVServerTypeScript/blob/b83168d/ILogger.ts#L24)*
 
 Logs message in error mode.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
-| exception | `Exception` |
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| message | `string` |  Message to be logged. |
+| exception | `Exception` |  Exception to be logged. |
 
 **Returns:** `void`
 
