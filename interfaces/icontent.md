@@ -10,10 +10,6 @@ Base interface for items that have content, like [IFile](ifile).
 
 ↳  [IFile](ifile)
 
-## Implemented by
-
-* [Content](content)
-
 ## Index
 
 ### Properties
@@ -74,7 +70,7 @@ ___
 
 ###  Read
 
-▸ **Read**(output: *`ReadableStream`*, startIndex: *`number`*, count: *`number`*): `Promise`<`any`>
+▸ **Read**(output: *`ReadableStream`*, startIndex: *`number`*, count: *`number`*): `void`
 
 *Defined in IContent.ts:37*
 
@@ -91,14 +87,14 @@ Reads the file content from the repository and writes it to the specified stream
 | startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
 | count | `number` |  The number of bytes to be written to the output stream. |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
 <a id="write"></a>
 
 ###  Write
 
-▸ **Write**(content: *`WriteStream`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
+▸ **Write**(content: *`WriteStream`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `boolean`
 
 *Defined in IContent.ts:66*
 
@@ -126,7 +122,7 @@ Saves the content of the file from the specified stream to the WebDAV repository
 | startIndex | `number` |  Start offset to which content shall be saved. |
 | totalFileSize | `number` |  Entire length of the file. Is is not less then length of @paramref content stream. |
 
-**Returns:** `Promise`<`boolean`>
+**Returns:** `boolean`
 Boolean value indicating whether entire stream was written. This value is used by engine to take decision whether autocheckin shall be performed.
 
 ___

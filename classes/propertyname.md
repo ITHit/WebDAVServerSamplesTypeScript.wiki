@@ -74,7 +74,7 @@ Describes property name.
 
 ###  constructor
 
-⊕ **new PropertyName**(name?: * `undefined` &#124; `string`*, propNamespace?: * `undefined` &#124; `string`*): [PropertyName](propertyname)
+⊕ **new PropertyName**(name?: * `undefined` &#124; `string`*, propNamespace?: * `string` &#124; `null`*): [PropertyName](propertyname)
 
 *Defined in PropertyName.ts:208*
 
@@ -85,7 +85,7 @@ Initializes new instance.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | `Optional` name |  `undefined` &#124; `string`|  Property local name. |
-| `Optional` propNamespace |  `undefined` &#124; `string`|  Property namespace. |
+| `Optional` propNamespace |  `string` &#124; `null`|  Property namespace. |
 
 **Returns:** [PropertyName](propertyname)
 
@@ -458,7 +458,7 @@ ___
 
 *Defined in PropertyName.ts:22*
 
-Refers to {@link IVersion.VersionName} .
+Refers to [IVersion.VersionName](iversion#versionname) .
 
 ___
 <a id="nscaldav"></a>

@@ -3,13 +3,15 @@
 # Interface: IItemCollection
 
 Base interface for folders.
-*__remarks__*: Base interface for all kinds of folders ([IFolder](ifolder) , {@link IPrincipalFolderAsync} etc.). In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) interface this interface also provides [IItemCollection.GetChildrenAsync](iitemcollection#getchildrenasync) method to list all children of this folder.
+*__remarks__*: Base interface for all kinds of folders ([IFolder](ifolder) , {@link IPrincipalFolderAsync} etc.). In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) interface this interface also provides {@link IItemCollection.GetChildrenAsync} method to list all children of this folder.
 
 ## Hierarchy
 
  [IHierarchyItem](ihierarchyitem)
 
 **↳ IItemCollection**
+
+↳  [IPaging](ipaging)
 
 ↳  [IFolder](ifolder)
 
@@ -24,13 +26,13 @@ Base interface for folders.
 
 ### Methods
 
-* [CopyToAsync](iitemcollection#copytoasync)
-* [DeleteAsync](iitemcollection#deleteasync)
-* [GetChildrenAsync](iitemcollection#getchildrenasync)
-* [GetPropertiesAsync](iitemcollection#getpropertiesasync)
-* [GetPropertyNamesAsync](iitemcollection#getpropertynamesasync)
-* [MoveToAsync](iitemcollection#movetoasync)
-* [UpdatePropertiesAsync](iitemcollection#updatepropertiesasync)
+* [CopyTo](iitemcollection#copyto)
+* [Delete](iitemcollection#delete)
+* [GetChildren](iitemcollection#getchildren)
+* [GetProperties](iitemcollection#getproperties)
+* [GetPropertyNames](iitemcollection#getpropertynames)
+* [MoveTo](iitemcollection#moveto)
+* [UpdateProperties](iitemcollection#updateproperties)
 
 ---
 
@@ -44,7 +46,7 @@ Base interface for folders.
 
 *Inherited from [IHierarchyItem](ihierarchyitem).[Created](ihierarchyitem#created)*
 
-*Defined in IHierarchyItem.ts:27*
+*Defined in IHierarchyItem.ts:29*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
 
@@ -57,7 +59,7 @@ ___
 
 *Inherited from [IHierarchyItem](ihierarchyitem).[Modified](ihierarchyitem#modified)*
 
-*Defined in IHierarchyItem.ts:34*
+*Defined in IHierarchyItem.ts:36*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
 *__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
@@ -71,7 +73,7 @@ ___
 
 *Inherited from [IHierarchyItem](ihierarchyitem).[Name](ihierarchyitem#name)*
 
-*Defined in IHierarchyItem.ts:22*
+*Defined in IHierarchyItem.ts:24*
 
 Gets the name of the item in repository.
 
@@ -84,7 +86,7 @@ ___
 
 *Inherited from [IHierarchyItem](ihierarchyitem).[Path](ihierarchyitem#path)*
 
-*Defined in IHierarchyItem.ts:166*
+*Defined in IHierarchyItem.ts:168*
 
 Unique item path in the repository relative to storage root.
 *__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](davrequest#applicationpath) property and attach it to url returned by [Path](iitemcollection#path) property.
@@ -97,15 +99,15 @@ ___
 
 ## Methods
 
-<a id="copytoasync"></a>
+<a id="copyto"></a>
 
-###  CopyToAsync
+###  CopyTo
 
-▸ **CopyToAsync**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **CopyTo**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `void`
 
-*Inherited from [IHierarchyItem](ihierarchyitem).[CopyToAsync](ihierarchyitem#copytoasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[CopyTo](ihierarchyitem#copyto)*
 
-*Defined in IHierarchyItem.ts:59*
+*Defined in IHierarchyItem.ts:61*
 
 Creates a copy of this item with a new name in the destination folder.
 *__exception__*: LockedException Destination item was locked and client did not provide lock token.
@@ -120,7 +122,7 @@ Creates a copy of this item with a new name in the destination folder.
 
 *__remarks__*: If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
 
-*__remarks__*: A CopyToAsync method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
+*__remarks__*: A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
 
 **Parameters:**
 
@@ -131,18 +133,18 @@ Creates a copy of this item with a new name in the destination folder.
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
 | multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string, DavException)} . |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
-<a id="deleteasync"></a>
+<a id="delete"></a>
 
-###  DeleteAsync
+###  Delete
 
-▸ **DeleteAsync**(multistatus: *`Error`*): `Promise`<`any`>
+▸ **Delete**(multistatus: *`Error`*): `void`
 
-*Inherited from [IHierarchyItem](ihierarchyitem).[DeleteAsync](ihierarchyitem#deleteasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[Delete](ihierarchyitem#delete)*
 
-*Defined in IHierarchyItem.ts:95*
+*Defined in IHierarchyItem.ts:97*
 
 Deletes this item.
 *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
@@ -161,16 +163,16 @@ Deletes this item.
 | ------ | ------ | ------ |
 | multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,DavException)} . |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
-<a id="getchildrenasync"></a>
+<a id="getchildren"></a>
 
-###  GetChildrenAsync
+###  GetChildren
 
-▸ **GetChildrenAsync**(propNames: *`Array`<[PropertyName](propertyname)>*): `Promise`<[IHierarchyItem](ihierarchyitem)>
+▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 
-*Defined in IItemCollection.ts:19*
+*Defined in IItemCollection.ts:21*
 
 Gets direct children of this folder.
 
@@ -178,21 +180,21 @@ Gets direct children of this folder.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| propNames | `Array`<[PropertyName](propertyname)> |  List of properties requested by the client. |
+| propNames | `IList`<[PropertyName](propertyname)> |  List of properties requested by the client. |
 
-**Returns:** `Promise`<[IHierarchyItem](ihierarchyitem)>
+**Returns:** `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 with {@link IHierarchyItem}  items. Each item is a file or folder item.
 
 ___
-<a id="getpropertiesasync"></a>
+<a id="getproperties"></a>
 
-###  GetPropertiesAsync
+###  GetProperties
 
-▸ **GetPropertiesAsync**(props: *`Array`<[PropertyName](propertyname)>*, allprop: *`boolean`*): `Promise`<[PropertyValue](propertyvalue)>
+▸ **GetProperties**(props: *`IList`<[PropertyName](propertyname)>*, allprop: *`boolean`*): `IEnumerable`<[PropertyValue](propertyvalue)>
 
-*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertiesAsync](ihierarchyitem#getpropertiesasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[GetProperties](ihierarchyitem#getproperties)*
 
-*Defined in IHierarchyItem.ts:107*
+*Defined in IHierarchyItem.ts:109*
 
 Gets values of all properties or selected properties for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -203,39 +205,39 @@ Gets values of all properties or selected properties for this item.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| props | `Array`<[PropertyName](propertyname)> |  with property names which values are requested by WebDAV client. If a property does not exist for this hierarchy item then the property value shall not be returned. |
+| props | `IList`<[PropertyName](propertyname)> |  with property names which values are requested by WebDAV client. If a property does not exist for this hierarchy item then the property value shall not be returned. |
 | allprop | `boolean` |  If it is true it means that besides properties listed in @paramref props you need to return all properties you think may be useful to client. |
 
-**Returns:** `Promise`<[PropertyValue](propertyvalue)>
+**Returns:** `IEnumerable`<[PropertyValue](propertyvalue)>
 Enumerable with property values.
 
 ___
-<a id="getpropertynamesasync"></a>
+<a id="getpropertynames"></a>
 
-###  GetPropertyNamesAsync
+###  GetPropertyNames
 
-▸ **GetPropertyNamesAsync**(): `Promise`<[PropertyName](propertyname)>
+▸ **GetPropertyNames**(): `IEnumerable`<[PropertyName](propertyname)>
 
-*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertyNamesAsync](ihierarchyitem#getpropertynamesasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[GetPropertyNames](ihierarchyitem#getpropertynames)*
 
-*Defined in IHierarchyItem.ts:115*
+*Defined in IHierarchyItem.ts:117*
 
 Gets names of all properties for this item.
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
-**Returns:** `Promise`<[PropertyName](propertyname)>
+**Returns:** `IEnumerable`<[PropertyName](propertyname)>
 Enumerable with available property names.
 
 ___
-<a id="movetoasync"></a>
+<a id="moveto"></a>
 
-###  MoveToAsync
+###  MoveTo
 
-▸ **MoveToAsync**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **MoveTo**(destFolder: *[IItemCollection](iitemcollection)*, destName: *`string`*, multistatus: *`Error`*): `void`
 
-*Inherited from [IHierarchyItem](ihierarchyitem).[MoveToAsync](ihierarchyitem#movetoasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[MoveTo](ihierarchyitem#moveto)*
 
-*Defined in IHierarchyItem.ts:79*
+*Defined in IHierarchyItem.ts:81*
 
 Moves this item to the destination folder under a new name.
 *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
@@ -258,18 +260,18 @@ Moves this item to the destination folder under a new name.
 | destName | `string` |  Name of the destination item. |
 | multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,DavException)} . |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
-<a id="updatepropertiesasync"></a>
+<a id="updateproperties"></a>
 
-###  UpdatePropertiesAsync
+###  UpdateProperties
 
-▸ **UpdatePropertiesAsync**(setProps: *`Array`<[PropertyValue](propertyvalue)>*, delProps: *`Array`<[PropertyName](propertyname)>*, multistatus: *`Error`*): `Promise`<`any`>
+▸ **UpdateProperties**(setProps: *`IList`<[PropertyValue](propertyvalue)>*, delProps: *`IList`<[PropertyName](propertyname)>*, multistatus: *`Error`*): `void`
 
-*Inherited from [IHierarchyItem](ihierarchyitem).[UpdatePropertiesAsync](ihierarchyitem#updatepropertiesasync)*
+*Inherited from [IHierarchyItem](ihierarchyitem).[UpdateProperties](ihierarchyitem#updateproperties)*
 
-*Defined in IHierarchyItem.ts:153*
+*Defined in IHierarchyItem.ts:155*
 
 Adds, modifies and removes properties for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -285,27 +287,27 @@ Adds, modifies and removes properties for this item.
 
 *__exception__*: DavException In other cases.
 
-*__remarks__*: In your [IHierarchyItem.UpdatePropertiesAsync](ihierarchyitem#updatepropertiesasync) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
+*__remarks__*: In your [IHierarchyItem.UpdateProperties](ihierarchyitem#updateproperties) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*   {@link IAclHierarchyItemAsync.SetOwnerAsync(IPrincipalAsync)}
-*   {@link IAclHierarchyItemAsync.SetGroupAsync(IPrincipalAsync)}
-*   {@link IVersionableItemAsync.SetAutoVersionAsync(AutoVersion)}
-*   {@link IDeltaVItemAsync.SetCommentAsync(string)}
-*   {@link IDeltaVItemAsync.SetCreatorDisplayNameAsync(string)}
-*   {@link IPrincipalAsync.SetGroupMembersAsync(IList{IPrincipalAsync})}
-*   {@link IHierarchyItem.UpdatePropertiesAsync(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED_DEPENDENCY](davstatus#failed_dependency)
+*   {@link IAclHierarchyItem.SetOwner(IPrincipal)}
+*   {@link IAclHierarchyItem.SetGroup(IPrincipal)}
+*   {@link IVersionableItem.SetAutoVersion(AutoVersion)}
+*   {@link IDeltaVItem.SetComment(string)}
+*   {@link IDeltaVItem.SetCreatorDisplayName(string)}
+*   {@link IPrincipal.SetGroupMembers(IList{IPrincipal})}
+*   {@link IHierarchyItem.UpdateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED_DEPENDENCY](davstatus#failed_dependency)
 
-*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) .
+*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.BeforeResponse](davcontextbase#beforeresponse) .
 
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| setProps | `Array`<[PropertyValue](propertyvalue)> |  List of properties to be set. |
-| delProps | `Array`<[PropertyName](propertyname)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) , add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| setProps | `IList`<[PropertyValue](propertyvalue)> |  List of properties to be set. |
+| delProps | `IList`<[PropertyName](propertyname)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.BeforeResponse](davcontextbase#beforeresponse) , add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
 

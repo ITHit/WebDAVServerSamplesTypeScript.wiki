@@ -5,13 +5,18 @@
 Represents HTTP method handler.
 *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call [DavEngine.RegisterMethodHandler](davengine#registermethodhandler) method passing HTTP method name and object instance implementing. The original handler, if any, is returned from [DavEngine.RegisterMethodHandler](davengine#registermethodhandler) method.
 
-*__desc__*: The [IMethodHandler.ProcessRequestAsync](imethodhandler#processrequestasync) method of this interface is called by the engine during [DavEngine.RunAsync](davengine#runasync) call. The hierarchy item returned from [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) is passed to ProcessRequest method as a parameter.
+*__desc__*: The [IMethodHandler.ProcessRequest](imethodhandler#processrequest) method of this interface is called by the engine during [DavEngine.Run](davengine#run) call. The hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
 
-*__remarks__*: The handler must call [DavContextBase.BeforeResponseAsync](davcontextbase#beforeresponseasync) when all update methods have been called and the handler is about to start writing response.
+*__remarks__*: The handler must call [DavContextBase.BeforeResponse](davcontextbase#beforeresponse) when all update methods have been called and the handler is about to start writing response.
 
 ## Hierarchy
 
 **IMethodHandler**
+
+## Implemented by
+
+* [BaseDavHandler](basedavhandler)
+* [PropfindDavHandler](propfinddavhandler)
 
 ## Index
 
@@ -24,7 +29,7 @@ Represents HTTP method handler.
 ### Methods
 
 * [AppliesTo](imethodhandler#appliesto)
-* [ProcessRequestAsync](imethodhandler#processrequestasync)
+* [ProcessRequest](imethodhandler#processrequest)
 
 ---
 
@@ -83,31 +88,31 @@ Determines whether this method shall be enlisted in 'supported-method-set' for i
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItem](ihierarchyitem) |  Hierarchy item returned from [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) or null. |
+| item | [IHierarchyItem](ihierarchyitem) |  Hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) or null. |
 
 **Returns:** `boolean`
 indicating whether this handler implementation can handle request for the item.
 
 ___
-<a id="processrequestasync"></a>
+<a id="processrequest"></a>
 
-###  ProcessRequestAsync
+###  ProcessRequest
 
-▸ **ProcessRequestAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*): `Promise`<`any`>
+▸ **ProcessRequest**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*): `void`
 
 *Defined in Extensibility/IMethodHandler.ts:34*
 
 Enables processing of HTTP Web requests by a custom handler.
-*__remarks__*: The [IMethodHandler.ProcessRequestAsync](imethodhandler#processrequestasync) method is called by the engine during [DavEngine.RunAsync](davengine#runasync) call. The hierarchy item returned from [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) is passed to this method. If [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) returns null the null is passed.
+*__remarks__*: The [IMethodHandler.ProcessRequest](imethodhandler#processrequest) method is called by the engine during [DavEngine.Run](davengine#run) call. The hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) is passed to this method. If [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) returns null the null is passed.
 
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](davcontextbase) |  Instance of your context class derived from [DavContextBase](davcontextbase) class. |
-| item | [IHierarchyItem](ihierarchyitem) |  Hierarchy item returned from [DavContextBase.GetHierarchyItemAsync](davcontextbase#gethierarchyitemasync) or null. |
+| item | [IHierarchyItem](ihierarchyitem) |  Hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) or null. |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
 

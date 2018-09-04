@@ -77,7 +77,7 @@ ___
 
 ###  LogError
 
-▸ **LogError**(message: *`string`*, exception: *`Exception`*): `void`
+▸ **LogError**(message: *`string`*, exception?: *[Exception](itemexceptionresponse#exception)*): `void`
 
 *Defined in ILogger.ts:24*
 
@@ -88,7 +88,7 @@ Logs message in error mode.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | message | `string` |  Message to be logged. |
-| exception | `Exception` |  Exception to be logged. |
+| `Optional` exception | [Exception](itemexceptionresponse#exception) |  Exception to be logged. |
 
 **Returns:** `void`
 

@@ -9,6 +9,20 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
 **IPropertyHandler**
 
+## Implemented by
+
+* [CreationDateHandler](creationdatehandler)
+* [DisplayNameHandler](displaynamehandler)
+* [GetContentLengthHandler](getcontentlengthhandler)
+* [GetContentTypeHandler](getcontenttypehandler)
+* [GetLastModifiedHandler](getlastmodifiedhandler)
+* [LockDiscoveryHandler](lockdiscoveryhandler)
+* [PropertyHandlerBase](propertyhandlerbase)
+* [QuotaAvailableBytesHandler](quotaavailablebyteshandler)
+* [QuotaUsedBytesHandler](quotausedbyteshandler)
+* [ResourceTypeHandler](resourcetypehandler)
+* [SupportedLockHandler](supportedlockhandler)
+
 ## Index
 
 ### Properties
@@ -19,8 +33,8 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 ### Methods
 
 * [AppliesTo](ipropertyhandler#appliesto)
-* [UpdateAsync](ipropertyhandler#updateasync)
-* [WriteAsync](ipropertyhandler#writeasync)
+* [Update](ipropertyhandler#update)
+* [Write](ipropertyhandler#write)
 
 ---
 
@@ -32,7 +46,7 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
 **● IncludeInAllProp**: *`boolean`*
 
-*Defined in Extensibility/IPropertyHandler.ts:50*
+*Defined in Extensibility/IPropertyHandler.ts:49*
 
 Gets a value indicating whether the property shall be included in 'allprop' response.
 
@@ -43,7 +57,7 @@ ___
 
 **● IsReadonly**: *`boolean`*
 
-*Defined in Extensibility/IPropertyHandler.ts:45*
+*Defined in Extensibility/IPropertyHandler.ts:44*
 
 Gets a value indicating whether the property is readonly and cannot be updated.
 
@@ -57,7 +71,7 @@ ___
 
 ▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
-*Defined in Extensibility/IPropertyHandler.ts:40*
+*Defined in Extensibility/IPropertyHandler.ts:39*
 
 Determines whether this property can be set/retrieved form an item.
 
@@ -71,13 +85,13 @@ Determines whether this property can be set/retrieved form an item.
 true if the property applies to the item.
 
 ___
-<a id="updateasync"></a>
+<a id="update"></a>
 
-###  UpdateAsync
+###  Update
 
-▸ **UpdateAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, value: *`string`*): `Promise`<`any`>
+▸ **Update**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, value: *`Element`*): `void`
 
-*Defined in Extensibility/IPropertyHandler.ts:33*
+*Defined in Extensibility/IPropertyHandler.ts:32*
 
 Updates value of property.
 
@@ -87,18 +101,18 @@ Updates value of property.
 | ------ | ------ | ------ |
 | context | [DavContextBase](davcontextbase) |  Context. |
 | item | [IHierarchyItem](ihierarchyitem) |  Item in which to update property. |
-| value | `string` |  Xml with property value. |
+| value | `Element` |  Xml with property value. |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
-<a id="writeasync"></a>
+<a id="write"></a>
 
-###  WriteAsync
+###  Write
 
-▸ **WriteAsync**(writer: *`WriteStream`*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `Promise`<`any`>
+▸ **Write**(writer: *`any`*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `void`
 
-*Defined in Extensibility/IPropertyHandler.ts:25*
+*Defined in Extensibility/IPropertyHandler.ts:24*
 
 Writes property value to xml writer.
 *__remarks__*: Property writer shall retrieve and validate all values first and only then write anything to writer. Otherwise exception may be thrown while retrieving properties and output XML will be broken.
@@ -107,11 +121,11 @@ Writes property value to xml writer.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| writer | `WriteStream` |  to which to write property value. |
+| writer | `any` |  to which to write property value. |
 | item | [IHierarchyItem](ihierarchyitem) |  Item for which to retrieve property. |
 | context | [DavContextBase](davcontextbase) |  Context. |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `void`
 
 ___
 

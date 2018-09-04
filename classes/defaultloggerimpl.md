@@ -195,8 +195,6 @@ ___
 
 ▸ **LogError**(message: *`string`*, exception: *`Exception`*): `void`
 
-*Implementation of [ILogger](ilogger).[LogError](ilogger#logerror)*
-
 *Defined in Logger/DefaultLoggerImpl.ts:48*
 
 Logs message in error mode.
