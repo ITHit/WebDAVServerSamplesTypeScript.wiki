@@ -3,7 +3,7 @@
 # Interface: IItemCollection
 
 Base interface for folders.
-*__remarks__*: Base interface for all kinds of folders ([IFolder](ifolder) , {@link IPrincipalFolderAsync} etc.). In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) interface this interface also provides {@link IItemCollection.GetChildrenAsync} method to list all children of this folder.
+*__remarks__*: Base interface for all kinds of folders ([IFolder](class1.ifolder) , {@link IPrincipalFolderAsync} etc.). In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) interface this interface also provides {@link IItemCollection.GetChildrenAsync} method to list all children of this folder.
 
 ## Hierarchy
 
@@ -11,9 +11,9 @@ Base interface for folders.
 
 **↳ IItemCollection**
 
-↳  [IPaging](ipaging)
+↳  [IPaging](paging.ipaging)
 
-↳  [IFolder](ifolder)
+↳  [IFolder](class1.ifolder)
 
 ## Index
 
@@ -89,7 +89,7 @@ ___
 *Defined in IHierarchyItem.ts:168*
 
 Unique item path in the repository relative to storage root.
-*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](davrequest#applicationpath) property and attach it to url returned by [Path](iitemcollection#path) property.
+*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](extensibility.davrequest#applicationpath) property and attach it to url returned by [Path](iitemcollection#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
 
@@ -170,7 +170,7 @@ ___
 
 ###  GetChildren
 
-▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
+▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
 
 *Defined in IItemCollection.ts:21*
 
@@ -182,7 +182,7 @@ Gets direct children of this folder.
 | ------ | ------ | ------ |
 | propNames | `IList`<[PropertyName](propertyname)> |  List of properties requested by the client. |
 
-**Returns:** `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
+**Returns:** `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
 with {@link IHierarchyItem}  items. Each item is a file or folder item.
 
 ___

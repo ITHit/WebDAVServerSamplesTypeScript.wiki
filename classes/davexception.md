@@ -53,7 +53,7 @@ Exception which can be thrown by WebDAV interface implementations.
 
 ###  constructor
 
-⊕ **new DavException**(message: *`string`*, innerException?: *[Exception](itemexceptionresponse#exception)*, status?: *[DavStatus](davstatus)*, errorDetails?: *[ErrorDetails](davexception#errordetails)*): [DavException](davexception)
+⊕ **new DavException**(message: *`string`*, innerException?: *[Exception](impl.itemexceptionresponse#exception)*, status?: *[DavStatus](davstatus)*, errorDetails?: *[ErrorDetails](davexception#errordetails)*): [DavException](davexception)
 
 *Overrides Exception.__constructor*
 
@@ -66,7 +66,7 @@ Initializes a new instance of the [DavException](davexception) class with a spec
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | message | `string` |  The message that describes the error. |
-| `Optional` innerException | [Exception](itemexceptionresponse#exception) |  The exception that is the cause of the current exception, or a null reference (Nothing in Visual Basic) if no inner exception is specified. |
+| `Optional` innerException | [Exception](impl.itemexceptionresponse#exception) |  The exception that is the cause of the current exception, or a null reference (Nothing in Visual Basic) if no inner exception is specified. |
 | `Optional` status | [DavStatus](davstatus) |  instance that descrives the error. |
 | `Optional` errorDetails | [ErrorDetails](davexception#errordetails) |  XML element name and namespace which provides more specific information about error. |
 

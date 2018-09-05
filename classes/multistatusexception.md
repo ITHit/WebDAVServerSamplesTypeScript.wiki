@@ -178,11 +178,11 @@ ___
 
 ###  Response
 
-getResponse(): [MultistatusResponse](multistatusresponse)
+getResponse(): [MultistatusResponse](impl.multistatusresponse)
 
 *Defined in MultistatusException.ts:52*
 
-**Returns:** [MultistatusResponse](multistatusresponse)
+**Returns:** [MultistatusResponse](impl.multistatusresponse)
 
 ___
 

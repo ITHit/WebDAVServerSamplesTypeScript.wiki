@@ -2,13 +2,13 @@
 
 # Interface: IContent
 
-Base interface for items that have content, like [IFile](ifile).
+Base interface for items that have content, like [IFile](class1.ifile).
 
 ## Hierarchy
 
 **IContent**
 
-↳  [IFile](ifile)
+↳  [IFile](class1.ifile)
 
 ## Index
 

@@ -17,6 +17,8 @@ Serves as the abstract base class for WebDAV context.
 
 **DavContextBase**
 
+↳  [DavContext](davcontext)
+
 ## Index
 
 ### Constructors
@@ -46,18 +48,18 @@ Serves as the abstract base class for WebDAV context.
 
 ###  constructor
 
-⊕ **new DavContextBase**(request: *[DavRequest](davrequest)*, response: *[DavResponse](davresponse)*): [DavContextBase](davcontextbase)
+⊕ **new DavContextBase**(request: *[DavRequest](extensibility.davrequest)*, response: *[DavResponse](extensibility.davresponse)*): [DavContextBase](davcontextbase)
 
 *Defined in DavContextBase.ts:48*
 
-Initializes a new instance of the WebDAV context. Initializes [DavRequest](davrequest) and [DavResponse](davresponse) properties.
+Initializes a new instance of the WebDAV context. Initializes [DavRequest](extensibility.davrequest) and [DavResponse](extensibility.davresponse) properties.
 
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| request | [DavRequest](davrequest) |  implementation. |
-| response | [DavResponse](davresponse) |  implementation. |
+| request | [DavRequest](extensibility.davrequest) |  implementation. |
+| response | [DavResponse](extensibility.davresponse) |  implementation. |
 
 **Returns:** [DavContextBase](davcontextbase)
 
@@ -94,7 +96,7 @@ ___
 
 ###  Request
 
-**● Request**: *[DavRequest](davrequest)*
+**● Request**: *[DavRequest](extensibility.davrequest)*
 
 *Defined in DavContextBase.ts:40*
 
@@ -106,7 +108,7 @@ ___
 
 ###  Response
 
-**● Response**: *[DavResponse](davresponse)*
+**● Response**: *[DavResponse](extensibility.davresponse)*
 
 *Defined in DavContextBase.ts:48*
 
@@ -132,7 +134,7 @@ This method is called right before engine starts writing response.
 
 *__remarks__*: This method can be overriden to either commit or rollback transaction.
 
-*__remarks__*: In your implementation of [IMethodHandler](imethodhandler) you need to call {@link DavContextBase.EnsureBeforeResponseWasCalledAsync} instead of this method to avoid double execution.
+*__remarks__*: In your implementation of [IMethodHandler](extensibility.imethodhandler) you need to call {@link DavContextBase.EnsureBeforeResponseWasCalledAsync} instead of this method to avoid double execution.
 
 **Returns:** `void`
 
@@ -154,7 +156,7 @@ ___
 
 ### `<Abstract>` GetHierarchyItem
 
-▸ **GetHierarchyItem**(path: *`string`*): `Promise`<`any`>
+▸ **GetHierarchyItem**(path: *`string`*): `any`
 
 *Defined in DavContextBase.ts:109*
 
@@ -167,7 +169,7 @@ Implementation of this abstract method is used by WebDAV engine to find hierarch
 | ------ | ------ | ------ |
 | path | `string` |  Path of the hierarchy item object. It is always the full path from the root of the WebDAV repository. |
 
-**Returns:** `Promise`<`any`>
+**Returns:** `any`
 Hierarchy item object referenced by the specified path or null if hierarchy item not found.
 
 ___

@@ -3,7 +3,7 @@
 # Interface: IHierarchyItem
 
 Represents one item (file, folder) in the WebDAV repository.
-*__remarks__*: Defines the properties and methods common to all WebDAV folders and files. [IHierarchyItem.Created](ihierarchyitem#created) and [IHierarchyItem.Modified](ihierarchyitem#modified) properties must return Universal Coordinated Time (UTC). {@link IHierarchyItem.GetProperties(IList, bool)} and {@link IHierarchyItem.UpdateProperties(IList,IList, MultistatusException)} are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See {@link IHierarchyItem.CopyTo(IItemCollection, string, bool, MultistatusException)} , {@link IHierarchyItem.MoveTo(IItemCollection, string, MultistatusException)} and {@link IHierarchyItem.Delete(MultistatusException)} methods. Your file items must implement [IFile](ifile) interface, folder items - [IFolder](ifolder) interface.
+*__remarks__*: Defines the properties and methods common to all WebDAV folders and files. [IHierarchyItem.Created](ihierarchyitem#created) and [IHierarchyItem.Modified](ihierarchyitem#modified) properties must return Universal Coordinated Time (UTC). {@link IHierarchyItem.GetProperties(IList, bool)} and {@link IHierarchyItem.UpdateProperties(IList,IList, MultistatusException)} are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See {@link IHierarchyItem.CopyTo(IItemCollection, string, bool, MultistatusException)} , {@link IHierarchyItem.MoveTo(IItemCollection, string, MultistatusException)} and {@link IHierarchyItem.Delete(MultistatusException)} methods. Your file items must implement [IFile](class1.ifile) interface, folder items - [IFolder](class1.ifolder) interface.
 
 ## Hierarchy
 
@@ -11,11 +11,17 @@ Represents one item (file, folder) in the WebDAV repository.
 
 ↳  [IItemCollection](iitemcollection)
 
-↳  [IDeltaVItem](ideltavitem)
+↳  [IDeltaVItem](deltav.ideltavitem)
 
-↳  [IHistory](ihistory)
+↳  [IHistory](deltav.ihistory)
 
-↳  [IFile](ifile)
+↳  [IFile](class1.ifile)
+
+## Implemented by
+
+* [DavFile](davfile)
+* [DavFolder](davfolder)
+* [DavHierarchyItem](davhierarchyitem)
 
 ## Index
 
@@ -82,7 +88,7 @@ ___
 *Defined in IHierarchyItem.ts:168*
 
 Unique item path in the repository relative to storage root.
-*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](davrequest#applicationpath) property and attach it to url returned by [Path](ihierarchyitem#path) property.
+*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](extensibility.davrequest#applicationpath) property and attach it to url returned by [Path](ihierarchyitem#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
 

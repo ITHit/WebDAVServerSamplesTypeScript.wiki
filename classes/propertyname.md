@@ -458,7 +458,7 @@ ___
 
 *Defined in PropertyName.ts:22*
 
-Refers to [IVersion.VersionName](iversion#versionname) .
+Refers to [IVersion.VersionName](deltav.iversion#versionname) .
 
 ___
 <a id="nscaldav"></a>
