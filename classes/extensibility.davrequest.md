@@ -3,6 +3,7 @@
 # Class: DavRequest
 
 Represents an incoming HTTP request.
+
 *__remarks__*: 
 
 *__param__*: [ClientLockTokens](extensibility.davrequest#clientlocktokens) property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
@@ -351,6 +352,7 @@ getApplicationPath(): `string`
 *Defined in Extensibility/DavRequest.ts:60*
 
 Gets virtual application root path on the server.
+
 *__value__*: The virtual path of the current application.
 
 **Returns:** `string`
@@ -365,6 +367,7 @@ getClientLockTokens(): `IList`<`string`>
 *Defined in Extensibility/DavRequest.ts:126*
 
 Gets a list of lock tokens submitted by client.
+
 *__value__*: StringCollection object containing collection of lock tokens submitted by client.
 
 *__remarks__*: ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILock.LockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
@@ -381,6 +384,7 @@ getHeaders(): `IDictionary`<`string`, `string`>
 *Defined in Extensibility/DavRequest.ts:76*
 
 Gets a collection of HTTP headers.
+
 *__value__*: A NameValueCollection of headers.
 
 **Returns:** `IDictionary`<`string`, `string`>
@@ -395,6 +399,7 @@ getHttpMethod(): `string`
 *Defined in Extensibility/DavRequest.ts:68*
 
 Gets the HTTP method specified by the client.
+
 *__value__*: A String that contains the method used in the request.
 
 **Returns:** `string`
@@ -409,6 +414,7 @@ getRawUrl(): `string`
 *Defined in Extensibility/DavRequest.ts:44*
 
 Gets information about the URL of the current request.
+
 *__value__*: Url, like /somefolder/?query
 
 **Returns:** `string`
@@ -423,6 +429,7 @@ getUrlPrefix(): `string`
 *Defined in Extensibility/DavRequest.ts:52*
 
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
+
 *__value__*: Concatenated scheme, host and port.
 
 **Returns:** `string`

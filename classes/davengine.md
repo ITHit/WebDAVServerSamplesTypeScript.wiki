@@ -3,6 +3,7 @@
 # Class: DavEngine
 
 The DavEngine class provides the core implementation for WebDAV engine.
+
 *__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItem](ihierarchyitem) , [IFolder](class1.ifolder), [IFile](class1.ifile) and other) and finally generates XML response.
 
 *__desc__*: In each HTTP request you will create separate instance of your class derived from [DavContextBase](davcontextbase) class and pass it to the {@link DavEngine.RunAsync} method. Via the context, engine receives all necessary information about hosting environment.
@@ -86,6 +87,7 @@ ___
 *Defined in DavEngine.ts:103*
 
 Determines if placing file under version control is automatic.
+
 *__value__*: Boolean value indicating if items must be put under version control before content or properties update. Default is true.
 
 *__remarks__*: Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
@@ -102,6 +104,7 @@ ___
 *Defined in DavEngine.ts:81*
 
 Indicates if response content length is calculated. Default is true.
+
 *__value__*: Boolean value indicating if content length will be calculated in {@link DavEngine.RunAsync} method. Default is true.
 
 *__remarks__*: If this property is set to true engine will calculate output content length and set [DavResponse.ContentLength](extensibility.davresponse#contentlength) property before returning from {@link RunAsync} method. If you would like to send chunked responses you must set this property to false.
@@ -122,6 +125,7 @@ ___
 *Defined in DavEngine.ts:110*
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
+
 *__value__*: A Encoding object that contains information about the character set of the response. Default is UTF-8.
 
 ___
@@ -134,6 +138,7 @@ ___
 *Defined in DavEngine.ts:92*
 
 Enables or disables CORS.
+
 *__remarks__*: If this property is set to _CORS will be enabled for in all domains. In this case, if the Origin request header is available the Engine will extract the value of the Origin header and set the Access-Control-Allow-Origin header to the value of the Origin header. If Origin header is not available the Access-Control-Allow-Origin header will be set to '_'.
 
 *__remarks__*: To enable CORS for a specific domain set this property to the name of the of the domain. To disable CORS set this property to null or empty string.
@@ -152,6 +157,7 @@ ___
 *Defined in DavEngine.ts:65*
 
 Gets or sets the license text.
+
 *__value__*: License string.
 
 ___
@@ -164,6 +170,7 @@ ___
 *Defined in DavEngine.ts:122*
 
 ILogger instance which engine will use for logging.
+
 *__remarks__*: By default this is [DefaultLoggerImpl](logger.defaultloggerimpl) .
 
 ___
@@ -187,6 +194,7 @@ ___
 *Defined in DavEngine.ts:116*
 
 Specifies whether engine shall use full or relative urls. Default is true.
+
 *__remarks__*: By default full urls are used.
 
 ___
@@ -248,6 +256,7 @@ ___
 *Defined in DavEngine.ts:173*
 
 Registers custom method handler.
+
 *__remarks__*: Using this method you can register custom method handler to be called by the engine. If the handler for the specified method was already defined it is returned from this method.
 
 **Parameters:**
@@ -270,6 +279,7 @@ ___
 *Defined in DavEngine.ts:219*
 
 Registers custom options handler.
+
 *__remarks__*: Using this method you can register custom options handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -292,6 +302,7 @@ ___
 *Defined in DavEngine.ts:196*
 
 Registers custom property handler.
+
 *__remarks__*: Property handler allows formatting of property values to XML and reading property values from XML. Using this method you can register custom property handler to be called by the engine. If the handler for the specified property was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -314,6 +325,7 @@ ___
 *Defined in DavEngine.ts:235*
 
 Registers custom report handler.
+
 *__remarks__*: Using this method you can register custom report handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -337,6 +349,7 @@ ___
 *Defined in DavEngine.ts:249*
 
 Processes WebDAV request and generates WebDAV response.
+
 *__desc__*: You must call Run method in each request to your WebDAV server passing your context class derived from [DavContextBase](davcontextbase) as input parameter.
 
 **Parameters:**

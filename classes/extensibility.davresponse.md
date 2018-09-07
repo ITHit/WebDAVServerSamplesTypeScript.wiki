@@ -3,6 +3,7 @@
 # Class: DavResponse
 
 Represents HTTP response.
+
 *__remarks__*: Usually you do not have to implement this interfaces if you host your server in ASP.NET/IIS or in HttpListener as [DavContextBase](davcontextbase) provides overloaded constructors optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can implement this interface if you host your server in any other environment and pass it to [DavContextBase](davcontextbase) constructor.
 
 ## Hierarchy
@@ -263,6 +264,7 @@ setContentEncoding(value: *`BufferEncoding`*): `any`
 *Defined in Extensibility/DavResponse.ts:40*
 
 Sets the HTTP character set of the output stream.
+
 *__value__*: A Encoding object containing information about the character set of the current response.
 
 **Parameters:**
@@ -283,6 +285,7 @@ setContentLength(value: *`number`*): `any`
 *Defined in Extensibility/DavResponse.ts:46*
 
 Sets the content length of the output stream.
+
 *__value__*: The value of the response's Content-Length header.
 
 **Parameters:**
@@ -303,6 +306,7 @@ setContentType(value: *`string`*): `any`
 *Defined in Extensibility/DavResponse.ts:34*
 
 Sets the HTTP MIME type of the output stream.
+
 *__value__*: The HTTP MIME type of the output stream.
 
 **Parameters:**
@@ -323,6 +327,7 @@ getIsClientConnected(): `boolean`
 *Defined in Extensibility/DavResponse.ts:70*
 
 Gets a valus indicating whether client is still connected.
+
 *__remarks__*: Most probably this property will be refreshed only when some data fails to send to client.
 
 **Returns:** `boolean`
@@ -337,6 +342,7 @@ getOutputStream(): `WriteStream`
 *Defined in Extensibility/DavResponse.ts:52*
 
 Enables binary output to the outgoing HTTP content body.
+
 *__value__*: An IO {@link System.IO.Stream} representing the raw contents of the outgoing HTTP content body.
 
 **Returns:** `WriteStream`
@@ -353,6 +359,7 @@ getstatusCode(): `number`setstatusCode(value: *`number`*): `any`
 *Defined in Extensibility/DavResponse.ts:21*
 
 Gets or sets the HTTP status code of the output returned to the client.
+
 *__value__*: An Integer representing the status of the HTTP output returned to the client.
 
 **Returns:** `number`
@@ -383,6 +390,7 @@ setstatusMessage(value: *`string`*): `any`
 *Defined in Extensibility/DavResponse.ts:28*
 
 Sets the HTTP status string of the output returned to the client.
+
 *__value__*: A string describing the status of the HTTP output returned to the client.
 
 **Parameters:**

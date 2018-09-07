@@ -108,6 +108,7 @@ ___
 *Defined in Class2/LockInfo.ts:38*
 
 Lock expiration time.
+
 *__remarks__*: Lock timeout which was requested by client. {@link TimeSpan.MaxValue} means infinity lock that never expires. The null value means that timeout was not provided by a client.
 
 ___

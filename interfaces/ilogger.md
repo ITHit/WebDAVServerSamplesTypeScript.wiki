@@ -48,6 +48,7 @@ ___
 *Defined in ILogger.ts:35*
 
 Logging flags.
+
 *__remarks__*: By default Engine does not log GET response body and PUT request body.
 
 ___

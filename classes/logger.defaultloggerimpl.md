@@ -78,6 +78,7 @@ ___
 *Defined in Logger/DefaultLoggerImpl.ts:24*
 
 Logging flags.
+
 *__remarks__*: By default Engine does not log GET response body and PUT request body.
 
 ___
@@ -93,6 +94,7 @@ getFileSize(): `number`setFileSize(value: *`number`*): `void`
 *Defined in Logger/DefaultLoggerImpl.ts:67*
 
 Gets and sets maximum log file size in bytes.
+
 *__value__*: Maximum log file size in bytes. Default is 1048576 bytes.
 
 *__remarks__*: When the file exceeds the size specified by FileSize the new log file is created. The old file is renamed to <filename>.<number>.
@@ -146,6 +148,7 @@ getMaxBackups(): `number`setMaxBackups(value: *`number`*): `void`
 *Defined in Logger/DefaultLoggerImpl.ts:79*
 
 Gets and sets Maximum number of log file backups.
+
 *__value__*: Amount of log file backups. Default is 1.
 
 *__remarks__*: If the amount of the backup files created is higher than MaxBackups the oldest file is automatically deleted.

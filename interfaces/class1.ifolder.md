@@ -3,6 +3,7 @@
 # Interface: IFolder
 
 Represents a folder in the WebDAV repository.
+
 *__remarks__*: Defines the properties and methods that WebDAV server folder objects must implement. In addition to methods and properties provided by [IHierarchyItem](ihierarchyitem) and [IItemCollection](iitemcollection) this interface also provides methods for creating WebDAV items (folders and files).
 
 ## Hierarchy
@@ -60,6 +61,7 @@ ___
 *Defined in IHierarchyItem.ts:36*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
+
 *__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
 
 ___
@@ -87,6 +89,7 @@ ___
 *Defined in IHierarchyItem.ts:168*
 
 Unique item path in the repository relative to storage root.
+
 *__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](extensibility.davrequest#applicationpath) property and attach it to url returned by [Path](class1.ifolder#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
@@ -108,6 +111,7 @@ ___
 *Defined in IHierarchyItem.ts:61*
 
 Creates a copy of this item with a new name in the destination folder.
+
 *__exception__*: LockedException Destination item was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -143,6 +147,7 @@ ___
 *Defined in Class1/IFolder.ts:25*
 
 Creates new WebDAV file with the specified name in this folder.
+
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -171,6 +176,7 @@ ___
 *Defined in Class1/IFolder.ts:36*
 
 Creates new WebDAV folder with the specified name in this folder.
+
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -199,6 +205,7 @@ ___
 *Defined in IHierarchyItem.ts:97*
 
 Deletes this item.
+
 *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -251,6 +258,7 @@ ___
 *Defined in IHierarchyItem.ts:109*
 
 Gets values of all properties or selected properties for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: DavException In other cases.
@@ -277,6 +285,7 @@ ___
 *Defined in IHierarchyItem.ts:117*
 
 Gets names of all properties for this item.
+
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
 **Returns:** `IEnumerable`<[PropertyName](propertyname)>
@@ -294,6 +303,7 @@ ___
 *Defined in IHierarchyItem.ts:81*
 
 Moves this item to the destination folder under a new name.
+
 *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -328,6 +338,7 @@ ___
 *Defined in IHierarchyItem.ts:155*
 
 Adds, modifies and removes properties for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: InsufficientStorageException Quota limit is reached.

@@ -3,6 +3,7 @@
 # Interface: ILock
 
 Defines the properties and methods that WebDAV Class 2 compliant server hierarchy items must implement.
+
 *__remarks__*: This interface provides the means for locking the hierarchy item, updating lock timeout and accessing the list of applied locks. To create WebDAV Class 2 compliant server you must implement this interface on your file and folder items.
 
 *__remarks__*: When this interface is implemented on an item the server reports Class 2 compliance, returning DAV: 1, 2, 3 header in response to the OPTIONS request. Note that while most WebDAV clients never lock folder items, you must still add this interface on folders, as soon as WebDAV clients submit OPTIONS request against folder items when discovering server compliance.
@@ -35,6 +36,7 @@ Defines the properties and methods that WebDAV Class 2 compliant server hierarch
 *Defined in Class2/ILock.ts:28*
 
 Gets the {@link IEnumerable} with all locks for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: DavException In other cases.
@@ -53,6 +55,7 @@ ___
 *Defined in Class2/ILock.ts:54*
 
 Locks this item.
+
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -92,6 +95,7 @@ ___
 *Defined in Class2/ILock.ts:72*
 
 Updates lock timeout information on this item.
+
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -124,6 +128,7 @@ ___
 *Defined in Class2/ILock.ts:85*
 
 Removes lock with the specified token from this item.
+
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.

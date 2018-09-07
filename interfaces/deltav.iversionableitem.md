@@ -3,6 +3,7 @@
 # Interface: IVersionableItem
 
 This interface must be implemented on items that support versioning.
+
 *__remarks__*: By default items in the repository are not under version control. When item is being put under version control engine calls {@link PutUnderVersionControl} method passing true as a parameter. In your {@link PutUnderVersionControl} implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to {@link PutUnderVersionControl} [VersionHistory](deltav.iversionableitem#versionhistory) property must point to the object implementing [IHistory](deltav.ihistory) interface that will contain single version. The [IsCheckedOut](deltav.iversionableitem#ischeckedout) property must return false.
 
 *__remarks__*: If item is under version control it mast always have at last one version in its versions list.
@@ -86,6 +87,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:173*
 
 Gets a value indicating whether the item was check-out automatically by engine without explicit request from client.
+
 *__remarks__*: Before checking-out the engine sets this property. When item is being unlocked engine reads this property and calls {@link IVersionableItem.CheckIn} if necessary. This property is required for auto-versioning. This property shall not throw exceptions.
 
 ___
@@ -98,6 +100,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:138*
 
 Gets a value indicating whether the item is in checked-in or checked-out state.
+
 *__value__*: Boolean value indicating if item is in checked-out state.
 
 *__remarks__*: This property is used for precondition checking and shall not throw exceptions.
@@ -114,6 +117,7 @@ ___
 *Defined in IHierarchyItem.ts:36*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
+
 *__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
 
 ___
@@ -141,6 +145,7 @@ ___
 *Defined in IHierarchyItem.ts:168*
 
 Unique item path in the repository relative to storage root.
+
 *__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](extensibility.davrequest#applicationpath) property and attach it to url returned by [Path](deltav.iversionableitem#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
@@ -157,6 +162,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:55*
 
 Current item version history. Null, if item is not under version control.
+
 *__value__*: Item implementing [IHistory](deltav.ihistory) interface or null if item is not under version control.
 
 *__remarks__*: If item is under version control it always has at last one version in its versions list. This property is used for precondition checking and shall not throw exceptions.
@@ -174,6 +180,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:71*
 
 Creates new version. Copies all properties and content from this item.
+
 *__remarks__*: 
 
 *__exception__*: LockedException This item was locked. Client did not provide the lock token.
@@ -203,6 +210,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:84*
 
 Allow modifications to the content and properties of this version-controlled item.
+
 *__exception__*: LockedException This item was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -235,6 +243,7 @@ ___
 *Defined in IHierarchyItem.ts:61*
 
 Creates a copy of this item with a new name in the destination folder.
+
 *__exception__*: LockedException Destination item was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -272,6 +281,7 @@ ___
 *Defined in IHierarchyItem.ts:97*
 
 Deletes this item.
+
 *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -300,6 +310,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:131*
 
 Retrieves property which determines how checked-in item responds to WebDAV client attempts to modify its content or properties.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: DavException In other cases.
@@ -319,6 +330,7 @@ ___
 *Defined in DeltaV/IDeltaVItem.ts:34*
 
 Retrieves a brief comment about a file that is suitable for presentation to a user.
+
 *__remarks__*: Comment can be used to indicate why that version was created.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -340,6 +352,7 @@ ___
 *Defined in DeltaV/IDeltaVItem.ts:56*
 
 Retrieves display name of the user that created this item.
+
 *__remarks__*: Retrieves description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -361,6 +374,7 @@ ___
 *Defined in IHierarchyItem.ts:109*
 
 Gets values of all properties or selected properties for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: DavException In other cases.
@@ -387,6 +401,7 @@ ___
 *Defined in IHierarchyItem.ts:117*
 
 Gets names of all properties for this item.
+
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
 **Returns:** `IEnumerable`<[PropertyName](propertyname)>
@@ -404,6 +419,7 @@ ___
 *Defined in IHierarchyItem.ts:81*
 
 Moves this item to the destination folder under a new name.
+
 *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -436,6 +452,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:163*
 
 Puts or removes current item from version control.
+
 *__remarks__*: By default items in the repository are not under version control. When item is being put under version control engine calls {@link PutUnderVersionControl} method passing true as a parameter. In your {@link PutUnderVersionControl} implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to {@link PutUnderVersionControl} [VersionHistory](deltav.iversionableitem#versionhistory) property must point to the object implementing [IHistory](deltav.ihistory) interface that will contain single version. The [IsCheckedOut](deltav.iversionableitem#ischeckedout) property must return @b false;
 
 *__remarks__*: If item is under version control it mast always have at last one version in its versions list.
@@ -472,6 +489,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:122*
 
 Sets property which determines how checked-in item responds to WebDAV client attempts to modify its content or properties.
+
 *__exception__*: LockedException This item was locked. Client did not provide the lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -500,6 +518,7 @@ ___
 *Defined in DeltaV/IDeltaVItem.ts:25*
 
 Sets a brief comment about a file that is suitable for presentation to a user.
+
 *__remarks__*: Comment can be used to indicate why that version was created.
 
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
@@ -530,6 +549,7 @@ ___
 *Defined in DeltaV/IDeltaVItem.ts:46*
 
 Sets display name of the user that created this item.
+
 *__remarks__*: Sets description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
 
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
@@ -558,6 +578,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:97*
 
 Cancels the checkout and restores the pre-checkout state of the version-controlled item.
+
 *__remarks__*: In your {@link UnCheckOut} implementation you will discard changes and restore pre-checkout state. Content and properties must be copied from current version to this item. The item must be marked as checked-in.
 
 *__exception__*: LockedException This item was locked. Client did not provide the lock token.
@@ -584,6 +605,7 @@ ___
 *Defined in IHierarchyItem.ts:155*
 
 Adds, modifies and removes properties for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: InsufficientStorageException Quota limit is reached.
@@ -629,6 +651,7 @@ ___
 *Defined in DeltaV/IVersionableItem.ts:111*
 
 Updates content and properties of the item to those identified by @paramref version parameter.
+
 *__remarks__*: In your {@link UpdateToVersion} implementation you will create a new version and copy content and properties from [IVersion](deltav.iversion) passed as a parameter to new version. You will also replace content and properties of this item. The new created version becomes current version.
 
 *__remarks__*: The {@link UpdateToVersion} method can only be called when item is in check-in state.

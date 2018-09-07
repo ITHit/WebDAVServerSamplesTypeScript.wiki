@@ -341,6 +341,7 @@ ___
 *Defined in ErrorDetails.ts:161*
 
 Returns the hash code for this instance.
+
 *__filterpriority__*: 2
 
 **Returns:** `number`

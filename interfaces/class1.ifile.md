@@ -3,6 +3,7 @@
 # Interface: IFile
 
 Represents a file in the WebDAV repository.
+
 *__remarks__*: This interface represents a file in a repository. This is a marker interface derived from [IContent](icontent) and [IHierarchyItem](ihierarchyitem) , it does not add any additional properties or methods. [IContent.ContentType](icontent#contenttype) property must return the MIME type of the file.
 
 ## Hierarchy
@@ -51,6 +52,7 @@ Represents a file in the WebDAV repository.
 *Defined in IContent.ts:23*
 
 Gets the size of the file content in bytes.
+
 *__returns__*: Length of the file content in bytes.
 
 ___
@@ -65,6 +67,7 @@ ___
 *Defined in IContent.ts:18*
 
 Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
+
 *__returns__*: The MIME type of the file.
 
 ___
@@ -92,6 +95,7 @@ ___
 *Defined in IContent.ts:74*
 
 Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
+
 *__returns__*: null to indicate that server doesn't support etags.
 
 ___
@@ -106,6 +110,7 @@ ___
 *Defined in IHierarchyItem.ts:36*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
+
 *__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
 
 ___
@@ -133,6 +138,7 @@ ___
 *Defined in IHierarchyItem.ts:168*
 
 Unique item path in the repository relative to storage root.
+
 *__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.ApplicationPath](extensibility.davrequest#applicationpath) property and attach it to url returned by [Path](class1.ifile#path) property.
 
 *__remarks__*: Every part of the path (between '/' characters) shall be encoded,
@@ -154,6 +160,7 @@ ___
 *Defined in IHierarchyItem.ts:61*
 
 Creates a copy of this item with a new name in the destination folder.
+
 *__exception__*: LockedException Destination item was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -191,6 +198,7 @@ ___
 *Defined in IHierarchyItem.ts:97*
 
 Deletes this item.
+
 *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -221,6 +229,7 @@ ___
 *Defined in IHierarchyItem.ts:109*
 
 Gets values of all properties or selected properties for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: DavException In other cases.
@@ -247,6 +256,7 @@ ___
 *Defined in IHierarchyItem.ts:117*
 
 Gets names of all properties for this item.
+
 *__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
 **Returns:** `IEnumerable`<[PropertyName](propertyname)>
@@ -264,6 +274,7 @@ ___
 *Defined in IHierarchyItem.ts:81*
 
 Moves this item to the destination folder under a new name.
+
 *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -298,6 +309,7 @@ ___
 *Defined in IContent.ts:37*
 
 Reads the file content from the repository and writes it to the specified stream. By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: Client application can request only a part of a file specifying @b Range header. Download managers may use this header to download single file using several threads at a time.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: DavException In other cases.
@@ -324,6 +336,7 @@ ___
 *Defined in IHierarchyItem.ts:155*
 
 Adds, modifies and removes properties for this item.
+
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
 *__exception__*: InsufficientStorageException Quota limit is reached.
@@ -371,6 +384,7 @@ ___
 *Defined in IContent.ts:66*
 
 Saves the content of the file from the specified stream to the WebDAV repository.
+
 *__exception__*: LockedException The file was locked and client did not provide lock token.
 
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.

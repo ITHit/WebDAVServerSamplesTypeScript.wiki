@@ -24,6 +24,7 @@ Logging options.
 *Defined in LogFlagsEnum.ts:14*
 
 If this flag is set the GET response body will be logged.
+
 *__remarks__*: The body of the GET response may be very large and often not human readable.
 
 *__remarks__*: It make sense to enable GET body logging for CalDAV and CardDAV servers and disable in other cases.
@@ -38,6 +39,7 @@ ___
 *Defined in LogFlagsEnum.ts:21*
 
 If this flag is set the PUT request body will be logged.
+
 *__remarks__*: The body of the PUT request may be very large and often not human readable.
 
 *__remarks__*: It make sense to enable PUT body logging for CalDAV and CardDAV servers and disable in other cases.

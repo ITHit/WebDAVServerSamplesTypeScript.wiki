@@ -3,6 +3,7 @@
 # Enumeration: AutoVersion
 
 Auto versioning modes supported by item to be used with versioning unaware clients.
+
 *__remarks__*: This enumeration determines how engine responds to WebDAV client requests that attempt to modify checked-in items content or properties. Each item that support versioning can function in one of the following auto-versioning modes:
 
 *__remarks__*: NoAutoVersioning Mode. In this mode item must be checked-out before modifications. Clients that does not support DeltaV will not be able to modify checked-in items.
@@ -72,6 +73,7 @@ Auto versioning modes supported by item to be used with versioning unaware clien
 *Defined in DeltaV/AutoVersion.ts:85*
 
 If client tries to modify checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}. The {@link IVersionableItem.CheckIn} will not be called.
+
 *__remarks__*: If item is locked, {@link IVersionableItem.CheckIn} will be called before the [ILock.Unlock](class2.ilock#unlock). If lock expires you must check-in item manually.
 
 ___
@@ -84,6 +86,7 @@ ___
 *Defined in DeltaV/AutoVersion.ts:68*
 
 Before any item modification (such as changing content or properties) by versioning unaware client engine will call {@link IVersionableItem.CheckOut}. After the item is modified {@link IVersionableItem.CheckIn} will be called.
+
 *__remarks__*: This potentially can create a lot of versions.
 
 ___
@@ -96,6 +99,7 @@ ___
 *Defined in DeltaV/AutoVersion.ts:77*
 
 If client tries to modify checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}. If item is not locked engine will call {@link IVersionableItem.CheckIn} when modification completes.
+
 *__remarks__*: If item is locked, {@link IVersionableItem.CheckIn} will be called before the [ILock.Unlock](class2.ilock#unlock). If lock expires you must check-in item manually.
 
 ___
@@ -108,6 +112,7 @@ ___
 *Defined in DeltaV/AutoVersion.ts:94*
 
 If client tries to modify locked checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}.
+
 *__remarks__*: {@link IVersionableItem.CheckIn} will be called before the [ILock.Unlock](class2.ilock#unlock). If lock expires you must check-in item manually.
 
 *__remarks__*: If item is not locked - update request will fail.

@@ -3,6 +3,7 @@
 # Class: DavException
 
 Exception which can be thrown by WebDAV interface implementations.
+
 *__remarks__*: There are some other exceptions derived from this one which contain specific fields, like {@link NeedPrivilegesException}.
 
 ## Hierarchy
@@ -182,6 +183,7 @@ ___
 *Defined in DavException.ts:118*
 
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
+
 *__remarks__*: This method shall return true if both exceptions would produce the same output in @see Render method not taking into account property name.
 
 **Parameters:**
@@ -203,6 +205,7 @@ ___
 *Defined in DavException.ts:66*
 
 Writes exception to the output writer.
+
 *__remarks__*: Full response shall be formed, including HTTP status and headers.
 
 **Parameters:**
@@ -225,6 +228,7 @@ ___
 *Defined in DavException.ts:101*
 
 Writes exception as part of MultistatusException.
+
 *__remarks__*: Only body shall be written. Text in {@link Exception.message} shall be omitted because it will be written as part of [MultistatusException](multistatusexception) exception.
 
 **Parameters:**

@@ -3,6 +3,7 @@
 # Interface: IPropertyHandler
 
 Provides point of extension to PROPFIND, PROPPATCH requests.
+
 *__remarks__*: If you need to implement your own live property, implement this interface and register it with [DavEngine.RegisterPropertyHandler](davengine#registerpropertyhandler) method. Engine will call this handler when it needs to read/write the property.
 
 ## Hierarchy
@@ -115,6 +116,7 @@ ___
 *Defined in Extensibility/IPropertyHandler.ts:24*
 
 Writes property value to xml writer.
+
 *__remarks__*: Property writer shall retrieve and validate all values first and only then write anything to writer. Otherwise exception may be thrown while retrieving properties and output XML will be broken.
 
 **Parameters:**

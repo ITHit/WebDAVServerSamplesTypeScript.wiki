@@ -3,6 +3,7 @@
 # Interface: IMethodHandler
 
 Represents HTTP method handler.
+
 *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call [DavEngine.RegisterMethodHandler](davengine#registermethodhandler) method passing HTTP method name and object instance implementing. The original handler, if any, is returned from [DavEngine.RegisterMethodHandler](davengine#registermethodhandler) method.
 
 *__desc__*: The [IMethodHandler.ProcessRequest](extensibility.imethodhandler#processrequest) method of this interface is called by the engine during [DavEngine.Run](davengine#run) call. The hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
@@ -44,6 +45,7 @@ Represents HTTP method handler.
 *Defined in Extensibility/IMethodHandler.ts:60*
 
 Determines whether input read by this handler shall be logged if debug logging is enabled.
+
 *__returns__*: Boolean indicating whether input shall be logged in debug mode.
 
 ___
@@ -56,6 +58,7 @@ ___
 *Defined in Extensibility/IMethodHandler.ts:48*
 
 Determines whether engine can buffer content to calculate content length.
+
 *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if [DavEngine.CalculateContentLength](davengine#calculatecontentlength) is true.
 
 ___
@@ -68,6 +71,7 @@ ___
 *Defined in Extensibility/IMethodHandler.ts:54*
 
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
+
 *__returns__*: Boolean indicating whether output shall be logged in debug mode.
 
 ___
@@ -103,6 +107,7 @@ ___
 *Defined in Extensibility/IMethodHandler.ts:34*
 
 Enables processing of HTTP Web requests by a custom handler.
+
 *__remarks__*: The [IMethodHandler.ProcessRequest](extensibility.imethodhandler#processrequest) method is called by the engine during [DavEngine.Run](davengine#run) call. The hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) is passed to this method. If [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) returns null the null is passed.
 
 **Parameters:**

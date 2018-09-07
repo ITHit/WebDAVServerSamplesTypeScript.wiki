@@ -3,6 +3,7 @@
 # Class: DavContextBase
 
 Serves as the abstract base class for WebDAV context.
+
 *__remarks__*: Context holds request, response and provides item factory method {@link DavContextBase.GetHierarchyItemAsync} .
 
 *__remarks__*: When you inherit from WebDAV Context class, you must override {@link DavContextBase.GetHierarchyItemAsync} method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
@@ -85,6 +86,7 @@ ___
 *Defined in DavContextBase.ts:32*
 
 Exception which occurred during request execution.
+
 *__remarks__*: This can be either exception raised by your implementation or exception raised be engine internally. In your {@link DavContextBase.BeforeResponseAsync} implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
 
 *__remarks__*: This exception will be sent to client.
@@ -99,6 +101,7 @@ ___
 *Defined in DavContextBase.ts:40*
 
 Object representing current request.
+
 *__remarks__*: This may not be necesserily the request that was passed to the constructor because engine may wraps the request and response.
 
 ___
@@ -111,6 +114,7 @@ ___
 *Defined in DavContextBase.ts:48*
 
 Object representing current response.
+
 *__remarks__*: This may not be necesserily the response that was passed to the constructor because engine may wrap the request and response.
 
 ___
@@ -126,6 +130,7 @@ ___
 *Defined in DavContextBase.ts:75*
 
 This method is called right before engine starts writing response.
+
 *__remarks__*: Specifically this method is called when the request is parsed, engine has called all methods which shall change state of an item and is ready to start writing response.
 
 *__remarks__*: However methods of interfaces which read data may also be called after this method.
@@ -159,6 +164,7 @@ ___
 *Defined in DavContextBase.ts:109*
 
 Implementation of this abstract method is used by WebDAV engine to find hierarchy item objects by path.
+
 *__remarks__*: When you inherit from the WebDAV Context class, you must override this abstract method. For WebDAV Class 1 and Class 2 server in this method implementation you will search for file or folder in your storage by path provided and return it to WebDAV engine. For DeltaV server in addition to folder or file item you will return version and history items.
 
 **Parameters:**

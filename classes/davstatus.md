@@ -212,6 +212,7 @@ ___
 *Defined in DavStatus.ts:98*
 
 The requested resource resides permanently under a different URI.
+
 *__remarks__*: The requested resource has been assigned a new permanent URI and any future references to this resource SHOULD use one of the returned URIs. Clients with link editing capabilities ought to automatically re-link references to the Request-URI to one or more of the new references returned by the server, where possible. This response is cacheable unless indicated otherwise.
 
 ___
