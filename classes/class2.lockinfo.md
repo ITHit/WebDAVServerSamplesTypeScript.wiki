@@ -33,7 +33,7 @@ Serves for exchanging locking information with WebDAV engine.
 
 ⊕ **new LockInfo**(level: *[LockLevel](class2.locklevel)*, isDeep: *`boolean`*, token: *`string`*, timeOut: *`Date`*, owner: *`string`*, lockRoot: *`string`*): [LockInfo](class2.lockinfo)
 
-*Defined in Class2.module/LockInfo.ts:4*
+*Defined in Class2/LockInfo.ts:4*
 
 Initializes a new instance of the LockInfo class.
 
@@ -60,7 +60,7 @@ ___
 
 **● IsDeep**: *`boolean`*
 
-*Defined in Class2.module/LockInfo.ts:31*
+*Defined in Class2/LockInfo.ts:31*
 
 Indicates whether a lock is enforceable on the subtree.
 
@@ -71,7 +71,7 @@ ___
 
 **● Level**: *[LockLevel](class2.locklevel)*
 
-*Defined in Class2.module/LockInfo.ts:28*
+*Defined in Class2/LockInfo.ts:28*
 
 Indicates whether a lock is shared or exclusive.
 
@@ -82,7 +82,7 @@ ___
 
 **● LockRoot**: *`string`*
 
-*Defined in Class2.module/LockInfo.ts:44*
+*Defined in Class2/LockInfo.ts:44*
 
 Parent item on which this lock is specified explicitely.
 
@@ -93,7 +93,7 @@ ___
 
 **● Owner**: *`string`*
 
-*Defined in Class2.module/LockInfo.ts:41*
+*Defined in Class2/LockInfo.ts:41*
 
 Provides information about the principal taking out a lock.
 
@@ -105,7 +105,7 @@ ___
 **● TimeOut**: * `Date` &#124; `null`
 *
 
-*Defined in Class2.module/LockInfo.ts:38*
+*Defined in Class2/LockInfo.ts:38*
 
 Lock expiration time.
 *__remarks__*: Lock timeout which was requested by client. {@link TimeSpan.MaxValue} means infinity lock that never expires. The null value means that timeout was not provided by a client.
@@ -117,7 +117,7 @@ ___
 
 **● Token**: *`string`*
 
-*Defined in Class2.module/LockInfo.ts:25*
+*Defined in Class2/LockInfo.ts:25*
 
 The lock token associated with a lock.
 

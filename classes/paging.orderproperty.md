@@ -29,7 +29,7 @@ Represents property used for sorting in ascending or descending order.
 
 ⊕ **new OrderProperty**(name: *[PropertyName](propertyname)*, ascending: *`boolean`*): [OrderProperty](paging.orderproperty)
 
-*Defined in Paging.module/OrderProperty.ts:14*
+*Defined in Paging/OrderProperty.ts:14*
 
 Initializes new instance.
 
@@ -52,7 +52,7 @@ ___
 
 **● Ascending**: *`boolean`*
 
-*Defined in Paging.module/OrderProperty.ts:14*
+*Defined in Paging/OrderProperty.ts:14*
 
 Order direction.
 
@@ -63,7 +63,7 @@ ___
 
 **● Property**: *[PropertyName](propertyname)*
 
-*Defined in Paging.module/OrderProperty.ts:11*
+*Defined in Paging/OrderProperty.ts:11*
 
 Property name.
 

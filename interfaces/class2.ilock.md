@@ -13,12 +13,6 @@ Defines the properties and methods that WebDAV Class 2 compliant server hierarch
 
 **ILock**
 
-## Implemented by
-
-* [DavFile](davfile)
-* [DavFolder](davfolder)
-* [DavHierarchyItem](davhierarchyitem)
-
 ## Index
 
 ### Methods
@@ -38,7 +32,7 @@ Defines the properties and methods that WebDAV Class 2 compliant server hierarch
 
 ▸ **GetActiveLocks**(): `IEnumerable`<[LockInfo](class2.lockinfo)>
 
-*Defined in Class2.module/ILock.ts:28*
+*Defined in Class2/ILock.ts:28*
 
 Gets the {@link IEnumerable} with all locks for this item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -56,7 +50,7 @@ ___
 
 ▸ **Lock**(level: *[LockLevel](class2.locklevel)*, isDeep: *`boolean`*, requestedTimeOut: *`Date`*, owner: *`string`*): `void`
 
-*Defined in Class2.module/ILock.ts:54*
+*Defined in Class2/ILock.ts:54*
 
 Locks this item.
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
@@ -95,7 +89,7 @@ ___
 
 ▸ **RefreshLock**(token: *`string`*, requestedTimeOut: *`Date`*): `void`
 
-*Defined in Class2.module/ILock.ts:72*
+*Defined in Class2/ILock.ts:72*
 
 Updates lock timeout information on this item.
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
@@ -127,7 +121,7 @@ ___
 
 ▸ **Unlock**(lockToken: *`string`*): `void`
 
-*Defined in Class2.module/ILock.ts:85*
+*Defined in Class2/ILock.ts:85*
 
 Removes lock with the specified token from this item.
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.

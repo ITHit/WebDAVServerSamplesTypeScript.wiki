@@ -170,7 +170,7 @@ ___
 
 ▸ **GetCurrentVersion**(): `Promise`<[IVersion](deltav.iversion)>
 
-*Defined in DeltaV.module/IHistory.ts:26*
+*Defined in DeltaV/IHistory.ts:26*
 
 Retrieves current item version.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -229,7 +229,7 @@ ___
 
 ▸ **GetRootVersion**(): `Promise`<[IVersion](deltav.iversion)>
 
-*Defined in DeltaV.module/IHistory.ts:41*
+*Defined in DeltaV/IHistory.ts:41*
 
 Retrieves item's root version.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -245,7 +245,7 @@ ___
 
 ▸ **GetVersionSetAsync**(propNames: *`IList`<[PropertyName](propertyname)>*): `Promise`<`IEnumerable`<[IVersion](deltav.iversion)>>
 
-*Defined in DeltaV.module/IHistory.ts:34*
+*Defined in DeltaV/IHistory.ts:34*
 
 Retrieves all versions of current item.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.

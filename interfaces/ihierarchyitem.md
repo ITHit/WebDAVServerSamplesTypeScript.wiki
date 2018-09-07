@@ -17,12 +17,6 @@ Represents one item (file, folder) in the WebDAV repository.
 
 ↳  [IFile](class1.ifile)
 
-## Implemented by
-
-* [DavFile](davfile)
-* [DavFolder](davfolder)
-* [DavHierarchyItem](davhierarchyitem)
-
 ## Index
 
 ### Properties

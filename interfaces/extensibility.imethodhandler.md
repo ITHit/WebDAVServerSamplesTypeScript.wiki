@@ -16,7 +16,6 @@ Represents HTTP method handler.
 ## Implemented by
 
 * [BaseDavHandler](impl.basedavhandler)
-* [MyCustomGetHandler](mycustomgethandler)
 * [PropfindDavHandler](impl.propfinddavhandler)
 
 ## Index
@@ -42,7 +41,7 @@ Represents HTTP method handler.
 
 **● EnableInputDebugLogging**: *`boolean`*
 
-*Defined in Extensibility.module/IMethodHandler.ts:60*
+*Defined in Extensibility/IMethodHandler.ts:60*
 
 Determines whether input read by this handler shall be logged if debug logging is enabled.
 *__returns__*: Boolean indicating whether input shall be logged in debug mode.
@@ -54,7 +53,7 @@ ___
 
 **● EnableOutputBuffering**: *`boolean`*
 
-*Defined in Extensibility.module/IMethodHandler.ts:48*
+*Defined in Extensibility/IMethodHandler.ts:48*
 
 Determines whether engine can buffer content to calculate content length.
 *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if [DavEngine.CalculateContentLength](davengine#calculatecontentlength) is true.
@@ -66,7 +65,7 @@ ___
 
 **● EnableOutputDebugLogging**: *`boolean`*
 
-*Defined in Extensibility.module/IMethodHandler.ts:54*
+*Defined in Extensibility/IMethodHandler.ts:54*
 
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
 *__returns__*: Boolean indicating whether output shall be logged in debug mode.
@@ -81,7 +80,7 @@ ___
 
 ▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
-*Defined in Extensibility.module/IMethodHandler.ts:41*
+*Defined in Extensibility/IMethodHandler.ts:41*
 
 Determines whether this method shall be enlisted in 'supported-method-set' for item .
 
@@ -101,7 +100,7 @@ ___
 
 ▸ **ProcessRequest**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*): `void`
 
-*Defined in Extensibility.module/IMethodHandler.ts:34*
+*Defined in Extensibility/IMethodHandler.ts:34*
 
 Enables processing of HTTP Web requests by a custom handler.
 *__remarks__*: The [IMethodHandler.ProcessRequest](extensibility.imethodhandler#processrequest) method is called by the engine during [DavEngine.Run](davengine#run) call. The hierarchy item returned from [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) is passed to this method. If [DavContextBase.GetHierarchyItem](davcontextbase#gethierarchyitem) returns null the null is passed.

@@ -35,7 +35,7 @@ Base class for responses to be included into multistatus response. Basically it 
 
 ⊕ **new ResponseBase**(itemPath: *`string`*, responseDescription: *`string`*): [ResponseBase](impl.responsebase)
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:14*
+*Defined in Impl/Multistatus/ResponseBase.ts:14*
 
 Initializes new instance.
 
@@ -58,7 +58,7 @@ ___
 
 getItemPath(): `string`
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:28*
+*Defined in Impl/Multistatus/ResponseBase.ts:28*
 
 Path of an item this response relates to.
 
@@ -71,7 +71,7 @@ ___
 
 getResponseDescription(): `string`
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:33*
+*Defined in Impl/Multistatus/ResponseBase.ts:33*
 
 Description of the response.
 

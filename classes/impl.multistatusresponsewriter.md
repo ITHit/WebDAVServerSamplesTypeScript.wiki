@@ -37,7 +37,7 @@
 
 ⊕ **new MultistatusResponseWriter**(engine: *[DavEngine](davengine)*, context: *[DavContextBase](davcontextbase)*, writer?: *`any`*): [MultistatusResponseWriter](impl.multistatusresponsewriter)
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:26*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:26*
 
 **Parameters:**
 
@@ -59,7 +59,7 @@ ___
 
 getWriter(): `any`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:36*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:36*
 
 **Returns:** `any`
 
@@ -73,7 +73,7 @@ ___
 
 ▸ **AddPropStats**(propStats: *`IList`<[PropStat](impl.propstat)>*): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:77*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:77*
 
 **Parameters:**
 
@@ -90,7 +90,7 @@ ___
 
 ▸ **AddStatusResponse**(item: * [ItemExceptionResponse](impl.itemexceptionresponse) &#124; [ItemResponse](impl.itemresponse) &#124; [PropStatResponse](impl.propstatresponse)*): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:65*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:65*
 
 **Parameters:**
 
@@ -107,7 +107,7 @@ ___
 
 ▸ **EndMultiStatusResponse**(): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:144*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:144*
 
 **Returns:** `void`
 
@@ -118,7 +118,7 @@ ___
 
 ▸ **EndResponse**(): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:61*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:61*
 
 **Returns:** `void`
 
@@ -129,7 +129,7 @@ ___
 
 ▸ **StartMultiStatusResponse**(includePagingNamespace?: *`boolean`*): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:40*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:40*
 
 **Parameters:**
 
@@ -146,7 +146,7 @@ ___
 
 ▸ **StartResponse**(path: *`string`*): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:56*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:56*
 
 **Parameters:**
 
@@ -163,7 +163,7 @@ ___
 
 ▸ **WriteHref**(path: *`string`*): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:156*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:156*
 
 **Parameters:**
 
@@ -180,7 +180,7 @@ ___
 
 ▸ **WriteItemHref**(uploadItem: *[IHierarchyItem](ihierarchyitem)*): `void`
 
-*Defined in Impl.module/Util/MultistatusResponseWriter.ts:152*
+*Defined in Impl/Util/MultistatusResponseWriter.ts:152*
 
 **Parameters:**
 

@@ -26,7 +26,7 @@ Provides point of extension to REPORT requests.
 
 ▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
-*Defined in Extensibility.module/IReportHandler.ts:21*
+*Defined in Extensibility/IReportHandler.ts:21*
 
 Determines whether this report can be executed for an item.
 
@@ -46,7 +46,7 @@ ___
 
 ▸ **HandleReportAsync**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, reportElement: *`string`*): `Promise`<`any`>
 
-*Defined in Extensibility.module/IReportHandler.ts:29*
+*Defined in Extensibility/IReportHandler.ts:29*
 
 Generates report response.
 

@@ -28,7 +28,7 @@ WebDAV constants
 
 **● CalDAV**: *`string`* = "urn:ietf:params:xml:ns:caldav"
 
-*Defined in Impl.module/WebdavConstants.ts:11*
+*Defined in Impl/WebdavConstants.ts:11*
 
 ___
 <a id="carddav"></a>
@@ -37,7 +37,7 @@ ___
 
 **● CardDAV**: *`string`* = "urn:ietf:params:xml:ns:carddav"
 
-*Defined in Impl.module/WebdavConstants.ts:12*
+*Defined in Impl/WebdavConstants.ts:12*
 
 ___
 <a id="dav"></a>
@@ -46,7 +46,7 @@ ___
 
 **● DAV**: *`string`* = "DAV:"
 
-*Defined in Impl.module/WebdavConstants.ts:9*
+*Defined in Impl/WebdavConstants.ts:9*
 
 ___
 <a id="opaque_scheme"></a>
@@ -55,7 +55,7 @@ ___
 
 **● OPAQUE_SCHEME**: *`string`* = "opaquelocktoken:"
 
-*Defined in Impl.module/WebdavConstants.ts:13*
+*Defined in Impl/WebdavConstants.ts:13*
 
 ___
 <a id="z"></a>
@@ -64,7 +64,7 @@ ___
 
 **● Z**: *`string`* = "urn:schemas-microsoft-com:"
 
-*Defined in Impl.module/WebdavConstants.ts:10*
+*Defined in Impl/WebdavConstants.ts:10*
 
 ___
 

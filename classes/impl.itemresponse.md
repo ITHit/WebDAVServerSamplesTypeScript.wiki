@@ -35,7 +35,7 @@ Status for an items to be included into multistatus response.
 
 *Overrides [ResponseBase](impl.responsebase).[constructor](impl.responsebase#constructor)*
 
-*Defined in Impl.module/Multistatus/ItemResponse.ts:16*
+*Defined in Impl/Multistatus/ItemResponse.ts:16*
 
 Initializes a new instance.
 
@@ -60,7 +60,7 @@ ___
 
 getCode(): [DavStatus](davstatus)
 
-*Defined in Impl.module/Multistatus/ItemResponse.ts:48*
+*Defined in Impl/Multistatus/ItemResponse.ts:48*
 
 Gets the response for the item.
 
@@ -74,7 +74,7 @@ ___
 
 getHrefs(): `IList`<`string`>
 
-*Defined in Impl.module/Multistatus/ItemResponse.ts:40*
+*Defined in Impl/Multistatus/ItemResponse.ts:40*
 
 Hrefs included in the response.
 
@@ -90,7 +90,7 @@ getItemPath(): `string`
 
 *Inherited from [ResponseBase](impl.responsebase).[ItemPath](impl.responsebase#itempath)*
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:28*
+*Defined in Impl/Multistatus/ResponseBase.ts:28*
 
 Path of an item this response relates to.
 
@@ -105,7 +105,7 @@ getResponseDescription(): `string`
 
 *Inherited from [ResponseBase](impl.responsebase).[ResponseDescription](impl.responsebase#responsedescription)*
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:33*
+*Defined in Impl/Multistatus/ResponseBase.ts:33*
 
 Description of the response.
 

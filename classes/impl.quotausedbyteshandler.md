@@ -37,7 +37,7 @@ getIncludeInAllProp(): `boolean`
 
 *Inherited from [PropertyHandlerBase](impl.propertyhandlerbase).[IncludeInAllProp](impl.propertyhandlerbase#includeinallprop)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:32*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:32*
 
 **Returns:** `boolean`
 
@@ -50,7 +50,7 @@ getIsReadonly(): `boolean`
 
 *Overrides [PropertyHandlerBase](impl.propertyhandlerbase).[IsReadonly](impl.propertyhandlerbase#isreadonly)*
 
-*Defined in Impl.module/PropertyHandlers/Quota/QuotaUsedBytesHandler.ts:20*
+*Defined in Impl/PropertyHandlers/Quota/QuotaUsedBytesHandler.ts:20*
 
 **Returns:** `boolean`
 
@@ -68,7 +68,7 @@ ___
 
 *Overrides [PropertyHandlerBase](impl.propertyhandlerbase).[AppliesTo](impl.propertyhandlerbase#appliesto)*
 
-*Defined in Impl.module/PropertyHandlers/Quota/QuotaUsedBytesHandler.ts:8*
+*Defined in Impl/PropertyHandlers/Quota/QuotaUsedBytesHandler.ts:8*
 
 **Parameters:**
 
@@ -89,7 +89,7 @@ ___
 
 *Inherited from [PropertyHandlerBase](impl.propertyhandlerbase).[Update](impl.propertyhandlerbase#update)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:18*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:18*
 
 **Parameters:**
 
@@ -112,7 +112,7 @@ ___
 
 *Overrides [PropertyHandlerBase](impl.propertyhandlerbase).[Write](impl.propertyhandlerbase#write)*
 
-*Defined in Impl.module/PropertyHandlers/Quota/QuotaUsedBytesHandler.ts:13*
+*Defined in Impl/PropertyHandlers/Quota/QuotaUsedBytesHandler.ts:13*
 
 **Parameters:**
 

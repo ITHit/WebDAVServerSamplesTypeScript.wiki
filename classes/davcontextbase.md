@@ -17,8 +17,6 @@ Serves as the abstract base class for WebDAV context.
 
 **DavContextBase**
 
-↳  [DavContext](davcontext)
-
 ## Index
 
 ### Constructors
@@ -156,7 +154,7 @@ ___
 
 ### `<Abstract>` GetHierarchyItem
 
-▸ **GetHierarchyItem**(path: *`string`*): `any`
+▸ **GetHierarchyItem**(path: *`string`*): `Promise`<`any`>
 
 *Defined in DavContextBase.ts:109*
 
@@ -169,7 +167,7 @@ Implementation of this abstract method is used by WebDAV engine to find hierarch
 | ------ | ------ | ------ |
 | path | `string` |  Path of the hierarchy item object. It is always the full path from the root of the WebDAV repository. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`any`>
 Hierarchy item object referenced by the specified path or null if hierarchy item not found.
 
 ___

@@ -28,7 +28,7 @@
 
 ▸ **IfHeader**(item: *[IHierarchyItem](ihierarchyitem)*, ifMatch: *`string`*): `boolean`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:83*
+*Defined in Impl/Util/HeaderUtil.ts:83*
 
 **Parameters:**
 
@@ -46,7 +46,7 @@ ___
 
 ▸ **IfMatches**(item: *[IHierarchyItem](ihierarchyitem)*, ifMatch: *`string`*): `boolean`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:62*
+*Defined in Impl/Util/HeaderUtil.ts:62*
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ ___
 
 ▸ **IfNoneMatches**(item: *[IHierarchyItem](ihierarchyitem)*, ifNotMatch: *`string`*): `boolean`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:41*
+*Defined in Impl/Util/HeaderUtil.ts:41*
 
 **Parameters:**
 
@@ -82,7 +82,7 @@ ___
 
 ▸ **ProcessIfHeaders**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, ifNoneMatchStatus: *[DavStatus](davstatus)*): `boolean`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:101*
+*Defined in Impl/Util/HeaderUtil.ts:101*
 
 **Parameters:**
 
@@ -101,7 +101,7 @@ ___
 
 ▸ **WriteEtag**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*): `void`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:13*
+*Defined in Impl/Util/HeaderUtil.ts:13*
 
 **Parameters:**
 
@@ -119,7 +119,7 @@ ___
 
 ▸ **WriteLastModified**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*): `void`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:25*
+*Defined in Impl/Util/HeaderUtil.ts:25*
 
 **Parameters:**
 
@@ -137,7 +137,7 @@ ___
 
 ▸ **trimChar**(str: *`string`*, charToRemove: *`string`*): `string`
 
-*Defined in Impl.module/Util/HeaderUtil.ts:29*
+*Defined in Impl/Util/HeaderUtil.ts:29*
 
 **Parameters:**
 

@@ -37,7 +37,7 @@ Summary description for BaseDAVHandler.
 
 getEnableInputDebugLogging(): `boolean`
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:26*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:26*
 
 **Returns:** `boolean`
 
@@ -48,7 +48,7 @@ ___
 
 getEnableOutputBuffering(): `boolean`
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:20*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:20*
 
 **Returns:** `boolean`
 
@@ -59,7 +59,7 @@ ___
 
 getEnableOutputDebugLogging(): `boolean`
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:23*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:23*
 
 **Returns:** `boolean`
 
@@ -75,7 +75,7 @@ ___
 
 *Implementation of [IMethodHandler](extensibility.imethodhandler).[AppliesTo](extensibility.imethodhandler#appliesto)*
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:19*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:19*
 
 **Parameters:**
 
@@ -94,7 +94,7 @@ ___
 
 *Implementation of [IMethodHandler](extensibility.imethodhandler).[ProcessRequest](extensibility.imethodhandler#processrequest)*
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:18*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:18*
 
 **Parameters:**
 

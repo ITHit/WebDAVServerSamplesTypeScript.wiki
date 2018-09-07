@@ -29,7 +29,7 @@ Represents result of paging.
 
 ⊕ **new PageResult**(items: *`IEnumerable`<[IHierarchyItem](ihierarchyitem)>*, totalNumber: *`number`*): [PageResult](paging.pageresult)
 
-*Defined in Paging.module/PageResult.ts:12*
+*Defined in Paging/PageResult.ts:12*
 
 Initializes a new instance of the @see PageResult class with items and totalNumber.
 
@@ -52,7 +52,7 @@ ___
 
 **● Items**: *`IEnumerable`<[IHierarchyItem](ihierarchyitem)>*
 
-*Defined in Paging.module/PageResult.ts:9*
+*Defined in Paging/PageResult.ts:9*
 
 List of {@link IHierarchyItemAsync} items. Each item represents a file or a folder item.
 
@@ -63,7 +63,7 @@ ___
 
 **● TotalNumber**: *`number`*
 
-*Defined in Paging.module/PageResult.ts:12*
+*Defined in Paging/PageResult.ts:12*
 
 Total number of items.
 

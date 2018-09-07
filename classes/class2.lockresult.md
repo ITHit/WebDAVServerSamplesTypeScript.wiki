@@ -29,7 +29,7 @@ Result of @see ILock.Lock operation.
 
 ⊕ **new LockResult**(token: *`string`*, timeOut: *`Date`*): [LockResult](class2.lockresult)
 
-*Defined in Class2.module/LockResult.ts:5*
+*Defined in Class2/LockResult.ts:5*
 
 Initializes a new instance of the LockResult class.
 
@@ -52,7 +52,7 @@ ___
 
 **● TimeOut**: *`Date`*
 
-*Defined in Class2.module/LockResult.ts:20*
+*Defined in Class2/LockResult.ts:20*
 
 Gets/Sets timeout value;
 
@@ -63,7 +63,7 @@ ___
 
 **● Token**: *`string`*
 
-*Defined in Class2.module/LockResult.ts:17*
+*Defined in Class2/LockResult.ts:17*
 
 Gets/sets lock token associated with the lock.
 

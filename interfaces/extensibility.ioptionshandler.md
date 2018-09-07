@@ -25,7 +25,7 @@ Provides point of extension to OPTIONS request.
 
 ▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
-*Defined in Extensibility.module/IOptionsHandler.ts:23*
+*Defined in Extensibility/IOptionsHandler.ts:23*
 
 The method is called to determine if the option is available for the item and shall be enlisted in DAV header for OPTIONS response.
 

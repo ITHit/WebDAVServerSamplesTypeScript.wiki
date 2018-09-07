@@ -34,6 +34,7 @@ Represents an incoming HTTP request.
 * [httpVersionMajor](extensibility.davrequest#httpversionmajor)
 * [httpVersionMinor](extensibility.davrequest#httpversionminor)
 * [method](extensibility.davrequest#method)
+* [protocol](extensibility.davrequest#protocol)
 * [rawHeaders](extensibility.davrequest#rawheaders)
 * [rawTrailers](extensibility.davrequest#rawtrailers)
 * [readable](extensibility.davrequest#readable)
@@ -125,7 +126,7 @@ ___
 
 **● body**: *`Buffer`*
 
-*Defined in Extensibility.module/DavRequest.ts:36*
+*Defined in Extensibility/DavRequest.ts:36*
 
 ___
 <a id="connection"></a>
@@ -195,6 +196,16 @@ ___
 *Defined in node_@types/node/index.d.ts:1211*
 
 Only valid for request obtained from http.Server.
+
+___
+<a id="protocol"></a>
+
+### `<Optional>` protocol
+
+**● protocol**: * `undefined` &#124; `string`
+*
+
+*Defined in Extensibility/DavRequest.ts:38*
 
 ___
 <a id="rawheaders"></a>
@@ -314,7 +325,7 @@ ___
 
 *Overrides IncomingMessage.url*
 
-*Defined in Extensibility.module/DavRequest.ts:34*
+*Defined in Extensibility/DavRequest.ts:34*
 
 ___
 <a id="defaultmaxlisteners"></a>
@@ -337,7 +348,7 @@ ___
 
 getApplicationPath(): `string`
 
-*Defined in Extensibility.module/DavRequest.ts:58*
+*Defined in Extensibility/DavRequest.ts:60*
 
 Gets virtual application root path on the server.
 *__value__*: The virtual path of the current application.
@@ -351,7 +362,7 @@ ___
 
 getClientLockTokens(): `IList`<`string`>
 
-*Defined in Extensibility.module/DavRequest.ts:124*
+*Defined in Extensibility/DavRequest.ts:126*
 
 Gets a list of lock tokens submitted by client.
 *__value__*: StringCollection object containing collection of lock tokens submitted by client.
@@ -367,7 +378,7 @@ ___
 
 getHeaders(): `IDictionary`<`string`, `string`>
 
-*Defined in Extensibility.module/DavRequest.ts:74*
+*Defined in Extensibility/DavRequest.ts:76*
 
 Gets a collection of HTTP headers.
 *__value__*: A NameValueCollection of headers.
@@ -381,7 +392,7 @@ ___
 
 getHttpMethod(): `string`
 
-*Defined in Extensibility.module/DavRequest.ts:66*
+*Defined in Extensibility/DavRequest.ts:68*
 
 Gets the HTTP method specified by the client.
 *__value__*: A String that contains the method used in the request.
@@ -395,7 +406,7 @@ ___
 
 getRawUrl(): `string`
 
-*Defined in Extensibility.module/DavRequest.ts:42*
+*Defined in Extensibility/DavRequest.ts:44*
 
 Gets information about the URL of the current request.
 *__value__*: Url, like /somefolder/?query
@@ -409,7 +420,7 @@ ___
 
 getUrlPrefix(): `string`
 
-*Defined in Extensibility.module/DavRequest.ts:50*
+*Defined in Extensibility/DavRequest.ts:52*
 
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
 *__value__*: Concatenated scheme, host and port.
@@ -424,17 +435,17 @@ ___
 
 ###  GetDepth
 
-▸ **GetDepth**(defaultDepth?: *[Depth](impl.depth)*): [Depth](impl.depth)
+▸ **GetDepth**(defaultDepth?: *`Depth`*): `Depth`
 
-*Defined in Extensibility.module/DavRequest.ts:196*
+*Defined in Extensibility/DavRequest.ts:198*
 
 **Parameters:**
 
 | Param | Type | Default value |
 | ------ | ------ | ------ |
-| `Default value` defaultDepth | [Depth](impl.depth) |  Depth.Infinity |
+| `Default value` defaultDepth | `Depth` |  Depth.Infinity |
 
-**Returns:** [Depth](impl.depth)
+**Returns:** `Depth`
 
 ___
 <a id="getxmlcontent"></a>
@@ -443,7 +454,7 @@ ___
 
 ▸ **GetXmlContent**(engine: *[DavEngine](davengine)*):  `Document` &#124; `null`
 
-*Defined in Extensibility.module/DavRequest.ts:174*
+*Defined in Extensibility/DavRequest.ts:176*
 
 **Parameters:**
 

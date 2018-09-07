@@ -25,7 +25,7 @@ Utility to check arguments.
 
 ▸ **CheckArgument**(b: *`boolean`*, s: *`string`*): `void`
 
-*Defined in Impl.module/ArgumentUtil.ts:26*
+*Defined in Impl/ArgumentUtil.ts:26*
 
 Checks argument for certain condition.
 
@@ -45,7 +45,7 @@ ___
 
 ▸ **CheckArgumentNotNull**(obj: *`Object`*, paramName: *`string`*): `void`
 
-*Defined in Impl.module/ArgumentUtil.ts:15*
+*Defined in Impl/ArgumentUtil.ts:15*
 
 Checks that argument is not null.
 

@@ -83,7 +83,7 @@ ___
 
 **● IsAutoCheckedOut**: *`boolean`*
 
-*Defined in DeltaV.module/IVersionableItem.ts:173*
+*Defined in DeltaV/IVersionableItem.ts:173*
 
 Gets a value indicating whether the item was check-out automatically by engine without explicit request from client.
 *__remarks__*: Before checking-out the engine sets this property. When item is being unlocked engine reads this property and calls {@link IVersionableItem.CheckIn} if necessary. This property is required for auto-versioning. This property shall not throw exceptions.
@@ -95,7 +95,7 @@ ___
 
 **● IsCheckedOut**: *`boolean`*
 
-*Defined in DeltaV.module/IVersionableItem.ts:138*
+*Defined in DeltaV/IVersionableItem.ts:138*
 
 Gets a value indicating whether the item is in checked-in or checked-out state.
 *__value__*: Boolean value indicating if item is in checked-out state.
@@ -154,7 +154,7 @@ ___
 
 **● VersionHistory**: *[IHistory](deltav.ihistory)*
 
-*Defined in DeltaV.module/IVersionableItem.ts:55*
+*Defined in DeltaV/IVersionableItem.ts:55*
 
 Current item version history. Null, if item is not under version control.
 *__value__*: Item implementing [IHistory](deltav.ihistory) interface or null if item is not under version control.
@@ -171,7 +171,7 @@ ___
 
 ▸ **CheckInAsync**(): `Promise`<`string`>
 
-*Defined in DeltaV.module/IVersionableItem.ts:71*
+*Defined in DeltaV/IVersionableItem.ts:71*
 
 Creates new version. Copies all properties and content from this item.
 *__remarks__*: 
@@ -200,7 +200,7 @@ ___
 
 ▸ **CheckOutAsync**(isAutoCheckOut: *`boolean`*): `Promise`<`void`>
 
-*Defined in DeltaV.module/IVersionableItem.ts:84*
+*Defined in DeltaV/IVersionableItem.ts:84*
 
 Allow modifications to the content and properties of this version-controlled item.
 *__exception__*: LockedException This item was locked. Client did not provide the lock token.
@@ -297,7 +297,7 @@ ___
 
 ▸ **GetAutoVersionAsync**(): `Promise`<[AutoVersion](deltav.autoversion)>
 
-*Defined in DeltaV.module/IVersionableItem.ts:131*
+*Defined in DeltaV/IVersionableItem.ts:131*
 
 Retrieves property which determines how checked-in item responds to WebDAV client attempts to modify its content or properties.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -316,7 +316,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[GetComment](deltav.ideltavitem#getcomment)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:34*
+*Defined in DeltaV/IDeltaVItem.ts:34*
 
 Retrieves a brief comment about a file that is suitable for presentation to a user.
 *__remarks__*: Comment can be used to indicate why that version was created.
@@ -337,7 +337,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[GetCreatorDisplayName](deltav.ideltavitem#getcreatordisplayname)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:56*
+*Defined in DeltaV/IDeltaVItem.ts:56*
 
 Retrieves display name of the user that created this item.
 *__remarks__*: Retrieves description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
@@ -433,7 +433,7 @@ ___
 
 ▸ **PutUnderVersionControlAsync**(enable: *`boolean`*): `Promise`<`void`>
 
-*Defined in DeltaV.module/IVersionableItem.ts:163*
+*Defined in DeltaV/IVersionableItem.ts:163*
 
 Puts or removes current item from version control.
 *__remarks__*: By default items in the repository are not under version control. When item is being put under version control engine calls {@link PutUnderVersionControl} method passing true as a parameter. In your {@link PutUnderVersionControl} implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to {@link PutUnderVersionControl} [VersionHistory](deltav.iversionableitem#versionhistory) property must point to the object implementing [IHistory](deltav.ihistory) interface that will contain single version. The [IsCheckedOut](deltav.iversionableitem#ischeckedout) property must return @b false;
@@ -469,7 +469,7 @@ ___
 
 ▸ **SetAutoVersionAsync**(value: *[AutoVersion](deltav.autoversion)*): `Promise`<`void`>
 
-*Defined in DeltaV.module/IVersionableItem.ts:122*
+*Defined in DeltaV/IVersionableItem.ts:122*
 
 Sets property which determines how checked-in item responds to WebDAV client attempts to modify its content or properties.
 *__exception__*: LockedException This item was locked. Client did not provide the lock token.
@@ -497,7 +497,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[SetComment](deltav.ideltavitem#setcomment)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:25*
+*Defined in DeltaV/IDeltaVItem.ts:25*
 
 Sets a brief comment about a file that is suitable for presentation to a user.
 *__remarks__*: Comment can be used to indicate why that version was created.
@@ -527,7 +527,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[SetCreatorDisplayName](deltav.ideltavitem#setcreatordisplayname)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:46*
+*Defined in DeltaV/IDeltaVItem.ts:46*
 
 Sets display name of the user that created this item.
 *__remarks__*: Sets description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
@@ -555,7 +555,7 @@ ___
 
 ▸ **UnCheckOutAsync**(): `Promise`<`void`>
 
-*Defined in DeltaV.module/IVersionableItem.ts:97*
+*Defined in DeltaV/IVersionableItem.ts:97*
 
 Cancels the checkout and restores the pre-checkout state of the version-controlled item.
 *__remarks__*: In your {@link UnCheckOut} implementation you will discard changes and restore pre-checkout state. Content and properties must be copied from current version to this item. The item must be marked as checked-in.
@@ -626,7 +626,7 @@ ___
 
 ▸ **UpdateToVersionAsync**(version: *[IVersion](deltav.iversion)*): `Promise`<`void`>
 
-*Defined in DeltaV.module/IVersionableItem.ts:111*
+*Defined in DeltaV/IVersionableItem.ts:111*
 
 Updates content and properties of the item to those identified by @paramref version parameter.
 *__remarks__*: In your {@link UpdateToVersion} implementation you will create a new version and copy content and properties from [IVersion](deltav.iversion) passed as a parameter to new version. You will also replace content and properties of this item. The new created version becomes current version.

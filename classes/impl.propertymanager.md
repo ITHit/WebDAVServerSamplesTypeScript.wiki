@@ -24,7 +24,7 @@
 
 ▸ **IsReadonly**(name: *[PropertyName](propertyname)*, engine: *[DavEngine](davengine)*): `boolean`
 
-*Defined in Impl.module/PropertyHandlers/PropertyManager.ts:42*
+*Defined in Impl/PropertyHandlers/PropertyManager.ts:42*
 
 **Parameters:**
 
@@ -42,7 +42,7 @@ ___
 
 ▸ **UpdateProperty**(propName: *[PropertyName](propertyname)*, item: *[IHierarchyItem](ihierarchyitem)*, value: *`Element`*, context: *[DavContextBase](davcontextbase)*): `boolean`
 
-*Defined in Impl.module/PropertyHandlers/PropertyManager.ts:20*
+*Defined in Impl/PropertyHandlers/PropertyManager.ts:20*
 
 **Parameters:**
 
@@ -62,7 +62,7 @@ ___
 
 ▸ **WriteProperty**(w: *`any`*, propName: *[PropertyName](propertyname)*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `boolean`
 
-*Defined in Impl.module/PropertyHandlers/PropertyManager.ts:8*
+*Defined in Impl/PropertyHandlers/PropertyManager.ts:8*
 
 **Parameters:**
 

@@ -35,7 +35,7 @@
 
 *Overrides [ResponseBase](impl.responsebase).[constructor](impl.responsebase#constructor)*
 
-*Defined in Impl.module/Multistatus/ItemExceptionResponse.ts:9*
+*Defined in Impl/Multistatus/ItemExceptionResponse.ts:9*
 
 **Parameters:**
 
@@ -56,7 +56,7 @@ ___
 
 **● Exception**: *[DavException](davexception)*
 
-*Defined in Impl.module/Multistatus/ItemExceptionResponse.ts:9*
+*Defined in Impl/Multistatus/ItemExceptionResponse.ts:9*
 
 ___
 
@@ -70,7 +70,7 @@ getItemPath(): `string`
 
 *Inherited from [ResponseBase](impl.responsebase).[ItemPath](impl.responsebase#itempath)*
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:28*
+*Defined in Impl/Multistatus/ResponseBase.ts:28*
 
 Path of an item this response relates to.
 
@@ -85,7 +85,7 @@ getResponseDescription(): `string`
 
 *Inherited from [ResponseBase](impl.responsebase).[ResponseDescription](impl.responsebase#responsedescription)*
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:33*
+*Defined in Impl/Multistatus/ResponseBase.ts:33*
 
 Description of the response.
 

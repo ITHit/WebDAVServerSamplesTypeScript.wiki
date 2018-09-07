@@ -22,7 +22,7 @@ Level of lock.
 
 **Exclusive**: 
 
-*Defined in Class2.module/LockLevel.ts:13*
+*Defined in Class2/LockLevel.ts:13*
 
 Exclusive lock.
 
@@ -33,7 +33,7 @@ ___
 
 **Shared**: 
 
-*Defined in Class2.module/LockLevel.ts:10*
+*Defined in Class2/LockLevel.ts:10*
 
 Shared lock.
 

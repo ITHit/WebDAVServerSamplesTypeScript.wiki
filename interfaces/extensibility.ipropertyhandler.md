@@ -13,6 +13,8 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
 * [CreationDateHandler](impl.creationdatehandler)
 * [DisplayNameHandler](impl.displaynamehandler)
+* [GetContentLengthHandler](impl.getcontentlengthhandler)
+* [GetContentTypeHandler](impl.getcontenttypehandler)
 * [GetLastModifiedHandler](impl.getlastmodifiedhandler)
 * [LockDiscoveryHandler](impl.lockdiscoveryhandler)
 * [PropertyHandlerBase](impl.propertyhandlerbase)
@@ -44,7 +46,7 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
 **● IncludeInAllProp**: *`boolean`*
 
-*Defined in Extensibility.module/IPropertyHandler.ts:49*
+*Defined in Extensibility/IPropertyHandler.ts:49*
 
 Gets a value indicating whether the property shall be included in 'allprop' response.
 
@@ -55,7 +57,7 @@ ___
 
 **● IsReadonly**: *`boolean`*
 
-*Defined in Extensibility.module/IPropertyHandler.ts:44*
+*Defined in Extensibility/IPropertyHandler.ts:44*
 
 Gets a value indicating whether the property is readonly and cannot be updated.
 
@@ -69,7 +71,7 @@ ___
 
 ▸ **AppliesTo**(item: *[IHierarchyItem](ihierarchyitem)*): `boolean`
 
-*Defined in Extensibility.module/IPropertyHandler.ts:39*
+*Defined in Extensibility/IPropertyHandler.ts:39*
 
 Determines whether this property can be set/retrieved form an item.
 
@@ -89,7 +91,7 @@ ___
 
 ▸ **Update**(context: *[DavContextBase](davcontextbase)*, item: *[IHierarchyItem](ihierarchyitem)*, value: *`Element`*): `void`
 
-*Defined in Extensibility.module/IPropertyHandler.ts:32*
+*Defined in Extensibility/IPropertyHandler.ts:32*
 
 Updates value of property.
 
@@ -110,7 +112,7 @@ ___
 
 ▸ **Write**(writer: *`any`*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `void`
 
-*Defined in Extensibility.module/IPropertyHandler.ts:24*
+*Defined in Extensibility/IPropertyHandler.ts:24*
 
 Writes property value to xml writer.
 *__remarks__*: Property writer shall retrieve and validate all values first and only then write anything to writer. Otherwise exception may be thrown while retrieving properties and output XML will be broken.

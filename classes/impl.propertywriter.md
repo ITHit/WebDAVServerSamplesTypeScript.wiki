@@ -25,7 +25,7 @@
 
 ▸ **WritePropLockDiscovery**(writer: *`any`*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `void`
 
-*Defined in Impl.module/Util/PropertyWriter.ts:120*
+*Defined in Impl/Util/PropertyWriter.ts:120*
 
 **Parameters:**
 
@@ -44,7 +44,7 @@ ___
 
 ▸ **WritePropMultistatusResponse**(result: *`IEnumerable`<[IHierarchyItem](ihierarchyitem)>*, props: *`IList`<[PropertyName](propertyname)>*, engine: *[DavEngine](davengine)*, context: *[DavContextBase](davcontextbase)*): `void`
 
-*Defined in Impl.module/Util/PropertyWriter.ts:103*
+*Defined in Impl/Util/PropertyWriter.ts:103*
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ ___
 
 ▸ **WriteProperites**(msWriter: *[MultistatusResponseWriter](impl.multistatusresponsewriter)*, item: *[IHierarchyItem](ihierarchyitem)*, optionalProps: *`IEnumerable`<[PropertyName](propertyname)>*, obligatoryProps: *`IEnumerable`<[PropertyName](propertyname)>*, engine: *[DavEngine](davengine)*, context: *[DavContextBase](davcontextbase)*, allprop: *`boolean`*): `void`
 
-*Defined in Impl.module/Util/PropertyWriter.ts:27*
+*Defined in Impl/Util/PropertyWriter.ts:27*
 
 **Parameters:**
 
@@ -87,7 +87,7 @@ ___
 
 ▸ **instanceOfMultistatusException**(object: *`any`*): `boolean`
 
-*Defined in Impl.module/Util/PropertyWriter.ts:99*
+*Defined in Impl/Util/PropertyWriter.ts:99*
 
 **Parameters:**
 

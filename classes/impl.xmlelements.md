@@ -54,7 +54,7 @@
 
 **● ACTIVELOCK**: *`string`* = "activelock"
 
-*Defined in Impl.module/WebdavConstants.ts:18*
+*Defined in Impl/WebdavConstants.ts:18*
 
 ___
 <a id="allprop"></a>
@@ -63,7 +63,7 @@ ___
 
 **● ALLPROP**: *`string`* = "allprop"
 
-*Defined in Impl.module/WebdavConstants.ts:19*
+*Defined in Impl/WebdavConstants.ts:19*
 
 ___
 <a id="collection"></a>
@@ -72,7 +72,7 @@ ___
 
 **● COLLECTION**: *`string`* = "collection"
 
-*Defined in Impl.module/WebdavConstants.ts:20*
+*Defined in Impl/WebdavConstants.ts:20*
 
 ___
 <a id="depth"></a>
@@ -81,7 +81,7 @@ ___
 
 **● DEPTH**: *`string`* = "depth"
 
-*Defined in Impl.module/WebdavConstants.ts:21*
+*Defined in Impl/WebdavConstants.ts:21*
 
 ___
 <a id="error"></a>
@@ -90,7 +90,7 @@ ___
 
 **● ERROR**: *`string`* = "error"
 
-*Defined in Impl.module/WebdavConstants.ts:23*
+*Defined in Impl/WebdavConstants.ts:23*
 
 ___
 <a id="exclusive"></a>
@@ -99,7 +99,7 @@ ___
 
 **● EXCLUSIVE**: *`string`* = "exclusive"
 
-*Defined in Impl.module/WebdavConstants.ts:22*
+*Defined in Impl/WebdavConstants.ts:22*
 
 ___
 <a id="href"></a>
@@ -108,7 +108,7 @@ ___
 
 **● HREF**: *`string`* = "href"
 
-*Defined in Impl.module/WebdavConstants.ts:24*
+*Defined in Impl/WebdavConstants.ts:24*
 
 ___
 <a id="limit"></a>
@@ -117,7 +117,7 @@ ___
 
 **● LIMIT**: *`string`* = "limit"
 
-*Defined in Impl.module/WebdavConstants.ts:44*
+*Defined in Impl/WebdavConstants.ts:44*
 
 ___
 <a id="lockentry"></a>
@@ -126,7 +126,7 @@ ___
 
 **● LOCKENTRY**: *`string`* = "lockentry"
 
-*Defined in Impl.module/WebdavConstants.ts:25*
+*Defined in Impl/WebdavConstants.ts:25*
 
 ___
 <a id="lockroot"></a>
@@ -135,7 +135,7 @@ ___
 
 **● LOCKROOT**: *`string`* = "lockroot"
 
-*Defined in Impl.module/WebdavConstants.ts:17*
+*Defined in Impl/WebdavConstants.ts:17*
 
 ___
 <a id="lockscope"></a>
@@ -144,7 +144,7 @@ ___
 
 **● LOCKSCOPE**: *`string`* = "lockscope"
 
-*Defined in Impl.module/WebdavConstants.ts:26*
+*Defined in Impl/WebdavConstants.ts:26*
 
 ___
 <a id="locktoken"></a>
@@ -153,7 +153,7 @@ ___
 
 **● LOCKTOKEN**: *`string`* = "locktoken"
 
-*Defined in Impl.module/WebdavConstants.ts:27*
+*Defined in Impl/WebdavConstants.ts:27*
 
 ___
 <a id="locktype"></a>
@@ -162,7 +162,7 @@ ___
 
 **● LOCKTYPE**: *`string`* = "locktype"
 
-*Defined in Impl.module/WebdavConstants.ts:28*
+*Defined in Impl/WebdavConstants.ts:28*
 
 ___
 <a id="multistatus"></a>
@@ -171,7 +171,7 @@ ___
 
 **● MULTISTATUS**: *`string`* = "multistatus"
 
-*Defined in Impl.module/WebdavConstants.ts:29*
+*Defined in Impl/WebdavConstants.ts:29*
 
 ___
 <a id="order"></a>
@@ -180,7 +180,7 @@ ___
 
 **● ORDER**: *`string`* = "order"
 
-*Defined in Impl.module/WebdavConstants.ts:46*
+*Defined in Impl/WebdavConstants.ts:46*
 
 ___
 <a id="orderby"></a>
@@ -189,7 +189,7 @@ ___
 
 **● ORDERBY**: *`string`* = "orderby"
 
-*Defined in Impl.module/WebdavConstants.ts:45*
+*Defined in Impl/WebdavConstants.ts:45*
 
 ___
 <a id="owner"></a>
@@ -198,7 +198,7 @@ ___
 
 **● OWNER**: *`string`* = "owner"
 
-*Defined in Impl.module/WebdavConstants.ts:30*
+*Defined in Impl/WebdavConstants.ts:30*
 
 ___
 <a id="paging_namespace"></a>
@@ -207,7 +207,7 @@ ___
 
 **● PAGING_NAMESPACE**: *`string`* = "ithitp"
 
-*Defined in Impl.module/WebdavConstants.ts:47*
+*Defined in Impl/WebdavConstants.ts:47*
 
 ___
 <a id="paging_namespace_url"></a>
@@ -216,7 +216,7 @@ ___
 
 **● PAGING_NAMESPACE_URL**: *`string`* = "https://www.ithit.com/pagingschema/"
 
-*Defined in Impl.module/WebdavConstants.ts:48*
+*Defined in Impl/WebdavConstants.ts:48*
 
 ___
 <a id="paging_total"></a>
@@ -225,7 +225,7 @@ ___
 
 **● PAGING_TOTAL**: *`string`* = "total"
 
-*Defined in Impl.module/WebdavConstants.ts:49*
+*Defined in Impl/WebdavConstants.ts:49*
 
 ___
 <a id="principal"></a>
@@ -234,7 +234,7 @@ ___
 
 **● PRINCIPAL**: *`string`* = "principal"
 
-*Defined in Impl.module/WebdavConstants.ts:42*
+*Defined in Impl/WebdavConstants.ts:42*
 
 ___
 <a id="prop"></a>
@@ -243,7 +243,7 @@ ___
 
 **● PROP**: *`string`* = "prop"
 
-*Defined in Impl.module/WebdavConstants.ts:31*
+*Defined in Impl/WebdavConstants.ts:31*
 
 ___
 <a id="propfind"></a>
@@ -252,7 +252,7 @@ ___
 
 **● PROPFIND**: *`string`* = "propfind"
 
-*Defined in Impl.module/WebdavConstants.ts:32*
+*Defined in Impl/WebdavConstants.ts:32*
 
 ___
 <a id="propname"></a>
@@ -261,7 +261,7 @@ ___
 
 **● PROPNAME**: *`string`* = "propname"
 
-*Defined in Impl.module/WebdavConstants.ts:33*
+*Defined in Impl/WebdavConstants.ts:33*
 
 ___
 <a id="propstat"></a>
@@ -270,7 +270,7 @@ ___
 
 **● PROPSTAT**: *`string`* = "propstat"
 
-*Defined in Impl.module/WebdavConstants.ts:34*
+*Defined in Impl/WebdavConstants.ts:34*
 
 ___
 <a id="report"></a>
@@ -279,7 +279,7 @@ ___
 
 **● REPORT**: *`string`* = "report"
 
-*Defined in Impl.module/WebdavConstants.ts:35*
+*Defined in Impl/WebdavConstants.ts:35*
 
 ___
 <a id="response"></a>
@@ -288,7 +288,7 @@ ___
 
 **● RESPONSE**: *`string`* = "response"
 
-*Defined in Impl.module/WebdavConstants.ts:36*
+*Defined in Impl/WebdavConstants.ts:36*
 
 ___
 <a id="responsedescription"></a>
@@ -297,7 +297,7 @@ ___
 
 **● RESPONSEDESCRIPTION**: *`string`* = "responsedescription"
 
-*Defined in Impl.module/WebdavConstants.ts:37*
+*Defined in Impl/WebdavConstants.ts:37*
 
 ___
 <a id="shared"></a>
@@ -306,7 +306,7 @@ ___
 
 **● SHARED**: *`string`* = "shared"
 
-*Defined in Impl.module/WebdavConstants.ts:38*
+*Defined in Impl/WebdavConstants.ts:38*
 
 ___
 <a id="status"></a>
@@ -315,7 +315,7 @@ ___
 
 **● STATUS**: *`string`* = "status"
 
-*Defined in Impl.module/WebdavConstants.ts:39*
+*Defined in Impl/WebdavConstants.ts:39*
 
 ___
 <a id="timeout"></a>
@@ -324,7 +324,7 @@ ___
 
 **● TIMEOUT**: *`string`* = "timeout"
 
-*Defined in Impl.module/WebdavConstants.ts:40*
+*Defined in Impl/WebdavConstants.ts:40*
 
 ___
 <a id="versionhistory"></a>
@@ -333,7 +333,7 @@ ___
 
 **● VERSIONHISTORY**: *`string`* = "version-history"
 
-*Defined in Impl.module/WebdavConstants.ts:41*
+*Defined in Impl/WebdavConstants.ts:41*
 
 ___
 <a id="write"></a>
@@ -342,7 +342,7 @@ ___
 
 **● WRITE**: *`string`* = "write"
 
-*Defined in Impl.module/WebdavConstants.ts:43*
+*Defined in Impl/WebdavConstants.ts:43*
 
 ___
 

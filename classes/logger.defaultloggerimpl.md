@@ -44,7 +44,7 @@ Default logger implementation.
 
 ⊕ **new DefaultLoggerImpl**(): [DefaultLoggerImpl](logger.defaultloggerimpl)
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:24*
+*Defined in Logger/DefaultLoggerImpl.ts:24*
 
 Initializes new instance.
 
@@ -62,7 +62,7 @@ ___
 
 *Implementation of [ILogger](ilogger).[IsDebugEnabled](ilogger#isdebugenabled)*
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:17*
+*Defined in Logger/DefaultLoggerImpl.ts:17*
 
 Determines whether debug mode is enabled.
 
@@ -75,7 +75,7 @@ ___
 
 *Implementation of [ILogger](ilogger).[LogFlags](ilogger#logflags)*
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:24*
+*Defined in Logger/DefaultLoggerImpl.ts:24*
 
 Logging flags.
 *__remarks__*: By default Engine does not log GET response body and PUT request body.
@@ -90,7 +90,7 @@ ___
 
 getFileSize(): `number`setFileSize(value: *`number`*): `void`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:67*
+*Defined in Logger/DefaultLoggerImpl.ts:67*
 
 Gets and sets maximum log file size in bytes.
 *__value__*: Maximum log file size in bytes. Default is 1048576 bytes.
@@ -99,7 +99,7 @@ Gets and sets maximum log file size in bytes.
 
 **Returns:** `number`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:70*
+*Defined in Logger/DefaultLoggerImpl.ts:70*
 
 Gets and sets maximum log file size in bytes.
 
@@ -118,13 +118,13 @@ ___
 
 getLogFile(): `string`setLogFile(value: *`string`*): `void`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:55*
+*Defined in Logger/DefaultLoggerImpl.ts:55*
 
 Log file path.
 
 **Returns:** `string`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:58*
+*Defined in Logger/DefaultLoggerImpl.ts:58*
 
 Log file path.
 
@@ -143,7 +143,7 @@ ___
 
 getMaxBackups(): `number`setMaxBackups(value: *`number`*): `void`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:79*
+*Defined in Logger/DefaultLoggerImpl.ts:79*
 
 Gets and sets Maximum number of log file backups.
 *__value__*: Amount of log file backups. Default is 1.
@@ -152,7 +152,7 @@ Gets and sets Maximum number of log file backups.
 
 **Returns:** `number`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:82*
+*Defined in Logger/DefaultLoggerImpl.ts:82*
 
 Gets and sets Maximum number of log file backups.
 
@@ -176,7 +176,7 @@ ___
 
 *Implementation of [ILogger](ilogger).[LogDebug](ilogger#logdebug)*
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:37*
+*Defined in Logger/DefaultLoggerImpl.ts:37*
 
 Logs in debug mode.
 
@@ -195,7 +195,7 @@ ___
 
 ▸ **LogError**(message: *`string`*, exception: *`Exception`*): `void`
 
-*Defined in Logger.module/DefaultLoggerImpl.ts:48*
+*Defined in Logger/DefaultLoggerImpl.ts:48*
 
 Logs message in error mode.
 

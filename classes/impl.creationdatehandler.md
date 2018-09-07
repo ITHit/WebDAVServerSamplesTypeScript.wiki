@@ -37,7 +37,7 @@ getIncludeInAllProp(): `boolean`
 
 *Overrides [PropertyHandlerBase](impl.propertyhandlerbase).[IncludeInAllProp](impl.propertyhandlerbase#includeinallprop)*
 
-*Defined in Impl.module/PropertyHandlers/DeltaV/CreationDateHandler.ts:22*
+*Defined in Impl/PropertyHandlers/DeltaV/CreationDateHandler.ts:22*
 
 **Returns:** `boolean`
 
@@ -50,7 +50,7 @@ getIsReadonly(): `boolean`
 
 *Inherited from [PropertyHandlerBase](impl.propertyhandlerbase).[IsReadonly](impl.propertyhandlerbase#isreadonly)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:24*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:24*
 
 **Returns:** `boolean`
 
@@ -68,7 +68,7 @@ ___
 
 *Overrides [PropertyHandlerBase](impl.propertyhandlerbase).[AppliesTo](impl.propertyhandlerbase#appliesto)*
 
-*Defined in Impl.module/PropertyHandlers/DeltaV/CreationDateHandler.ts:8*
+*Defined in Impl/PropertyHandlers/DeltaV/CreationDateHandler.ts:8*
 
 **Parameters:**
 
@@ -89,7 +89,7 @@ ___
 
 *Inherited from [PropertyHandlerBase](impl.propertyhandlerbase).[Update](impl.propertyhandlerbase#update)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:18*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:18*
 
 **Parameters:**
 
@@ -112,7 +112,7 @@ ___
 
 *Overrides [PropertyHandlerBase](impl.propertyhandlerbase).[Write](impl.propertyhandlerbase#write)*
 
-*Defined in Impl.module/PropertyHandlers/DeltaV/CreationDateHandler.ts:12*
+*Defined in Impl/PropertyHandlers/DeltaV/CreationDateHandler.ts:12*
 
 **Parameters:**
 

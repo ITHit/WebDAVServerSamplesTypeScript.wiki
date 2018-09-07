@@ -38,7 +38,7 @@ getEnableInputDebugLogging(): `boolean`
 
 *Inherited from [BaseDavHandler](impl.basedavhandler).[EnableInputDebugLogging](impl.basedavhandler#enableinputdebuglogging)*
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:26*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:26*
 
 **Returns:** `boolean`
 
@@ -51,7 +51,7 @@ getEnableOutputBuffering(): `boolean`
 
 *Inherited from [BaseDavHandler](impl.basedavhandler).[EnableOutputBuffering](impl.basedavhandler#enableoutputbuffering)*
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:20*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:20*
 
 **Returns:** `boolean`
 
@@ -64,7 +64,7 @@ getEnableOutputDebugLogging(): `boolean`
 
 *Inherited from [BaseDavHandler](impl.basedavhandler).[EnableOutputDebugLogging](impl.basedavhandler#enableoutputdebuglogging)*
 
-*Defined in Impl.module/MethodHandlers/BaseDAVHandler.ts:23*
+*Defined in Impl/MethodHandlers/BaseDAVHandler.ts:23*
 
 **Returns:** `boolean`
 
@@ -82,7 +82,7 @@ ___
 
 *Overrides [BaseDavHandler](impl.basedavhandler).[AppliesTo](impl.basedavhandler#appliesto)*
 
-*Defined in Impl.module/MethodHandlers/PropfindDAVHandler.ts:31*
+*Defined in Impl/MethodHandlers/PropfindDAVHandler.ts:31*
 
 **Parameters:**
 
@@ -97,9 +97,9 @@ ___
 
 ###  GeneratePropfindResponse
 
-▸ **GeneratePropfindResponse**(msWriter: *[MultistatusResponseWriter](impl.multistatusresponsewriter)*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `void`
+▸ **GeneratePropfindResponse**(msWriter: *[MultistatusResponseWriter](impl.multistatusresponsewriter)*, item: *[IHierarchyItem](ihierarchyitem)*, context: *[DavContextBase](davcontextbase)*): `Promise`<`void`>
 
-*Defined in Impl.module/MethodHandlers/PropfindDAVHandler.ts:55*
+*Defined in Impl/MethodHandlers/PropfindDAVHandler.ts:55*
 
 **Parameters:**
 
@@ -109,7 +109,7 @@ ___
 | item | [IHierarchyItem](ihierarchyitem) |
 | context | [DavContextBase](davcontextbase) |
 
-**Returns:** `void`
+**Returns:** `Promise`<`void`>
 
 ___
 <a id="processrequest"></a>
@@ -122,7 +122,7 @@ ___
 
 *Overrides [BaseDavHandler](impl.basedavhandler).[ProcessRequest](impl.basedavhandler#processrequest)*
 
-*Defined in Impl.module/MethodHandlers/PropfindDAVHandler.ts:35*
+*Defined in Impl/MethodHandlers/PropfindDAVHandler.ts:35*
 
 **Parameters:**
 

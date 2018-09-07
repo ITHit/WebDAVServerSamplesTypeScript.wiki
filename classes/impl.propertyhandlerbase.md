@@ -22,6 +22,10 @@
 
 ↳  [QuotaUsedBytesHandler](impl.quotausedbyteshandler)
 
+↳  [GetContentLengthHandler](impl.getcontentlengthhandler)
+
+↳  [GetContentTypeHandler](impl.getcontenttypehandler)
+
 ## Implements
 
 * [IPropertyHandler](extensibility.ipropertyhandler)
@@ -49,7 +53,7 @@
 
 getIncludeInAllProp(): `boolean`
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:32*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:32*
 
 **Returns:** `boolean`
 
@@ -60,7 +64,7 @@ ___
 
 getIsReadonly(): `boolean`
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:24*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:24*
 
 **Returns:** `boolean`
 
@@ -76,7 +80,7 @@ ___
 
 *Implementation of [IPropertyHandler](extensibility.ipropertyhandler).[AppliesTo](extensibility.ipropertyhandler#appliesto)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:22*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:22*
 
 **Parameters:**
 
@@ -95,7 +99,7 @@ ___
 
 *Implementation of [IPropertyHandler](extensibility.ipropertyhandler).[Update](extensibility.ipropertyhandler#update)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:18*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:18*
 
 **Parameters:**
 
@@ -116,7 +120,7 @@ ___
 
 *Implementation of [IPropertyHandler](extensibility.ipropertyhandler).[Write](extensibility.ipropertyhandler#write)*
 
-*Defined in Impl.module/PropertyHandlers/PropertyHandlerBase.ts:16*
+*Defined in Impl/PropertyHandlers/PropertyHandlerBase.ts:16*
 
 **Parameters:**
 

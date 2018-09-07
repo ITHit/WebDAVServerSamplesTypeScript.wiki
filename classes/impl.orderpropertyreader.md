@@ -22,7 +22,7 @@
 
 ▸ **ReadProps**(parentNode: *`Element`*): `IList`<[OrderProperty](paging.orderproperty)>
 
-*Defined in Impl.module/Util/OrderPropertyReader.ts:9*
+*Defined in Impl/Util/OrderPropertyReader.ts:9*
 
 **Parameters:**
 

@@ -42,7 +42,7 @@ WebDAV Live Properties
 
 **● ADDRESSBOOK**: *`string`* = "addressbook"
 
-*Defined in Impl.module/WebdavConstants.ts:73*
+*Defined in Impl/WebdavConstants.ts:73*
 
 ___
 <a id="calendar"></a>
@@ -51,7 +51,7 @@ ___
 
 **● CALENDAR**: *`string`* = "calendar"
 
-*Defined in Impl.module/WebdavConstants.ts:70*
+*Defined in Impl/WebdavConstants.ts:70*
 
 ___
 <a id="creationdate"></a>
@@ -60,7 +60,7 @@ ___
 
 **● CREATIONDATE**: *`string`* = "creationdate"
 
-*Defined in Impl.module/WebdavConstants.ts:55*
+*Defined in Impl/WebdavConstants.ts:55*
 
 ___
 <a id="displayname"></a>
@@ -69,7 +69,7 @@ ___
 
 **● DISPLAYNAME**: *`string`* = "displayname"
 
-*Defined in Impl.module/WebdavConstants.ts:56*
+*Defined in Impl/WebdavConstants.ts:56*
 
 ___
 <a id="getcontentlength"></a>
@@ -78,7 +78,7 @@ ___
 
 **● GETCONTENTLENGTH**: *`string`* = "getcontentlength"
 
-*Defined in Impl.module/WebdavConstants.ts:57*
+*Defined in Impl/WebdavConstants.ts:57*
 
 ___
 <a id="getcontenttype"></a>
@@ -87,7 +87,7 @@ ___
 
 **● GETCONTENTTYPE**: *`string`* = "getcontenttype"
 
-*Defined in Impl.module/WebdavConstants.ts:58*
+*Defined in Impl/WebdavConstants.ts:58*
 
 ___
 <a id="getetag"></a>
@@ -96,7 +96,7 @@ ___
 
 **● GETETAG**: *`string`* = "getetag"
 
-*Defined in Impl.module/WebdavConstants.ts:63*
+*Defined in Impl/WebdavConstants.ts:63*
 
 ___
 <a id="getlastmodified"></a>
@@ -105,7 +105,7 @@ ___
 
 **● GETLASTMODIFIED**: *`string`* = "getlastmodified"
 
-*Defined in Impl.module/WebdavConstants.ts:59*
+*Defined in Impl/WebdavConstants.ts:59*
 
 ___
 <a id="iscollection"></a>
@@ -114,7 +114,7 @@ ___
 
 **● ISCOLLECTION**: *`string`* = "iscollection"
 
-*Defined in Impl.module/WebdavConstants.ts:66*
+*Defined in Impl/WebdavConstants.ts:66*
 
 ___
 <a id="isfolder"></a>
@@ -123,7 +123,7 @@ ___
 
 **● ISFOLDER**: *`string`* = "isFolder"
 
-*Defined in Impl.module/WebdavConstants.ts:67*
+*Defined in Impl/WebdavConstants.ts:67*
 
 ___
 <a id="ishidden"></a>
@@ -132,7 +132,7 @@ ___
 
 **● ISHIDDEN**: *`string`* = "ishidden"
 
-*Defined in Impl.module/WebdavConstants.ts:68*
+*Defined in Impl/WebdavConstants.ts:68*
 
 ___
 <a id="lockdiscovery"></a>
@@ -141,7 +141,7 @@ ___
 
 **● LOCKDISCOVERY**: *`string`* = "lockdiscovery"
 
-*Defined in Impl.module/WebdavConstants.ts:60*
+*Defined in Impl/WebdavConstants.ts:60*
 
 ___
 <a id="quota_available_bytes"></a>
@@ -150,7 +150,7 @@ ___
 
 **● QUOTA_AVAILABLE_BYTES**: *`string`* = "quota-available-bytes"
 
-*Defined in Impl.module/WebdavConstants.ts:65*
+*Defined in Impl/WebdavConstants.ts:65*
 
 ___
 <a id="quota_used_bytes"></a>
@@ -159,7 +159,7 @@ ___
 
 **● QUOTA_USED_BYTES**: *`string`* = "quota-used-bytes"
 
-*Defined in Impl.module/WebdavConstants.ts:64*
+*Defined in Impl/WebdavConstants.ts:64*
 
 ___
 <a id="resourcetype"></a>
@@ -168,7 +168,7 @@ ___
 
 **● RESOURCETYPE**: *`string`* = "resourcetype"
 
-*Defined in Impl.module/WebdavConstants.ts:61*
+*Defined in Impl/WebdavConstants.ts:61*
 
 ___
 <a id="schedule_inbox"></a>
@@ -177,7 +177,7 @@ ___
 
 **● SCHEDULE_INBOX**: *`string`* = "schedule-inbox"
 
-*Defined in Impl.module/WebdavConstants.ts:72*
+*Defined in Impl/WebdavConstants.ts:72*
 
 ___
 <a id="schedule_outbox"></a>
@@ -186,7 +186,7 @@ ___
 
 **● SCHEDULE_OUTBOX**: *`string`* = "schedule-outbox"
 
-*Defined in Impl.module/WebdavConstants.ts:71*
+*Defined in Impl/WebdavConstants.ts:71*
 
 ___
 <a id="supportedlock"></a>
@@ -195,7 +195,7 @@ ___
 
 **● SUPPORTEDLOCK**: *`string`* = "supportedlock"
 
-*Defined in Impl.module/WebdavConstants.ts:62*
+*Defined in Impl/WebdavConstants.ts:62*
 
 ___
 <a id="win32fileattributes"></a>
@@ -204,7 +204,7 @@ ___
 
 **● WIN32FILEATTRIBUTES**: *`string`* = "Win32FileAttributes"
 
-*Defined in Impl.module/WebdavConstants.ts:69*
+*Defined in Impl/WebdavConstants.ts:69*
 
 ___
 

@@ -28,7 +28,7 @@
 
 ⊕ **new MethodHandlerAttribute**(methodName: *`string`*): [MethodHandlerAttribute](impl.methodhandlerattribute)
 
-*Defined in Impl.module/MethodHandlers/MethodHandlerAttribute.ts:6*
+*Defined in Impl/MethodHandlers/MethodHandlerAttribute.ts:6*
 
 **Parameters:**
 
@@ -48,7 +48,7 @@ ___
 
 **● MethodName**: *`string`*
 
-*Defined in Impl.module/MethodHandlers/MethodHandlerAttribute.ts:6*
+*Defined in Impl/MethodHandlers/MethodHandlerAttribute.ts:6*
 
 ___
 

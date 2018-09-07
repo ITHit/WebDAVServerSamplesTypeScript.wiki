@@ -23,7 +23,7 @@
 
 ▸ **ReadIncludeProps**(parentNode: *`Element`*): `IList`<[PropertyName](propertyname)>
 
-*Defined in Impl.module/Util/PropertyReader.ts:9*
+*Defined in Impl/Util/PropertyReader.ts:9*
 
 **Parameters:**
 
@@ -40,7 +40,7 @@ ___
 
 ▸ **ReadProps**(parentNode: *`Element`*, propTag?: *`string`*): `IList`<[PropertyName](propertyname)>
 
-*Defined in Impl.module/Util/PropertyReader.ts:13*
+*Defined in Impl/Util/PropertyReader.ts:13*
 
 **Parameters:**
 

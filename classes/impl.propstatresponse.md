@@ -34,7 +34,7 @@ Response that may be present in multistatus response. Describes status of proper
 
 *Overrides [ResponseBase](impl.responsebase).[constructor](impl.responsebase#constructor)*
 
-*Defined in Impl.module/Multistatus/PropStatResponse.ts:13*
+*Defined in Impl/Multistatus/PropStatResponse.ts:13*
 
 Initializes new instance.
 
@@ -60,7 +60,7 @@ getItemPath(): `string`
 
 *Inherited from [ResponseBase](impl.responsebase).[ItemPath](impl.responsebase#itempath)*
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:28*
+*Defined in Impl/Multistatus/ResponseBase.ts:28*
 
 Path of an item this response relates to.
 
@@ -73,7 +73,7 @@ ___
 
 getPropStats(): `IList`<[PropStat](impl.propstat)>
 
-*Defined in Impl.module/Multistatus/PropStatResponse.ts:35*
+*Defined in Impl/Multistatus/PropStatResponse.ts:35*
 
 Retrieves statuses for properties grouped by item they relate to.
 
@@ -89,7 +89,7 @@ getResponseDescription(): `string`
 
 *Inherited from [ResponseBase](impl.responsebase).[ResponseDescription](impl.responsebase#responsedescription)*
 
-*Defined in Impl.module/Multistatus/ResponseBase.ts:33*
+*Defined in Impl/Multistatus/ResponseBase.ts:33*
 
 Description of the response.
 

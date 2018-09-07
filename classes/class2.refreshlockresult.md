@@ -31,7 +31,7 @@ Result of @see ILockAsync.RefreshLockAsync operation.
 
 ⊕ **new RefreshLockResult**(level: *[LockLevel](class2.locklevel)*, isDeep: *`boolean`*, timeOut: *`Date`*, owner: *`string`*): [RefreshLockResult](class2.refreshlockresult)
 
-*Defined in Class2.module/RefreshLockResult.ts:6*
+*Defined in Class2/RefreshLockResult.ts:6*
 
 Initializes a new instance of the RefreshLockResult class.
 
@@ -56,7 +56,7 @@ ___
 
 **● IsDeep**: *`boolean`*
 
-*Defined in Class2.module/RefreshLockResult.ts:25*
+*Defined in Class2/RefreshLockResult.ts:25*
 
 Indicates whether a lock is enforceable on the subtree.
 
@@ -67,7 +67,7 @@ ___
 
 **● Level**: *[LockLevel](class2.locklevel)*
 
-*Defined in Class2.module/RefreshLockResult.ts:22*
+*Defined in Class2/RefreshLockResult.ts:22*
 
 Determines whether lock is isShared.
 
@@ -78,7 +78,7 @@ ___
 
 **● Owner**: *`string`*
 
-*Defined in Class2.module/RefreshLockResult.ts:31*
+*Defined in Class2/RefreshLockResult.ts:31*
 
 Gets/sets information about the principal taking out a lock.
 
@@ -89,7 +89,7 @@ ___
 
 **● TimeOut**: *`Date`*
 
-*Defined in Class2.module/RefreshLockResult.ts:28*
+*Defined in Class2/RefreshLockResult.ts:28*
 
 Gets/sets timeout.
 

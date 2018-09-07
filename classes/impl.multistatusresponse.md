@@ -28,11 +28,11 @@
 
 getResponseDescription(): `string`setResponseDescription(value: *`string`*): `void`
 
-*Defined in Impl.module/Multistatus/MultistatusResponse.ts:100*
+*Defined in Impl/Multistatus/MultistatusResponse.ts:100*
 
 **Returns:** `string`
 
-*Defined in Impl.module/Multistatus/MultistatusResponse.ts:103*
+*Defined in Impl/Multistatus/MultistatusResponse.ts:103*
 
 **Parameters:**
 
@@ -49,7 +49,7 @@ ___
 
 getResponses(): [ResponseBase](impl.responsebase)[]
 
-*Defined in Impl.module/Multistatus/MultistatusResponse.ts:96*
+*Defined in Impl/Multistatus/MultistatusResponse.ts:96*
 
 **Returns:** [ResponseBase](impl.responsebase)[]
 
@@ -63,7 +63,7 @@ ___
 
 ▸ **AddResponse**(path: *`string`*, code: * [DavStatus](davstatus) &#124; `null`*, href?: *`string`*, responseDescription?: *`string`*, property: * [PropertyValue](propertyvalue) &#124; `null`*, exception: * [DavException](davexception) &#124; `null`*): `void`
 
-*Defined in Impl.module/Multistatus/MultistatusResponse.ts:24*
+*Defined in Impl/Multistatus/MultistatusResponse.ts:24*
 
 Adds new responses to the private collection in this class.
 
@@ -87,7 +87,7 @@ ___
 
 ▸ **AddResponses**(responses: *[ResponseBase](impl.responsebase)[]*): `void`
 
-*Defined in Impl.module/Multistatus/MultistatusResponse.ts:15*
+*Defined in Impl/Multistatus/MultistatusResponse.ts:15*
 
 **Parameters:**
 

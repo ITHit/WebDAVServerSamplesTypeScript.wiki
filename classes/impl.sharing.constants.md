@@ -22,7 +22,7 @@
 
 **● CalendarServer**: *`string`* = "http://calendarserver.org/ns/"
 
-*Defined in Impl.module/SharingConstants.ts:6*
+*Defined in Impl/SharingConstants.ts:6*
 
 ___
 

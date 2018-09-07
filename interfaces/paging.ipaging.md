@@ -167,7 +167,7 @@ ___
 
 ###  GetChildren
 
-▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
+▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 
 *Inherited from [IItemCollection](iitemcollection).[GetChildren](iitemcollection#getchildren)*
 
@@ -181,7 +181,7 @@ Gets direct children of this folder.
 | ------ | ------ | ------ |
 | propNames | `IList`<[PropertyName](propertyname)> |  List of properties requested by the client. |
 
-**Returns:** `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
+**Returns:** `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 with {@link IHierarchyItem}  items. Each item is a file or folder item.
 
 ___
@@ -191,7 +191,7 @@ ___
 
 ▸ **GetPage**(propNames: *`IList`<[PropertyName](propertyname)>*, offset: *`number`*, nResults: *`number`*, orderProps: *`IList`<[OrderProperty](paging.orderproperty)>*): [PageResult](paging.pageresult)
 
-*Defined in Paging.module/IPaging.ts:22*
+*Defined in Paging/IPaging.ts:22*
 
 Gets specified number of children of this folder starting from a specified item in a specified order.
 

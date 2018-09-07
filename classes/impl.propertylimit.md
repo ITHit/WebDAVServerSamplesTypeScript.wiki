@@ -25,7 +25,7 @@ WebDAV Limit Properties
 
 **● NRESULTS**: *`string`* = "nresults"
 
-*Defined in Impl.module/WebdavConstants.ts:81*
+*Defined in Impl/WebdavConstants.ts:81*
 
 ___
 <a id="offset"></a>
@@ -34,7 +34,7 @@ ___
 
 **● OFFSET**: *`string`* = "offset"
 
-*Defined in Impl.module/WebdavConstants.ts:80*
+*Defined in Impl/WebdavConstants.ts:80*
 
 ___
 

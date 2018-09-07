@@ -13,10 +13,6 @@ Represents a file in the WebDAV repository.
 
 **↳ IFile**
 
-## Implemented by
-
-* [DavFile](davfile)
-
 ## Index
 
 ### Properties

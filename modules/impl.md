@@ -10,18 +10,16 @@
 
 * [Sharing](impl.sharing)
 
-### Enumerations
-
-* [Depth](impl.depth)
-
 ### Classes
 
 * [ArgumentUtil](impl.argumentutil)
 * [BaseDavHandler](impl.basedavhandler)
 * [Constants](impl.constants)
 * [CreationDateHandler](impl.creationdatehandler)
-* [Depth](impl.depth-1)
+* [Depth](impl.depth)
 * [DisplayNameHandler](impl.displaynamehandler)
+* [GetContentLengthHandler](impl.getcontentlengthhandler)
+* [GetContentTypeHandler](impl.getcontenttypehandler)
 * [GetLastModifiedHandler](impl.getlastmodifiedhandler)
 * [HeaderUtil](impl.headerutil)
 * [Headers](impl.headers)

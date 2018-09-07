@@ -11,10 +11,6 @@ Represents a folder in the WebDAV repository.
 
 **↳ IFolder**
 
-## Implemented by
-
-* [DavFolder](davfolder)
-
 ## Index
 
 ### Properties
@@ -144,7 +140,7 @@ ___
 
 ▸ **CreateFile**(name: *`string`*): [IFile](class1.ifile)
 
-*Defined in Class1.module/IFolder.ts:25*
+*Defined in Class1/IFolder.ts:25*
 
 Creates new WebDAV file with the specified name in this folder.
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
@@ -172,7 +168,7 @@ ___
 
 ▸ **CreateFolder**(name: *`string`*): `void`
 
-*Defined in Class1.module/IFolder.ts:36*
+*Defined in Class1/IFolder.ts:36*
 
 Creates new WebDAV folder with the specified name in this folder.
 *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
@@ -226,7 +222,7 @@ ___
 
 ###  GetChildren
 
-▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
+▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 
 *Inherited from [IItemCollection](iitemcollection).[GetChildren](iitemcollection#getchildren)*
 
@@ -240,7 +236,7 @@ Gets direct children of this folder.
 | ------ | ------ | ------ |
 | propNames | `IList`<[PropertyName](propertyname)> |  List of properties requested by the client. |
 
-**Returns:** `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
+**Returns:** `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 with {@link IHierarchyItem}  items. Each item is a file or folder item.
 
 ___

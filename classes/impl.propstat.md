@@ -29,7 +29,7 @@ Status for a number of properties to be included into multistatus response.
 
 ⊕ **new PropStat**(property: *`IEnumerable`<[PropertyValue](propertyvalue)>*, exception?: *[DavException](davexception)*): [PropStat](impl.propstat)
 
-*Defined in Impl.module/Multistatus/PropStat.ts:15*
+*Defined in Impl/Multistatus/PropStat.ts:15*
 
 Initializes new instance.
 
@@ -52,7 +52,7 @@ ___
 
 getException():  [DavException](davexception) &#124; `undefined`
 
-*Defined in Impl.module/Multistatus/PropStat.ts:45*
+*Defined in Impl/Multistatus/PropStat.ts:45*
 
 **Returns:**  [DavException](davexception) &#124; `undefined`
 
@@ -63,7 +63,7 @@ ___
 
 getProperties(): `IList`<[PropertyValue](propertyvalue)>
 
-*Defined in Impl.module/Multistatus/PropStat.ts:41*
+*Defined in Impl/Multistatus/PropStat.ts:41*
 
 Retrieves list of properties with the same status.
 

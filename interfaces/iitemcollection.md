@@ -170,7 +170,7 @@ ___
 
 ###  GetChildren
 
-▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
+▸ **GetChildren**(propNames: *`IList`<[PropertyName](propertyname)>*): `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 
 *Defined in IItemCollection.ts:21*
 
@@ -182,7 +182,7 @@ Gets direct children of this folder.
 | ------ | ------ | ------ |
 | propNames | `IList`<[PropertyName](propertyname)> |  List of properties requested by the client. |
 
-**Returns:** `IEnumerable`<[IHierarchyItem](ihierarchyitem)>
+**Returns:** `Promise`<`IEnumerable`<[IHierarchyItem](ihierarchyitem)>>
 with {@link IHierarchyItem}  items. Each item is a file or folder item.
 
 ___

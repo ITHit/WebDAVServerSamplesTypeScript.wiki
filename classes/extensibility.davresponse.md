@@ -260,7 +260,7 @@ ___
 
 setContentEncoding(value: *`BufferEncoding`*): `any`
 
-*Defined in Extensibility.module/DavResponse.ts:40*
+*Defined in Extensibility/DavResponse.ts:40*
 
 Sets the HTTP character set of the output stream.
 *__value__*: A Encoding object containing information about the character set of the current response.
@@ -280,7 +280,7 @@ ___
 
 setContentLength(value: *`number`*): `any`
 
-*Defined in Extensibility.module/DavResponse.ts:46*
+*Defined in Extensibility/DavResponse.ts:46*
 
 Sets the content length of the output stream.
 *__value__*: The value of the response's Content-Length header.
@@ -300,7 +300,7 @@ ___
 
 setContentType(value: *`string`*): `any`
 
-*Defined in Extensibility.module/DavResponse.ts:34*
+*Defined in Extensibility/DavResponse.ts:34*
 
 Sets the HTTP MIME type of the output stream.
 *__value__*: The HTTP MIME type of the output stream.
@@ -320,7 +320,7 @@ ___
 
 getIsClientConnected(): `boolean`
 
-*Defined in Extensibility.module/DavResponse.ts:70*
+*Defined in Extensibility/DavResponse.ts:70*
 
 Gets a valus indicating whether client is still connected.
 *__remarks__*: Most probably this property will be refreshed only when some data fails to send to client.
@@ -334,7 +334,7 @@ ___
 
 getOutputStream(): `WriteStream`
 
-*Defined in Extensibility.module/DavResponse.ts:52*
+*Defined in Extensibility/DavResponse.ts:52*
 
 Enables binary output to the outgoing HTTP content body.
 *__value__*: An IO {@link System.IO.Stream} representing the raw contents of the outgoing HTTP content body.
@@ -350,7 +350,7 @@ getstatusCode(): `number`setstatusCode(value: *`number`*): `any`
 
 *Overrides ServerResponse.statusCode*
 
-*Defined in Extensibility.module/DavResponse.ts:21*
+*Defined in Extensibility/DavResponse.ts:21*
 
 Gets or sets the HTTP status code of the output returned to the client.
 *__value__*: An Integer representing the status of the HTTP output returned to the client.
@@ -359,7 +359,7 @@ Gets or sets the HTTP status code of the output returned to the client.
 
 *Overrides ServerResponse.statusCode*
 
-*Defined in Extensibility.module/DavResponse.ts:22*
+*Defined in Extensibility/DavResponse.ts:22*
 
 Gets or sets the HTTP status code of the output returned to the client.
 
@@ -380,7 +380,7 @@ setstatusMessage(value: *`string`*): `any`
 
 *Overrides ServerResponse.statusMessage*
 
-*Defined in Extensibility.module/DavResponse.ts:28*
+*Defined in Extensibility/DavResponse.ts:28*
 
 Sets the HTTP status string of the output returned to the client.
 *__value__*: A string describing the status of the HTTP output returned to the client.
@@ -403,7 +403,7 @@ ___
 
 ▸ **AddHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in Extensibility.module/DavResponse.ts:59*
+*Defined in Extensibility/DavResponse.ts:59*
 
 Adds the specified header and value to the HTTP headers for this response.
 
@@ -423,7 +423,7 @@ ___
 
 ▸ **Clear**(): `void`
 
-*Defined in Extensibility.module/DavResponse.ts:64*
+*Defined in Extensibility/DavResponse.ts:64*
 
 Clears all content output from the buffer stream.
 

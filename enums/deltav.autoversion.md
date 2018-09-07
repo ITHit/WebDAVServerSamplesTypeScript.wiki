@@ -69,7 +69,7 @@ Auto versioning modes supported by item to be used with versioning unaware clien
 
 **CheckOut**:  = 3
 
-*Defined in DeltaV.module/AutoVersion.ts:85*
+*Defined in DeltaV/AutoVersion.ts:85*
 
 If client tries to modify checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}. The {@link IVersionableItem.CheckIn} will not be called.
 *__remarks__*: If item is locked, {@link IVersionableItem.CheckIn} will be called before the [ILock.Unlock](class2.ilock#unlock). If lock expires you must check-in item manually.
@@ -81,7 +81,7 @@ ___
 
 **CheckOutCheckIn**:  = 1
 
-*Defined in DeltaV.module/AutoVersion.ts:68*
+*Defined in DeltaV/AutoVersion.ts:68*
 
 Before any item modification (such as changing content or properties) by versioning unaware client engine will call {@link IVersionableItem.CheckOut}. After the item is modified {@link IVersionableItem.CheckIn} will be called.
 *__remarks__*: This potentially can create a lot of versions.
@@ -93,7 +93,7 @@ ___
 
 **CheckOutUnlockedCheckIn**:  = 2
 
-*Defined in DeltaV.module/AutoVersion.ts:77*
+*Defined in DeltaV/AutoVersion.ts:77*
 
 If client tries to modify checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}. If item is not locked engine will call {@link IVersionableItem.CheckIn} when modification completes.
 *__remarks__*: If item is locked, {@link IVersionableItem.CheckIn} will be called before the [ILock.Unlock](class2.ilock#unlock). If lock expires you must check-in item manually.
@@ -105,7 +105,7 @@ ___
 
 **LockedCheckOut**:  = 4
 
-*Defined in DeltaV.module/AutoVersion.ts:94*
+*Defined in DeltaV/AutoVersion.ts:94*
 
 If client tries to modify locked checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}.
 *__remarks__*: {@link IVersionableItem.CheckIn} will be called before the [ILock.Unlock](class2.ilock#unlock). If lock expires you must check-in item manually.
@@ -119,7 +119,7 @@ ___
 
 **NoAutoVersioning**:  = 0
 
-*Defined in DeltaV.module/AutoVersion.ts:60*
+*Defined in DeltaV/AutoVersion.ts:60*
 
 Auto versioning is not supported for checked-in items. Modification requests of versioning unaware clients will fail if item was not checked-out.
 

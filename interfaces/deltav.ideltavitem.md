@@ -175,7 +175,7 @@ ___
 
 ▸ **GetComment**(): `Promise`<`string`>
 
-*Defined in DeltaV.module/IDeltaVItem.ts:34*
+*Defined in DeltaV/IDeltaVItem.ts:34*
 
 Retrieves a brief comment about a file that is suitable for presentation to a user.
 *__remarks__*: Comment can be used to indicate why that version was created.
@@ -194,7 +194,7 @@ ___
 
 ▸ **GetCreatorDisplayName**(): `Promise`<`string`>
 
-*Defined in DeltaV.module/IDeltaVItem.ts:56*
+*Defined in DeltaV/IDeltaVItem.ts:56*
 
 Retrieves display name of the user that created this item.
 *__remarks__*: Retrieves description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
@@ -290,7 +290,7 @@ ___
 
 ▸ **SetComment**(comment: *`string`*): `Promise`<`void`>
 
-*Defined in DeltaV.module/IDeltaVItem.ts:25*
+*Defined in DeltaV/IDeltaVItem.ts:25*
 
 Sets a brief comment about a file that is suitable for presentation to a user.
 *__remarks__*: Comment can be used to indicate why that version was created.
@@ -318,7 +318,7 @@ ___
 
 ▸ **SetCreatorDisplayName**(creatorDisplayName: *`string`*): `Promise`<`void`>
 
-*Defined in DeltaV.module/IDeltaVItem.ts:46*
+*Defined in DeltaV/IDeltaVItem.ts:46*
 
 Sets display name of the user that created this item.
 *__remarks__*: Sets description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.

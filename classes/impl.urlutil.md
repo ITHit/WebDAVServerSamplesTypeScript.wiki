@@ -29,7 +29,7 @@
 
 ▸ **CreateUrl**(request: *[DavRequest](extensibility.davrequest)*, href: *`string`*, fullUri: *`boolean`*): `string`
 
-*Defined in Impl.module/Util/UrlUtil.ts:50*
+*Defined in Impl/Util/UrlUtil.ts:58*
 
 **Parameters:**
 
@@ -46,9 +46,9 @@ ___
 
 ### `<Static>` GetItemByUrl
 
-▸ **GetItemByUrl**(context: *[DavContextBase](davcontextbase)*, url: *`string`*): [IHierarchyItem](ihierarchyitem)
+▸ **GetItemByUrl**(context: *[DavContextBase](davcontextbase)*, url: *`string`*): `Promise`<[IHierarchyItem](ihierarchyitem)>
 
-*Defined in Impl.module/Util/UrlUtil.ts:46*
+*Defined in Impl/Util/UrlUtil.ts:54*
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ ___
 | context | [DavContextBase](davcontextbase) |
 | url | `string` |
 
-**Returns:** [IHierarchyItem](ihierarchyitem)
+**Returns:** `Promise`<[IHierarchyItem](ihierarchyitem)>
 
 ___
 <a id="getitemnamebyurl"></a>
@@ -66,7 +66,7 @@ ___
 
 ▸ **GetItemNameByUrl**(context: *[DavContextBase](davcontextbase)*, url: *`string`*): `string`
 
-*Defined in Impl.module/Util/UrlUtil.ts:21*
+*Defined in Impl/Util/UrlUtil.ts:20*
 
 **Parameters:**
 
@@ -82,9 +82,9 @@ ___
 
 ### `<Static>` GetParentItemByUrl
 
-▸ **GetParentItemByUrl**(context: *[DavContextBase](davcontextbase)*, url: *`string`*): [IItemCollection](iitemcollection)
+▸ **GetParentItemByUrl**(context: *[DavContextBase](davcontextbase)*, url: *`string`*): `Promise`<[IItemCollection](iitemcollection)>
 
-*Defined in Impl.module/Util/UrlUtil.ts:13*
+*Defined in Impl/Util/UrlUtil.ts:12*
 
 **Parameters:**
 
@@ -93,7 +93,7 @@ ___
 | context | [DavContextBase](davcontextbase) |
 | url | `string` |
 
-**Returns:** [IItemCollection](iitemcollection)
+**Returns:** `Promise`<[IItemCollection](iitemcollection)>
 
 ___
 <a id="getpathbyurl"></a>
@@ -102,7 +102,7 @@ ___
 
 ▸ **GetPathByUrl**(context: *[DavContextBase](davcontextbase)*, url: *`string`*): `string`
 
-*Defined in Impl.module/Util/UrlUtil.ts:27*
+*Defined in Impl/Util/UrlUtil.ts:26*
 
 **Parameters:**
 
@@ -120,7 +120,7 @@ ___
 
 ▸ **GetRequestHost**(request: *[DavRequest](extensibility.davrequest)*): `string`
 
-*Defined in Impl.module/Util/UrlUtil.ts:71*
+*Defined in Impl/Util/UrlUtil.ts:78*
 
 **Parameters:**
 
@@ -137,7 +137,7 @@ ___
 
 ▸ **WriteHref**(w: *`any`*, request: *[DavRequest](extensibility.davrequest)*, itemPath: *`string`*, fullUri: *`boolean`*): `void`
 
-*Defined in Impl.module/Util/UrlUtil.ts:57*
+*Defined in Impl/Util/UrlUtil.ts:64*
 
 **Parameters:**
 
@@ -157,7 +157,7 @@ ___
 
 ▸ **removeQueryAndLastSlash**(url: *`string`*): `string`
 
-*Defined in Impl.module/Util/UrlUtil.ts:62*
+*Defined in Impl/Util/UrlUtil.ts:69*
 
 **Parameters:**
 

@@ -111,7 +111,7 @@ ___
 
 **● VersionName**: *`string`*
 
-*Defined in DeltaV.module/IVersion.ts:57*
+*Defined in DeltaV/IVersion.ts:57*
 
 Name of the version.
 *__value__*: Name of the version.
@@ -197,7 +197,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[GetComment](deltav.ideltavitem#getcomment)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:34*
+*Defined in DeltaV/IDeltaVItem.ts:34*
 
 Retrieves a brief comment about a file that is suitable for presentation to a user.
 *__remarks__*: Comment can be used to indicate why that version was created.
@@ -218,7 +218,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[GetCreatorDisplayName](deltav.ideltavitem#getcreatordisplayname)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:56*
+*Defined in DeltaV/IDeltaVItem.ts:56*
 
 Retrieves display name of the user that created this item.
 *__remarks__*: Retrieves description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
@@ -237,7 +237,7 @@ ___
 
 ▸ **GetPredecessor**(): `Promise`<[IVersion](deltav.iversion)>
 
-*Defined in DeltaV.module/IVersion.ts:43*
+*Defined in DeltaV/IVersion.ts:43*
 
 Previous version or null if no previous version exists.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -298,7 +298,7 @@ ___
 
 ▸ **GetSuccessor**(): `Promise`<[IVersion](deltav.iversion)>
 
-*Defined in DeltaV.module/IVersion.ts:34*
+*Defined in DeltaV/IVersion.ts:34*
 
 Next version or null if no next version exists.
 *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
@@ -316,7 +316,7 @@ ___
 
 ▸ **GetVersionableItem**(): `Promise`<[IVersionableItem](deltav.iversionableitem)>
 
-*Defined in DeltaV.module/IVersion.ts:49*
+*Defined in DeltaV/IVersion.ts:49*
 
 Hierarchy item for this version.
 *__value__*: Hierarchy item for this version.
@@ -366,7 +366,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[SetComment](deltav.ideltavitem#setcomment)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:25*
+*Defined in DeltaV/IDeltaVItem.ts:25*
 
 Sets a brief comment about a file that is suitable for presentation to a user.
 *__remarks__*: Comment can be used to indicate why that version was created.
@@ -396,7 +396,7 @@ ___
 
 *Inherited from [IDeltaVItem](deltav.ideltavitem).[SetCreatorDisplayName](deltav.ideltavitem#setcreatordisplayname)*
 
-*Defined in DeltaV.module/IDeltaVItem.ts:46*
+*Defined in DeltaV/IDeltaVItem.ts:46*
 
 Sets display name of the user that created this item.
 *__remarks__*: Sets description of the creator of the file that is suitable for presentation to a user. Can be used to indicate who created that version.
