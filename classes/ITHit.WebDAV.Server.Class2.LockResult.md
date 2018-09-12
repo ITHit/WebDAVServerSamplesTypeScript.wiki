@@ -1,0 +1,75 @@
+[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Class2](ITHit.WebDAV.Server.Class2) > [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
+
+# Class: LockResult
+
+Result of operation.
+
+#####
+
+## Hierarchy
+
+**LockResult**
+
+## Index
+
+### Constructors
+
+* [constructor](ITHit.WebDAV.Server.Class2.LockResult#constructor)
+
+### Properties
+
+* [timeOut](ITHit.WebDAV.Server.Class2.LockResult#timeout)
+* [token](ITHit.WebDAV.Server.Class2.LockResult#token)
+
+---
+
+## Constructors
+
+<a id="constructor"></a>
+
+###  constructor
+
+⊕ **new LockResult**(token: *`string`*, timeOut: *`any`*): [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
+
+*Defined in Class2/LockResult.d.ts:7*
+
+**Parameters:**
+
+| Param | Type |
+| ------ | ------ |
+| token | `string` |
+| timeOut | `any` |
+
+**Returns:** [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
+
+___
+
+## Properties
+
+<a id="timeout"></a>
+
+###  timeOut
+
+**● timeOut**: *`any`*
+
+*Defined in Class2/LockResult.d.ts:18*
+
+Gets/Sets timeout value;
+
+#####
+
+___
+<a id="token"></a>
+
+###  token
+
+**● token**: *`string`*
+
+*Defined in Class2/LockResult.d.ts:13*
+
+Gets/sets lock token associated with the lock.
+
+#####
+
+___
+

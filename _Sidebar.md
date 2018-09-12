@@ -1,55 +1,52 @@
-
-
-## Index
-
-### Modules
-
-* [Class1](class1)
-* [Class2](class2)
-* [DeltaV](deltav)
-* [Extensibility](extensibility)
-* [Impl](impl)
-* [Logger](logger)
-* [Paging](paging)
-
-### Enumerations
-
-* [LogFlagsEnum](logflagsenum)
-
-### Classes
-
-* [DavContextBase](davcontextbase)
-* [DavEngine](davengine)
-* [DavException](davexception)
-* [DavStatus](davstatus)
-* [EncodeUtil](encodeutil)
-* [ErrorDetails](errordetails)
-* [MultistatusException](multistatusexception)
-* [PropertyName](propertyname)
-* [PropertyValue](propertyvalue)
-
-### Interfaces
-
-* [IContent](icontent)
-* [IHierarchyItem](ihierarchyitem)
-* [IItemCollection](iitemcollection)
-* [ILogger](ilogger)
-
-### Variables
-
-* [DAV](#dav)
-
----
-
-## Variables
-
-<a id="dav"></a>
-
-### `<Const>` DAV
-
-**● DAV**: *`string`* = "DAV:"
-
-*Defined in ErrorDetails.ts:4*
-
-___
-
+# Structure
+  - **[ITHit.WebDAV.Server](ITHit.WebDAV.Server)**
+     - **[Class1](ITHit.WebDAV.Server.Class1)**
+         - [IFile](ITHit.WebDAV.Server.Class1.IFile)
+         - [IFolder](ITHit.WebDAV.Server.Class1.IFolder)
+     - **[Class2](ITHit.WebDAV.Server.Class2)**
+         - [ILock](ITHit.WebDAV.Server.Class2.ILock)
+         - [LockedException](ITHit.WebDAV.Server.Class2.LockedException)
+         - [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
+         - [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)
+         - [LockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
+         - [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
+     - [DavContextBase](ITHit.WebDAV.Server.DavContextBase)
+     - [DavEngine](ITHit.WebDAV.Server.DavEngine)
+     - [DavException](ITHit.WebDAV.Server.DavException)
+     - [DavStatus](ITHit.WebDAV.Server.DavStatus)
+     - [EncodeUtil](ITHit.WebDAV.Server.EncodeUtil)
+     - [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)
+     - **[Extensibility](ITHit.WebDAV.Server.Extensibility)**
+         - [DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)
+         - [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
+         - [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
+         - [IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)
+         - [IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)
+         - [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
+     - [IContent](ITHit.WebDAV.Server.IContent)
+     - [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)
+     - [IItemCollection](ITHit.WebDAV.Server.IItemCollection)
+     - [ILogger](ITHit.WebDAV.Server.ILogger)
+     - [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
+     - [LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)
+     - **[MicrosoftExtensions](ITHit.WebDAV.Server.MicrosoftExtensions)**
+         - [IMsItem](ITHit.WebDAV.Server.MicrosoftExtensions.IMsItem)
+     - [MimeType](ITHit.WebDAV.Server.MimeType)
+     - [MultistatusException](ITHit.WebDAV.Server.MultistatusException)
+     - **[Paging](ITHit.WebDAV.Server.Paging)**
+         - [IPaging](ITHit.WebDAV.Server.Paging.IPaging)
+         - [IPagingSearch](ITHit.WebDAV.Server.Paging.IPagingSearch)
+         - [OrderProperty](ITHit.WebDAV.Server.Paging.OrderProperty)
+         - [PageResults](ITHit.WebDAV.Server.Paging.PageResults)
+     - [PropertyName](ITHit.WebDAV.Server.PropertyName)
+     - [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
+     - **[Quota](ITHit.WebDAV.Server.Quota)**
+         - [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException)
+         - [IQuota](ITHit.WebDAV.Server.Quota.IQuota)
+     - **[ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)**
+         - [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)
+         - [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
+         - [IUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress)
+     - **[Search](ITHit.WebDAV.Server.Search)**
+         - [ISearch](ITHit.WebDAV.Server.Search.ISearch)
+         - [SearchOptions](ITHit.WebDAV.Server.Search.SearchOptions)

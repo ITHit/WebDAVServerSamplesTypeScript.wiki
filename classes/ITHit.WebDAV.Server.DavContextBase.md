@@ -1,0 +1,217 @@
+[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [DavContextBase](ITHit.WebDAV.Server.DavContextBase)
+
+# Class: DavContextBase
+
+Serves as the abstract base class for WebDAV context.
+
+#####
+*__description__*:   
+
+Context holds request, response and provides item factory method [getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) .
+
+When you inherit from WebDAV Context class, you must override [getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
+
+In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) .
+
+You can implement your own request and response classes to run the Engine in virtually any hosting environment.
+
+## Hierarchy
+
+**DavContextBase**
+
+## Index
+
+### Constructors
+
+* [constructor](ITHit.WebDAV.Server.DavContextBase#constructor)
+
+### Properties
+
+* [engine](ITHit.WebDAV.Server.DavContextBase#engine)
+* [exception](ITHit.WebDAV.Server.DavContextBase#exception)
+* [request](ITHit.WebDAV.Server.DavContextBase#request)
+* [response](ITHit.WebDAV.Server.DavContextBase#response)
+
+### Methods
+
+* [beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse)
+* [ensureBeforeResponseWasCalled](ITHit.WebDAV.Server.DavContextBase#ensurebeforeresponsewascalled)
+* [getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem)
+* [localizeSatus](ITHit.WebDAV.Server.DavContextBase#localizesatus)
+
+---
+
+## Constructors
+
+<a id="constructor"></a>
+
+###  constructor
+
+⊕ **new DavContextBase**(request: *[DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)*, response: *[DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)*): [DavContextBase](ITHit.WebDAV.Server.DavContextBase)
+
+*Defined in DavContextBase.d.ts:15*
+
+**Parameters:**
+
+| Param | Type |
+| ------ | ------ |
+| request | [DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest) |
+| response | [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse) |
+
+**Returns:** [DavContextBase](ITHit.WebDAV.Server.DavContextBase)
+
+___
+
+## Properties
+
+<a id="engine"></a>
+
+###  engine
+
+**● engine**: *[DavEngine](ITHit.WebDAV.Server.DavEngine)*
+
+*Defined in DavContextBase.d.ts:42*
+
+Instance of DavEngine which is currently executing the request.
+
+#####
+
+___
+<a id="exception"></a>
+
+###  exception
+
+**● exception**: *`any`*
+
+*Defined in DavContextBase.d.ts:23*
+
+Exception which occurred during request execution.
+
+#####
+*__description__*:   
+
+This can be either exception raised by your implementation or exception raised be engine internally. In your [beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
+
+This exception will be sent to client.
+
+___
+<a id="request"></a>
+
+###  request
+
+**● request**: *[DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)*
+
+*Defined in DavContextBase.d.ts:30*
+
+Object representing current request.
+
+#####
+*__description__*:   
+This may not be necesserily the request that was passed to the constructor because engine may wraps the request and response.
+
+___
+<a id="response"></a>
+
+###  response
+
+**● response**: *[DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)*
+
+*Defined in DavContextBase.d.ts:37*
+
+Object representing current response.
+
+#####
+*__description__*:   
+This may not be necesserily the response that was passed to the constructor because engine may wrap the request and response.
+
+___
+
+## Methods
+
+<a id="beforeresponse"></a>
+
+###  beforeResponse
+
+▸ **beforeResponse**(): `any`
+
+*Defined in DavContextBase.d.ts:49*
+
+This method is called right before engine starts writing response.
+
+#####
+*__description__*:   
+
+Specifically this method is called when the request is parsed, engine has called all methods which shall change state of an item and is ready to start writing response.
+
+However methods of interfaces which read data may also be called after this method.
+
+This method can be overriden to either commit or rollback transaction.
+
+In your implementation of [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) you need to call [ensureBeforeResponseWasCalled](ITHit.WebDAV.Server.DavContextBase#ensurebeforeresponsewascalled) instead of this method to avoid double execution.
+
+**Returns:** `any`
+
+___
+<a id="ensurebeforeresponsewascalled"></a>
+
+###  ensureBeforeResponseWasCalled
+
+▸ **ensureBeforeResponseWasCalled**(): `any`
+
+*Defined in DavContextBase.d.ts:54*
+
+Calls [beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) only first time this method is invoked.
+
+#####
+
+**Returns:** `any`
+
+___
+<a id="gethierarchyitem"></a>
+
+###  getHierarchyItem
+
+▸ **getHierarchyItem**(path: *`string`*): `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>
+
+*Defined in DavContextBase.d.ts:71*
+
+Implementation of this abstract method is used by WebDAV engine to find hierarchy item objects by path.
+
+#####
+*__description__*:   
+
+When you inherit from the WebDAV Context class, you must override this abstract method. For WebDAV Class 1 and Class 2 server in this method implementation you will search for file or folder in your storage by path provided and return it to WebDAV engine. For DeltaV server in addition to folder or file item you will return version and history items.
+
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| path | `string` |  Path of the hierarchy item object. It is always the full path from the root of the WebDAV repository. |
+
+**Returns:** `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>
+Hierarchy item object referenced by the specified path or <c>null</c> if hierarchy item not found.
+
+___
+<a id="localizesatus"></a>
+
+###  localizeSatus
+
+▸ **localizeSatus**(status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*): [DavStatus](ITHit.WebDAV.Server.DavStatus)
+
+*Defined in DavContextBase.d.ts:62*
+
+May be overriden to localize HTTP status message.
+
+#####
+
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| status | [DavStatus](ITHit.WebDAV.Server.DavStatus) |  Status to be localized. |
+
+**Returns:** [DavStatus](ITHit.WebDAV.Server.DavStatus)
+Localized status which will be written to the response.
+
+___
+
