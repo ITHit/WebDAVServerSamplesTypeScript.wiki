@@ -33,7 +33,7 @@ Serves for exchanging locking information with WebDAV engine.
 
 ###  constructor
 
-⊕ **new LockInfo**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, token: *`string`*, timeOut: *`any`*, owner: *`string`*, lockRoot: *`string`*): [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
+⊕ **new LockInfo**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, token: *`string`*, timeOut: *`Date`*, owner: *`string`*, lockRoot: *`string`*): [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
 
 *Defined in Class2/LockInfo.d.ts:9*
 
@@ -44,7 +44,7 @@ Serves for exchanging locking information with WebDAV engine.
 | level | [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) |
 | isDeep | `boolean` |
 | token | `string` |
-| timeOut | `any` |
+| timeOut | `Date` |
 | owner | `string` |
 | lockRoot | `string` |
 
@@ -110,14 +110,14 @@ ___
 
 ### `<Optional>` timeOut
 
-**● timeOut**: *`any`*
+**● timeOut**: *`Date`*
 
 *Defined in Class2/LockInfo.d.ts:32*
 
 Lock expiration time.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Lock timeout which was requested by client. [TimeSpan.maxValue](System.TimeSpan#maxvalue) means infinity lock that never expires. The **null** value means that timeout was not provided by a client.
 
 ___

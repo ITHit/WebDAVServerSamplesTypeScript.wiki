@@ -29,7 +29,7 @@ Result of operation.
 
 ###  constructor
 
-⊕ **new LockResult**(token: *`string`*, timeOut: *`any`*): [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
+⊕ **new LockResult**(token: *`string`*, timeOut: *`Date`*): [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
 *Defined in Class2/LockResult.d.ts:7*
 
@@ -38,7 +38,7 @@ Result of operation.
 | Param | Type |
 | ------ | ------ |
 | token | `string` |
-| timeOut | `any` |
+| timeOut | `Date` |
 
 **Returns:** [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
@@ -50,7 +50,7 @@ ___
 
 ###  timeOut
 
-**● timeOut**: *`any`*
+**● timeOut**: *`Date`*
 
 *Defined in Class2/LockResult.d.ts:18*
 

@@ -5,7 +5,7 @@
 Exception that indicates that the license is invalid.
 
 #####
-*__description__*:   
+*__remarks__*:   
 The license is invalid.
 
 ## Hierarchy
@@ -30,7 +30,7 @@ The license is invalid.
 
 ⊕ **new InvalidLicenseException**(message: *`string`*): [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
 
-*Defined in InvalidLicenseException.d.ts:9*
+*Defined in InvalidLicenseException.d.ts:8*
 
 **Parameters:**
 
@@ -41,7 +41,7 @@ The license is invalid.
 
 **Returns:** [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
 
-*Defined in InvalidLicenseException.d.ts:10*
+*Defined in InvalidLicenseException.d.ts:9*
 
 **Parameters:**
 

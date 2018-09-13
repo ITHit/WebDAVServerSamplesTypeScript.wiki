@@ -35,12 +35,12 @@ Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Cla
 
 **● contentLength**: *`number`*
 
-*Defined in IContent.d.ts:21*
+*Defined in IContent.d.ts:26*
 
 Gets the size of the file content in bytes.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 A value of this property is used when listing folder content (in PROPFIND request) as well as when reading file content (in GET request and HEAD requests).
 
@@ -53,12 +53,12 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in IContent.d.ts:14*
+*Defined in IContent.d.ts:20*
 
 Gets the media type of the file.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 The mime-type provided by this property is returned in a Content-Type header with GET request.
 
@@ -71,12 +71,12 @@ ___
 
 **● etag**: *`string`*
 
-*Defined in IContent.d.ts:28*
+*Defined in IContent.d.ts:39*
 
 Gets entity tag - string that identifies current state of resource's content.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 This property shall return different value if content changes. Typically you will return either file content cheksum or hash or counter which increases with every modification. Change ETag every time a file content is updated in [write](ITHit.WebDAV.Server.IContent#write) method, together with a modification date. Do NOT change ETag when locking/unlocking a file.
 
@@ -92,22 +92,22 @@ ___
 
 ###  read
 
-▸ **read**(output: *`any`*, startIndex: *`number`*, count: *`number`*): `any`
+▸ **read**(output: *`any`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
 
-*Defined in IContent.d.ts:41*
+*Defined in IContent.d.ts:60*
 
 Reads the file content from the repository and writes it to the specified stream.
 
 #####
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
-
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
-
-*__description__*:   
+*__remarks__*:   
 
 By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: `HttpContext.Current.Response.BufferOutput = false;`
 
 Client application can request only a part of a file specifying **Range** header. Download managers may use this header to download single file using several threads at a time.
+
+*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
+
+*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
 
 **Parameters:**
 
@@ -117,7 +117,7 @@ Client application can request only a part of a file specifying **Range** header
 | startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
 | count | `number` |  The number of bytes to be written to the output stream. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 .
 
 ___
@@ -127,7 +127,7 @@ ___
 
 ▸ **write**(content: *`any`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
-*Defined in IContent.d.ts:43*
+*Defined in IContent.d.ts:62*
 
 Result of DocsGenerator activity
 

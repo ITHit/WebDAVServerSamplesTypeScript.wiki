@@ -5,7 +5,7 @@
 Represents an incoming HTTP request.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 [clientLockTokens](ITHit.WebDAV.Server.Extensibility.DavRequest#clientlocktokens) property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
 
@@ -43,7 +43,7 @@ You will derive your class from this class only if you need to host your server 
 
 **● applicationPath**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:24*
+*Defined in Extensibility/DavRequest.d.ts:31*
 
 Gets virtual application root path on the server.
 
@@ -56,12 +56,12 @@ ___
 
 **● clientLockTokens**: *`string`[]*
 
-*Defined in Extensibility/DavRequest.d.ts:66*
+*Defined in Extensibility/DavRequest.d.ts:78*
 
 Gets a list of lock tokens submitted by the client.
 
 #####
-*__description__*:   
+*__remarks__*:   
 ClientLockTokens property provides access to the list of lock tokens submitted by the client. These lock tokens were generated during the call to your [ILock.lock](ITHit.WebDAV.Server.Class2.ILock#lock) method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
 
 ___
@@ -71,7 +71,7 @@ ___
 
 **● contentEncoding**: *`any`*
 
-*Defined in Extensibility/DavRequest.d.ts:44*
+*Defined in Extensibility/DavRequest.d.ts:51*
 
 Gets the character set of the entity-body.
 
@@ -84,7 +84,7 @@ ___
 
 **● contentLength**: *`number`*
 
-*Defined in Extensibility/DavRequest.d.ts:49*
+*Defined in Extensibility/DavRequest.d.ts:56*
 
 Specifies the length, in bytes, of content sent by the client.
 
@@ -97,7 +97,7 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:39*
+*Defined in Extensibility/DavRequest.d.ts:46*
 
 Gets the MIME content type of the incoming request.
 
@@ -110,7 +110,7 @@ ___
 
 **● headers**: *`object`*
 
-*Defined in Extensibility/DavRequest.d.ts:34*
+*Defined in Extensibility/DavRequest.d.ts:41*
 
 Gets a collection of HTTP headers.
 
@@ -127,7 +127,7 @@ ___
 
 **● httpMethod**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:29*
+*Defined in Extensibility/DavRequest.d.ts:36*
 
 Gets the HTTP method specified by the client.
 
@@ -140,7 +140,7 @@ ___
 
 **● inputStream**: *`any`*
 
-*Defined in Extensibility/DavRequest.d.ts:54*
+*Defined in Extensibility/DavRequest.d.ts:61*
 
 Gets the contents of the incoming HTTP entity body.
 
@@ -153,7 +153,7 @@ ___
 
 **● rawUrl**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:14*
+*Defined in Extensibility/DavRequest.d.ts:21*
 
 Gets information about the URL of the current request.
 
@@ -166,7 +166,7 @@ ___
 
 **● urlPrefix**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:19*
+*Defined in Extensibility/DavRequest.d.ts:26*
 
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
 
@@ -179,7 +179,7 @@ ___
 
 **● userAgent**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:59*
+*Defined in Extensibility/DavRequest.d.ts:66*
 
 Gets the User-Agent header.
 

@@ -5,7 +5,7 @@
 Provides functionality for getting mime type by file extension.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 The [getMimeType](ITHit.WebDAV.Server.MimeType#getmimetype) static method of this class returns mime type by provided file extension. The class is usually utilized in implementation. The mime-type is returned in a Content-Type header with GET request. The set of values can be extended with using [extendTypesTable](ITHit.WebDAV.Server.MimeType#extendtypestable) method.
 
@@ -32,7 +32,7 @@ When deciding which action to perform when downloading a file some WebDAV client
 
 ▸ **extendTypesTable**(extension: *`string`*, mimeType: *`string`*): `void`
 
-*Defined in MimeType.d.ts:17*
+*Defined in MimeType.d.ts:26*
 
 Extends the list of content types or replaces existing value with a new one.
 
@@ -54,7 +54,7 @@ ___
 
 ▸ **getMimeType**(extension: *`string`*): `string`
 
-*Defined in MimeType.d.ts:25*
+*Defined in MimeType.d.ts:34*
 
 Returns the mime type corresponding to file extension.
 

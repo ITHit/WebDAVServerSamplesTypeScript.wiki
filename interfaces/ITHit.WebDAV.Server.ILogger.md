@@ -45,12 +45,12 @@ ___
 
 **● logFlags**: *[LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)*
 
-*Defined in ILogger.d.ts:21*
+*Defined in ILogger.d.ts:20*
 
 Logging flags.
 
 #####
-*__description__*:   
+*__remarks__*:   
 By default Engine does not log GET response body and PUT request body.
 
 ___
@@ -63,7 +63,7 @@ ___
 
 ▸ **logDebug**(message: *`string`*): `void`
 
-*Defined in ILogger.d.ts:28*
+*Defined in ILogger.d.ts:27*
 
 Logs message in debug mode.
 
@@ -84,7 +84,7 @@ ___
 
 ▸ **logError**(message: *`string`*, exception: *`any`*): `void`
 
-*Defined in ILogger.d.ts:36*
+*Defined in ILogger.d.ts:35*
 
 Logs message in error mode.
 

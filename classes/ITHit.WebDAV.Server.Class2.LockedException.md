@@ -96,12 +96,12 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[canGroupWith](ITHit.WebDAV.Server.DavException#cangroupwith)*
 
-*Defined in DavException.d.ts:60*
+*Defined in DavException.d.ts:78*
 
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
 
 #####
-*__description__*:   
+*__remarks__*:   
 This method shall return true if both exceptions would produce the same output in method not taking into account property name.
 
 **Parameters:**
@@ -118,7 +118,7 @@ ___
 
 ###  render
 
-▸ **render**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, renderContent: *`boolean`*): `any`
+▸ **render**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, renderContent: *`boolean`*): `Promise`<`void`>
 
 *Overrides [DavException](ITHit.WebDAV.Server.DavException).[render](ITHit.WebDAV.Server.DavException#render)*
 
@@ -136,23 +136,23 @@ Writes exception to the output writer.
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Instance of [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) . |
 | renderContent | `boolean` |  Whether contents shall be written to output. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 
 ___
 <a id="renderinline"></a>
 
 ###  renderInline
 
-▸ **renderInline**(writer: *`any`*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `any`
+▸ **renderInline**(writer: *`any`*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[renderInline](ITHit.WebDAV.Server.DavException#renderinline)*
 
-*Defined in DavException.d.ts:50*
+*Defined in DavException.d.ts:67*
 
 Writes exception as part of MultistatusException.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Only body shall be written. Text in [message](System.Exception#message) shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception. `]]>`
 
 **Parameters:**
@@ -162,7 +162,7 @@ Only body shall be written. Text in [message](System.Exception#message) shall be
 | writer | `any` |  (System.Xml.XmlWriter) to which to write exception. |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) . |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 
 ___
 

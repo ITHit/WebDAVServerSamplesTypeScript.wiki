@@ -5,7 +5,7 @@
 Exception which can be thrown by WebDAV interface implementations.
 
 #####
-*__description__*:   
+*__remarks__*:   
 There are some other exceptions derived from this one which contain specific fields, like [NeedPrivilegesException](ITHit.WebDAV.Server.Acl.NeedPrivilegesException) .
 
 ## Hierarchy
@@ -163,12 +163,12 @@ ___
 
 ▸ **canGroupWith**(other: *[DavException](ITHit.WebDAV.Server.DavException)*): `boolean`
 
-*Defined in DavException.d.ts:60*
+*Defined in DavException.d.ts:78*
 
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
 
 #####
-*__description__*:   
+*__remarks__*:   
 This method shall return true if both exceptions would produce the same output in method not taking into account property name.
 
 **Parameters:**
@@ -185,15 +185,17 @@ ___
 
 ###  render
 
-▸ **render**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, renderContent: *`boolean`*): `any`
+▸ **render**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, renderContent: *`boolean`*): `Promise`<`void`>
 
-*Defined in DavException.d.ts:41*
+*Defined in DavException.d.ts:52*
 
 Writes exception to the output writer.
 
 #####
-*__description__*:   
-Full response shall be formed, including HTTP status and headers. `Item must be checked out. ]]>`
+*__remarks__*:   
+Full response shall be formed, including HTTP status and headers. `<![CDATA[ HTTP/1.1 409 Conflict Content-Type: text/xml; charset="utf-8" Content-Length: 97`
+
+`<D:error xmlns:D="DAV:"> <D:must-be-checked-out/> <D:responsedescription>Item must be checked out. ]]>`
 
 **Parameters:**
 
@@ -203,21 +205,21 @@ Full response shall be formed, including HTTP status and headers. `Item must be 
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Instance of [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) . |
 | renderContent | `boolean` |  Some methods, like "HEAD" forbid any content in response, this parameter will be <c>false</c> in this case and nothing shall be written in the response. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 
 ___
 <a id="renderinline"></a>
 
 ###  renderInline
 
-▸ **renderInline**(writer: *`any`*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `any`
+▸ **renderInline**(writer: *`any`*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in DavException.d.ts:50*
+*Defined in DavException.d.ts:67*
 
 Writes exception as part of MultistatusException.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Only body shall be written. Text in [message](System.Exception#message) shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception. `]]>`
 
 **Parameters:**
@@ -227,7 +229,7 @@ Only body shall be written. Text in [message](System.Exception#message) shall be
 | writer | `any` |  (System.Xml.XmlWriter) to which to write exception. |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) . |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 
 ___
 

@@ -5,7 +5,7 @@
 Represents HTTP response.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 Usually you do not have to implement this class if you host your server in ASP.NET Core, ASP.NET, OWIN or HttpListener. The library provides ready to use WebDAV context, request and response implementrations for each of the ablove environments.
 
@@ -42,7 +42,7 @@ You will derive your class from this class only if you need to host your server 
 
 **● contentEncoding**: *`any`*
 
-*Defined in Extensibility/DavResponse.d.ts:29*
+*Defined in Extensibility/DavResponse.d.ts:34*
 
 Sets the HTTP character set of the output stream.
 
@@ -55,7 +55,7 @@ ___
 
 **● contentLength**: *`number`*
 
-*Defined in Extensibility/DavResponse.d.ts:34*
+*Defined in Extensibility/DavResponse.d.ts:39*
 
 Sets the content length of the output stream.
 
@@ -68,7 +68,7 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in Extensibility/DavResponse.d.ts:24*
+*Defined in Extensibility/DavResponse.d.ts:29*
 
 Sets the HTTP MIME type of the output stream.
 
@@ -81,12 +81,12 @@ ___
 
 **● isClientConnected**: *`boolean`*
 
-*Defined in Extensibility/DavResponse.d.ts:46*
+*Defined in Extensibility/DavResponse.d.ts:50*
 
 Gets a valus indicating whether client is still connected.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Most probably this property will be refreshed only when some data fails to send to client.
 
 ___
@@ -96,7 +96,7 @@ ___
 
 **● outputStream**: *`any`*
 
-*Defined in Extensibility/DavResponse.d.ts:39*
+*Defined in Extensibility/DavResponse.d.ts:44*
 
 Enables binary output to the outgoing HTTP content body.
 
@@ -109,7 +109,7 @@ ___
 
 **● statusCode**: *`number`*
 
-*Defined in Extensibility/DavResponse.d.ts:14*
+*Defined in Extensibility/DavResponse.d.ts:19*
 
 Gets or sets the HTTP status code of the output returned to the client.
 
@@ -122,7 +122,7 @@ ___
 
 **● statusDescription**: *`string`*
 
-*Defined in Extensibility/DavResponse.d.ts:19*
+*Defined in Extensibility/DavResponse.d.ts:24*
 
 Sets the HTTP status string of the output returned to the client.
 
@@ -138,7 +138,7 @@ ___
 
 ▸ **addHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:54*
+*Defined in Extensibility/DavResponse.d.ts:58*
 
 Adds the specified header and value to the HTTP headers for this response.
 
@@ -160,7 +160,7 @@ ___
 
 ▸ **clear**(): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:59*
+*Defined in Extensibility/DavResponse.d.ts:63*
 
 Clears all content output from the buffer stream.
 

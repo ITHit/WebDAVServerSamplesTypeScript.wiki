@@ -66,12 +66,12 @@ ___
 
 **● totalNumber**: *`number`*
 
-*Defined in Paging/PageResults.d.ts:24*
+*Defined in Paging/PageResults.d.ts:23*
 
 Total number of items in the folder or in search results.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 This number can be used by the client application to display number of pages available.
 

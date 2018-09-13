@@ -41,7 +41,7 @@ ___
 
 ###  setFileAttributes
 
-▸ **setFileAttributes**(value: *`number`*): `any`
+▸ **setFileAttributes**(value: *`number`*): `Promise`<`void`>
 
 *Defined in MicrosoftExtensions/IMsItem.d.ts:27*
 
@@ -62,7 +62,7 @@ Updates file attributes.
 | ------ | ------ | ------ |
 | value | `number` |  File attributes. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 .
 
 ___

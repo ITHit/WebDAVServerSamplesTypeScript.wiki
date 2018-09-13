@@ -5,7 +5,7 @@
 Implemented on files and folders to report upload progress.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 This interface should be implemented on files that can provide upload progress information to client application. Optionally it can be implemented on folder items.
 
@@ -49,18 +49,18 @@ If item does not support upload-progress report and server is based on IT Hit We
 
 ▸ **getUploadProgress**(): `Promise`<[IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]>
 
-*Defined in ResumableUpload/IUploadProgress.d.ts:21*
+*Defined in ResumableUpload/IUploadProgress.d.ts:76*
 
 Gets IEnumerable with items that are being uploaded to this item subtree.
 
 #####
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
-
-*__description__*:   
+*__remarks__*:   
 
 Returns [IEnumerable`1](System.Collections.Generic.IEnumerable%601) with a single item if implemented on file items. Return all items that are being uploaded to this subtree if implemented on folder items.
 
 Engine calls [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) , [IResumableUpload.lastChunkSaved](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload#lastchunksaved) , [IResumableUpload.bytesUploaded](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload#bytesuploaded) , [IResumableUpload.totalContentLength](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload#totalcontentlength) and returns this information to client.
+
+*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
 
 **Returns:** `Promise`<[IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]>
 Information about upload progress.

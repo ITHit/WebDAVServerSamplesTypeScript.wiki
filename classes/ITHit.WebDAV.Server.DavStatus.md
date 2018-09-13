@@ -54,7 +54,7 @@ Represents HTTP status code with description.
 
 **● code**: *`number`*
 
-*Defined in DavStatus.d.ts:133*
+*Defined in DavStatus.d.ts:132*
 
 HTTP status code.
 
@@ -67,7 +67,7 @@ ___
 
 **● description**: *`string`*
 
-*Defined in DavStatus.d.ts:138*
+*Defined in DavStatus.d.ts:137*
 
 Status description.
 
@@ -80,7 +80,7 @@ ___
 
 **● httpString**: *`string`*
 
-*Defined in DavStatus.d.ts:143*
+*Defined in DavStatus.d.ts:142*
 
 Formats status as HTTP string.
 
@@ -158,7 +158,7 @@ ___
 
 **● FOUND**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:121*
+*Defined in DavStatus.d.ts:120*
 
 The requested resource resides temporarily under a different URI.
 
@@ -171,7 +171,7 @@ ___
 
 **● INSUFFICIENT_STORAGE**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:128*
+*Defined in DavStatus.d.ts:127*
 
 The 507 (Insufficient Storage) status code means the method could not be performed on the resource because the server is unable to store the representation needed to successfully complete the request.
 
@@ -210,12 +210,12 @@ ___
 
 **● MOVED_PERMANENTLY**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:116*
+*Defined in DavStatus.d.ts:115*
 
 The requested resource resides permanently under a different URI.
 
 #####
-*__description__*:   
+*__remarks__*:   
 The requested resource has been assigned a new permanent URI and any future references to this resource SHOULD use one of the returned URIs. Clients with link editing capabilities ought to automatically re-link references to the Request-URI to one or more of the new references returned by the server, where possible. This response is cacheable unless indicated otherwise.
 
 ___
@@ -373,7 +373,7 @@ ___
 
 ▸ **equals**(obj: *`any`*): `boolean`
 
-*Defined in DavStatus.d.ts:151*
+*Defined in DavStatus.d.ts:150*
 
 Indicates whether the current object is equal to another object of the same type.
 
@@ -388,7 +388,7 @@ Indicates whether the current object is equal to another object of the same type
 **Returns:** `boolean`
 true if the current object is equal to the <paramref name="other" /> parameter; otherwise, false.
 
-*Defined in DavStatus.d.ts:159*
+*Defined in DavStatus.d.ts:158*
 
 Indicates whether this instance and a specified object are equal.
 
@@ -410,7 +410,7 @@ ___
 
 ▸ **getHashCode**(): `number`
 
-*Defined in DavStatus.d.ts:166*
+*Defined in DavStatus.d.ts:165*
 
 Returns the hash code for this instance.
 

@@ -5,7 +5,7 @@
 Encodes/Decodes url parts.
 
 #####
-*__description__*:   
+*__remarks__*:   
 This class shall be used to encode/decode parts of urls. Unlike class provided with .Net, this class encodes ' '(space) as %2b.
 
 ## Hierarchy
@@ -29,7 +29,7 @@ This class shall be used to encode/decode parts of urls. Unlike class provided w
 
 ▸ **decodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.d.ts:25*
+*Defined in EncodeUtil.d.ts:24*
 
 Decodes url part.
 
@@ -51,7 +51,7 @@ ___
 
 ▸ **encodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.d.ts:17*
+*Defined in EncodeUtil.d.ts:16*
 
 Encodes url part.
 

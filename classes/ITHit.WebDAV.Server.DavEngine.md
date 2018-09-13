@@ -5,7 +5,7 @@
 The DavEngine class provides the core implementation for WebDAV engine.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) , [IFolder](ITHit.WebDAV.Server.Class1.IFolder) , [IFile](ITHit.WebDAV.Server.Class1.IFile) and other) and finally generates XML response.
 
@@ -51,7 +51,7 @@ All updates invoked within one request execution shall be inside a single transa
 
 **● allowOffice12Versioning**: *`boolean`*
 
-*Defined in DavEngine.d.ts:71*
+*Defined in DavEngine.d.ts:114*
 
 Result of DocsGenerator activity
 
@@ -62,12 +62,12 @@ ___
 
 **● autoPutUnderVersionControl**: *`boolean`*
 
-*Defined in DavEngine.d.ts:45*
+*Defined in DavEngine.d.ts:90*
 
 Determines if placing file under version control is automatic.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Boolean value indicating if items must be put under version control before content or properties update. Default is **true**.
 
 Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
@@ -81,12 +81,12 @@ ___
 
 **● calculateContentLength**: *`boolean`*
 
-*Defined in DavEngine.d.ts:31*
+*Defined in DavEngine.d.ts:62*
 
 Indicates if response content length is calculated. Default is **true**.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 If this property is set to **true** engine will calculate output content length and set [DavResponse.contentLength](ITHit.WebDAV.Server.Extensibility.DavResponse#contentlength) property before returning from [run](ITHit.WebDAV.Server.DavEngine#run) method. If you would like to send chunked responses you must set this property to **false**.
 
@@ -103,7 +103,7 @@ ___
 
 **● contentEncoding**: *`any`*
 
-*Defined in DavEngine.d.ts:50*
+*Defined in DavEngine.d.ts:95*
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
 
@@ -116,12 +116,12 @@ ___
 
 **● corsAllowedFor**: *`string`*
 
-*Defined in DavEngine.d.ts:38*
+*Defined in DavEngine.d.ts:77*
 
 Enables or disables CORS.
 
 #####
-*__description__*:   
+*__remarks__*:   
 
 If this property is set to _CORS will be enabled for in all domains. In this case, if the **Origin** request header is available the Engine will extract the value of the **Origin** header and set the **Access-Control-Allow-Origin** header to the value of the **Origin** header. If **Origin** header is not available the **Access-Control-Allow-Origin** header will be set to '_'.
 
@@ -136,12 +136,12 @@ ___
 
 **● license**: *`string`*
 
-*Defined in DavEngine.d.ts:24*
+*Defined in DavEngine.d.ts:38*
 
 Gets or sets the license text.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Make sure you do not make any changes in Data and Signature tags as license validation will fail in this case.
 
 ___
@@ -151,12 +151,12 @@ ___
 
 **● logger**: *[ILogger](ITHit.WebDAV.Server.ILogger)*
 
-*Defined in DavEngine.d.ts:64*
+*Defined in DavEngine.d.ts:107*
 
 [ILogger](ITHit.WebDAV.Server.ILogger) instance which engine will use for logging.
 
 #####
-*__description__*:   
+*__remarks__*:   
 By default this is [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl) .
 
 ___
@@ -166,7 +166,7 @@ ___
 
 **● outputXmlFormatting**: *`boolean`*
 
-*Defined in DavEngine.d.ts:69*
+*Defined in DavEngine.d.ts:112*
 
 Specifies whether XML written to the output will be formatted. Default is **false**.
 
@@ -179,12 +179,12 @@ ___
 
 **● useFullUris**: *`boolean`*
 
-*Defined in DavEngine.d.ts:57*
+*Defined in DavEngine.d.ts:101*
 
 Specifies whether engine shall use full or relative urls. Default is **true**.
 
 #####
-*__description__*:   
+*__remarks__*:   
 By default full urls are used.
 
 ___
@@ -197,12 +197,12 @@ ___
 
 ▸ **registerMethodHandler**(method: *`string`*, handler: *[IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)*): [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
 
-*Defined in DavEngine.d.ts:81*
+*Defined in DavEngine.d.ts:126*
 
 Registers custom method handler.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Using this method you can register custom method handler to be called by the engine. If the handler for the specified method was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -222,12 +222,12 @@ ___
 
 ▸ **registerOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)*): [IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)
 
-*Defined in DavEngine.d.ts:101*
+*Defined in DavEngine.d.ts:151*
 
 Registers custom options handler.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Using this method you can register custom options handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -247,12 +247,12 @@ ___
 
 ▸ **registerPropertyHandler**(propName: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, handler: *[IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)*): [IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)
 
-*Defined in DavEngine.d.ts:91*
+*Defined in DavEngine.d.ts:139*
 
 Registers custom property handler.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Property handler allows formatting of property values to XML and reading property values from XML. Using this method you can register custom property handler to be called by the engine. If the handler for the specified property was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -272,12 +272,12 @@ ___
 
 ▸ **registerReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)*): [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
 
-*Defined in DavEngine.d.ts:112*
+*Defined in DavEngine.d.ts:164*
 
 Registers custom report handler.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Using this method you can register custom report handler to be called by the engine. If the handler for the specified token was already defined it is returned from this method. The original handler can be saved and called later from your custom handler.
 
 **Parameters:**
@@ -296,14 +296,14 @@ ___
 
 ###  run
 
-▸ **run**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `any`
+▸ **run**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in DavEngine.d.ts:121*
+*Defined in DavEngine.d.ts:174*
 
 Processes WebDAV request and generates WebDAV response.
 
 #####
-*__description__*:   
+*__remarks__*:   
 You must call Run method in each request to your WebDAV server passing your context class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) as input parameter.
 
 **Parameters:**
@@ -312,7 +312,7 @@ You must call Run method in each request to your WebDAV server passing your cont
 | ------ | ------ | ------ |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of your context class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) class. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 .
 
 ___

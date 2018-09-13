@@ -5,7 +5,7 @@
 Provides point of extension to PROPFIND, PROPPATCH requests.
 
 #####
-*__description__*:   
+*__remarks__*:   
 If you need to implement your own live property, implement this interface and register it with [DavEngine.registerPropertyHandler](ITHit.WebDAV.Server.DavEngine#registerpropertyhandler) method. Engine will call this handler when it needs to read/write the property.
 
 ## Hierarchy
@@ -35,7 +35,7 @@ If you need to implement your own live property, implement this interface and re
 
 **● includeInAllProp**: *`boolean`*
 
-*Defined in Extensibility/IPropertyHandler.d.ts:22*
+*Defined in Extensibility/IPropertyHandler.d.ts:23*
 
 Gets a value indicating whether the property shall be included in 'allprop' response.
 
@@ -48,7 +48,7 @@ ___
 
 **● isReadonly**: *`boolean`*
 
-*Defined in Extensibility/IPropertyHandler.d.ts:17*
+*Defined in Extensibility/IPropertyHandler.d.ts:18*
 
 Gets a value indicating whether the property is readonly and cannot be updated.
 
@@ -64,7 +64,7 @@ ___
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IPropertyHandler.d.ts:51*
+*Defined in Extensibility/IPropertyHandler.d.ts:53*
 
 Determines whether this property can be set/retrieved form an item.
 
@@ -84,9 +84,9 @@ ___
 
 ###  update
 
-▸ **update**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, value: *`any`*): `any`
+▸ **update**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, value: *`any`*): `Promise`<`void`>
 
-*Defined in Extensibility/IPropertyHandler.d.ts:43*
+*Defined in Extensibility/IPropertyHandler.d.ts:45*
 
 Updates value of property.
 
@@ -100,7 +100,7 @@ Updates value of property.
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item in which to update property. |
 | value | `any` |  Xml with property value. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 .
 
 ___
@@ -108,14 +108,14 @@ ___
 
 ###  write
 
-▸ **write**(writer: *`any`*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `any`
+▸ **write**(writer: *`any`*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in Extensibility/IPropertyHandler.d.ts:33*
+*Defined in Extensibility/IPropertyHandler.d.ts:35*
 
 Writes property value to xml writer.
 
 #####
-*__description__*:   
+*__remarks__*:   
 Property writer shall retrieve and validate all values first and only then write anything to writer. Otherwise exception may be thrown while retrieving properties and output XML will be broken.
 
 **Parameters:**
@@ -126,7 +126,7 @@ Property writer shall retrieve and validate all values first and only then write
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item for which to retrieve property. |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Context. |
 
-**Returns:** `any`
+**Returns:** `Promise`<`void`>
 .
 
 ___

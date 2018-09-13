@@ -5,7 +5,7 @@
 Level of lock.
 
 #####
-*__description__*:   
+*__remarks__*:   
 If a user sets an exclusive lock, other users will not be able to set any locks. If a user sets shared lock other users will be able to set only shared lock on the item. There could be only 1 exclusive lock set on an item or it can have 1 or more shared locks.
 
 ## Index
@@ -25,7 +25,7 @@ If a user sets an exclusive lock, other users will not be able to set any locks.
 
 **Exclusive**:  = 1
 
-*Defined in Class2/LockLevel.d.ts:10*
+*Defined in Class2/LockLevel.d.ts:11*
 
 ___
 <a id="shared"></a>
@@ -34,7 +34,7 @@ ___
 
 **Shared**:  = 0
 
-*Defined in Class2/LockLevel.d.ts:9*
+*Defined in Class2/LockLevel.d.ts:10*
 
 ___
 

@@ -31,7 +31,7 @@ Result of [ILock.refreshLock](ITHit.WebDAV.Server.Class2.ILock#refreshlock) oper
 
 ###  constructor
 
-⊕ **new RefreshLockResult**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, timeOut: *`any`*, owner: *`string`*): [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
+⊕ **new RefreshLockResult**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, timeOut: *`Date`*, owner: *`string`*): [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
 
 *Defined in Class2/RefreshLockResult.d.ts:9*
 
@@ -41,7 +41,7 @@ Result of [ILock.refreshLock](ITHit.WebDAV.Server.Class2.ILock#refreshlock) oper
 | ------ | ------ |
 | level | [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) |
 | isDeep | `boolean` |
-| timeOut | `any` |
+| timeOut | `Date` |
 | owner | `string` |
 
 **Returns:** [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
@@ -93,7 +93,7 @@ ___
 
 ###  timeOut
 
-**● timeOut**: *`any`*
+**● timeOut**: *`Date`*
 
 *Defined in Class2/RefreshLockResult.d.ts:25*
 
