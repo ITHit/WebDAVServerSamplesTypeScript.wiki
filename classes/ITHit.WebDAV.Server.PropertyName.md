@@ -63,7 +63,7 @@ Describes property name.
 
 **● name**: *`string`*
 
-*Defined in PropertyName.d.ts:164*
+*Defined in PropertyName.d.ts:171*
 
 Property local name.
 
@@ -76,7 +76,7 @@ ___
 
 **● namespace**: *`string`*
 
-*Defined in PropertyName.d.ts:159*
+*Defined in PropertyName.d.ts:166*
 
 Property namespace.
 
@@ -89,7 +89,7 @@ ___
 
 **● ACL**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:17*
+*Defined in PropertyName.d.ts:24*
 
 Refers to [IAclHierarchyItem.getAcl](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getacl) / [IAclHierarchyItem.setAcl](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#setacl) .
 
@@ -102,7 +102,7 @@ ___
 
 **● ACL_RESTRICTIONS**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:22*
+*Defined in PropertyName.d.ts:29*
 
 Refers to [IAclHierarchyItem.getAclRestrictions](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getaclrestrictions) .
 
@@ -115,7 +115,7 @@ ___
 
 **● ALTERNATE_URI_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:27*
+*Defined in PropertyName.d.ts:34*
 
 Is not supported.
 
@@ -128,7 +128,7 @@ ___
 
 **● AUTO_VERSION**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:129*
+*Defined in PropertyName.d.ts:136*
 
 Refers to [IVersionableItem.getAutoVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#getautoversion)
 
@@ -141,7 +141,7 @@ ___
 
 **● COMMENT**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:37*
+*Defined in PropertyName.d.ts:44*
 
 Refers to [IDeltaVItem.getComment](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#getcomment) .
 
@@ -154,7 +154,7 @@ ___
 
 **● CREATIONDATE**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:42*
+*Defined in PropertyName.d.ts:49*
 
 Refers to [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created) .
 
@@ -167,7 +167,7 @@ ___
 
 **● CREATOR_DISPLAYNAME**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:47*
+*Defined in PropertyName.d.ts:54*
 
 Refers to [IDeltaVItem.getCreatorDisplayName](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#getcreatordisplayname) .
 
@@ -180,7 +180,7 @@ ___
 
 **● CURRENT_USER_PRINCIPAL**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:144*
+*Defined in PropertyName.d.ts:151*
 
 Refers to .
 
@@ -193,7 +193,7 @@ ___
 
 **● CURRENT_USER_PRIVILEGE_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:52*
+*Defined in PropertyName.d.ts:59*
 
 Refers to [IAclHierarchyItem.getCurrentUserPrivilegeSet](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getcurrentuserprivilegeset) .
 
@@ -206,7 +206,7 @@ ___
 
 **● DISPLAYNAME**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:57*
+*Defined in PropertyName.d.ts:64*
 
 Not currently implemented.
 
@@ -219,7 +219,7 @@ ___
 
 **● GETCONTENTLANGUAGE**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:62*
+*Defined in PropertyName.d.ts:69*
 
 Not currently implemented.
 
@@ -232,7 +232,7 @@ ___
 
 **● GETCONTENTLENGTH**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:67*
+*Defined in PropertyName.d.ts:74*
 
 Refers to [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) .
 
@@ -245,7 +245,7 @@ ___
 
 **● GETCONTENTTYPE**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:72*
+*Defined in PropertyName.d.ts:79*
 
 Refers to [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) .
 
@@ -258,7 +258,7 @@ ___
 
 **● GETCTAG**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:124*
+*Defined in PropertyName.d.ts:131*
 
 Result of DocsGenerator activity
 
@@ -269,7 +269,7 @@ ___
 
 **● GETETAG**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:32*
+*Defined in PropertyName.d.ts:39*
 
 Refers to [IContent.etag](ITHit.WebDAV.Server.IContent#etag) .
 
@@ -282,7 +282,7 @@ ___
 
 **● GETLASTMODIFIED**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:77*
+*Defined in PropertyName.d.ts:84*
 
 Refers to [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified) .
 
@@ -295,7 +295,7 @@ ___
 
 **● GROUP**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:82*
+*Defined in PropertyName.d.ts:89*
 
 Refers to [IAclHierarchyItem.getGroup](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getgroup) .
 
@@ -308,7 +308,7 @@ ___
 
 **● GROUP_MEMBERSHIP**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:92*
+*Defined in PropertyName.d.ts:99*
 
 Refers to [IPrincipal.getGroupMembership](ITHit.WebDAV.Server.Acl.IPrincipal#getgroupmembership) .
 
@@ -321,7 +321,7 @@ ___
 
 **● GROUP_MEMBER_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:87*
+*Defined in PropertyName.d.ts:94*
 
 Refers to [IPrincipal.getGroupMembers](ITHit.WebDAV.Server.Acl.IPrincipal#getgroupmembers) .
 
@@ -334,7 +334,7 @@ ___
 
 **● INHERITED_ACL_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:97*
+*Defined in PropertyName.d.ts:104*
 
 Refers to [IAclHierarchyItem.getInheritedAclSet](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getinheritedaclset) .
 
@@ -347,7 +347,7 @@ ___
 
 **● LOCKDISCOVERY**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:102*
+*Defined in PropertyName.d.ts:109*
 
 Refers to [ILock.getActiveLocks](ITHit.WebDAV.Server.Class2.ILock#getactivelocks) .
 
@@ -360,7 +360,7 @@ ___
 
 **● OWNER**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:107*
+*Defined in PropertyName.d.ts:114*
 
 Refers to [IAclHierarchyItem.getOwner](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getowner) .
 
@@ -373,7 +373,7 @@ ___
 
 **● PRINCIPAL_COLLECTION_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:112*
+*Defined in PropertyName.d.ts:119*
 
 Refers to [IAclHierarchyItem.getPrincipalCollectionSet](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getprincipalcollectionset) .
 
@@ -386,7 +386,7 @@ ___
 
 **● PRINCIPAL_URL**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:117*
+*Defined in PropertyName.d.ts:124*
 
 Is not directly supported. Is the same as [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) .
 
@@ -399,7 +399,7 @@ ___
 
 **● QUOTA_AVAILABLE_BYTES**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:154*
+*Defined in PropertyName.d.ts:161*
 
 Refers to [IQuota.getAvailableBytes](ITHit.WebDAV.Server.Quota.IQuota#getavailablebytes) .
 
@@ -412,7 +412,7 @@ ___
 
 **● QUOTA_USED_BYTES**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:149*
+*Defined in PropertyName.d.ts:156*
 
 Refers to [IQuota.getUsedBytes](ITHit.WebDAV.Server.Quota.IQuota#getusedbytes) .
 
@@ -425,7 +425,7 @@ ___
 
 **● SUPPORTED_PRIVILEDGE_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:122*
+*Defined in PropertyName.d.ts:129*
 
 Refers to [IAclHierarchyItem.getSupportedPrivilegeSet](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getsupportedprivilegeset) .
 
@@ -438,7 +438,7 @@ ___
 
 **● SUPPORTED_PRIVILEGE_SET**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:139*
+*Defined in PropertyName.d.ts:146*
 
 Refers to [IAclHierarchyItem.getSupportedPrivilegeSet](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#getsupportedprivilegeset)
 
@@ -451,7 +451,7 @@ ___
 
 **● VERSION_HISTORY**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:134*
+*Defined in PropertyName.d.ts:141*
 
 Refers to [IVersionableItem.versionHistory](ITHit.WebDAV.Server.DeltaV.IVersionableItem#versionhistory)
 
@@ -464,7 +464,7 @@ ___
 
 **● VERSION_NAME**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyName.d.ts:12*
+*Defined in PropertyName.d.ts:19*
 
 Refers to [IVersion.versionName](ITHit.WebDAV.Server.DeltaV.IVersion#versionname) .
 
@@ -482,7 +482,7 @@ ___
 
 ▸ **equals**(obj: *`any`*): `boolean`
 
-*Defined in PropertyName.d.ts:179*
+*Defined in PropertyName.d.ts:186*
 
 Determines if two property names are equal.
 
@@ -497,7 +497,7 @@ Determines if two property names are equal.
 **Returns:** `boolean`
 <c>true</c> if property names are equal.
 
-*Defined in PropertyName.d.ts:187*
+*Defined in PropertyName.d.ts:194*
 
 Determines if two property names are equal.
 
@@ -519,7 +519,7 @@ ___
 
 ▸ **getHashCode**(): `number`
 
-*Defined in PropertyName.d.ts:194*
+*Defined in PropertyName.d.ts:201*
 
 Returns the hash code for this instance.
 
@@ -535,7 +535,7 @@ ___
 
 ▸ **toString**(): `string`
 
-*Defined in PropertyName.d.ts:171*
+*Defined in PropertyName.d.ts:178*
 
 Returns property name as string.
 

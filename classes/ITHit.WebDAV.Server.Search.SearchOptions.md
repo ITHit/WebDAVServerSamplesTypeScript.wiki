@@ -27,7 +27,7 @@ Represents DASL search parameters.
 
 **● searchContent**: *`boolean`*
 
-*Defined in Search/SearchOptions.d.ts:12*
+*Defined in Search/SearchOptions.d.ts:19*
 
 Gets the value indicating that the search is performed in a file content.
 
@@ -40,7 +40,7 @@ ___
 
 **● searchName**: *`boolean`*
 
-*Defined in Search/SearchOptions.d.ts:17*
+*Defined in Search/SearchOptions.d.ts:24*
 
 Gets the value indicating that the search is performed in a file name.
 

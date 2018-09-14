@@ -61,7 +61,7 @@ Internet Explorer 9 and earlier limitations is unable to randomly read file cont
 
 **● bytesUploaded**: *`number`*
 
-*Defined in ResumableUpload/IResumableUpload.d.ts:38*
+*Defined in ResumableUpload/IResumableUpload.d.ts:44*
 
 Amount of bytes successfully saved to your storage.
 
@@ -79,7 +79,7 @@ ___
 
 **● lastChunkSaved**: *`Date`*
 
-*Defined in ResumableUpload/IResumableUpload.d.ts:29*
+*Defined in ResumableUpload/IResumableUpload.d.ts:35*
 
 The date and time when the last chunk of file was saved in your storage.
 
@@ -94,7 +94,7 @@ ___
 
 **● totalContentLength**: *`number`*
 
-*Defined in ResumableUpload/IResumableUpload.d.ts:47*
+*Defined in ResumableUpload/IResumableUpload.d.ts:53*
 
 Total file size that is being uploaded.
 
@@ -117,7 +117,7 @@ ___
 
 ▸ **cancelUpload**(): `Promise`<`void`>
 
-*Defined in ResumableUpload/IResumableUpload.d.ts:67*
+*Defined in ResumableUpload/IResumableUpload.d.ts:73*
 
 In this method implementation you can delete partially uploaded file.
 

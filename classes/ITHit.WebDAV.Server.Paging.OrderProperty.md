@@ -27,7 +27,7 @@ Represents property used for sorting in ascending or descending order.
 
 **● ascending**: *`boolean`*
 
-*Defined in Paging/OrderProperty.d.ts:19*
+*Defined in Paging/OrderProperty.d.ts:25*
 
 Order direction.
 
@@ -40,7 +40,7 @@ ___
 
 **● property**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in Paging/OrderProperty.d.ts:14*
+*Defined in Paging/OrderProperty.d.ts:20*
 
 Property name.
 

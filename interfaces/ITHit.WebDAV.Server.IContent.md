@@ -35,7 +35,7 @@ Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Cla
 
 **● contentLength**: *`number`*
 
-*Defined in IContent.d.ts:26*
+*Defined in IContent.d.ts:33*
 
 Gets the size of the file content in bytes.
 
@@ -53,7 +53,7 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in IContent.d.ts:20*
+*Defined in IContent.d.ts:27*
 
 Gets the media type of the file.
 
@@ -71,7 +71,7 @@ ___
 
 **● etag**: *`string`*
 
-*Defined in IContent.d.ts:39*
+*Defined in IContent.d.ts:46*
 
 Gets entity tag - string that identifies current state of resource's content.
 
@@ -94,7 +94,7 @@ ___
 
 ▸ **read**(output: *`any`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
 
-*Defined in IContent.d.ts:60*
+*Defined in IContent.d.ts:67*
 
 Reads the file content from the repository and writes it to the specified stream.
 
@@ -127,7 +127,7 @@ ___
 
 ▸ **write**(content: *`any`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
-*Defined in IContent.d.ts:62*
+*Defined in IContent.d.ts:69*
 
 Result of DocsGenerator activity
 

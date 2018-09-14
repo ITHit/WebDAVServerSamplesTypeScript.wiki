@@ -29,15 +29,15 @@ Represents a sinle page results returned from the and methods.
 
 ###  constructor
 
-⊕ **new PageResults**(page: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)[]*, totalNumber: *`number`*): [PageResults](ITHit.WebDAV.Server.Paging.PageResults)
+⊕ **new PageResults**(page: *`IEnumerable`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>*, totalNumber: *`number`*): [PageResults](ITHit.WebDAV.Server.Paging.PageResults)
 
-*Defined in Paging/PageResults.d.ts:9*
+*Defined in Paging/PageResults.d.ts:15*
 
 **Parameters:**
 
 | Param | Type |
 | ------ | ------ |
-| page | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)[] |
+| page | `IEnumerable`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)> |
 | totalNumber | `number` |
 
 **Returns:** [PageResults](ITHit.WebDAV.Server.Paging.PageResults)
@@ -50,9 +50,9 @@ ___
 
 ###  page
 
-**● page**: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)[]*
+**● page**: *`IEnumerable`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>*
 
-*Defined in Paging/PageResults.d.ts:17*
+*Defined in Paging/PageResults.d.ts:23*
 
 Items that correspond to the requested page and sorting.
 
@@ -66,7 +66,7 @@ ___
 
 **● totalNumber**: *`number`*
 
-*Defined in Paging/PageResults.d.ts:23*
+*Defined in Paging/PageResults.d.ts:29*
 
 Total number of items in the folder or in search results.
 

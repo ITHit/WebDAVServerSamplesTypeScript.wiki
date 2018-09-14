@@ -33,7 +33,7 @@ Describes one property associated with hierarchy item object.
 
 ⊕ **new PropertyValue**(name: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, value: *`string`*): [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
-*Defined in PropertyValue.d.ts:9*
+*Defined in PropertyValue.d.ts:15*
 
 **Parameters:**
 
@@ -43,7 +43,7 @@ Describes one property associated with hierarchy item object.
 
 **Returns:** [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
-*Defined in PropertyValue.d.ts:10*
+*Defined in PropertyValue.d.ts:16*
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ ___
 
 **● qualifiedName**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyValue.d.ts:21*
+*Defined in PropertyValue.d.ts:27*
 
 Name of the property.
 
@@ -77,7 +77,7 @@ ___
 
 **● value**: *`string`*
 
-*Defined in PropertyValue.d.ts:16*
+*Defined in PropertyValue.d.ts:22*
 
 The value of the property.
 

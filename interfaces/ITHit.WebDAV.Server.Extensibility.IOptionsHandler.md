@@ -28,7 +28,7 @@ If you need to implement your own extension to WebDAV and add token to DAV heade
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IOptionsHandler.d.ts:23*
+*Defined in Extensibility/IOptionsHandler.d.ts:29*
 
 The method is called to determine if the option is available for the item and shall be enlisted in DAV header for OPTIONS response.
 

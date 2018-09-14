@@ -32,7 +32,7 @@ Engine uses this interface to perform logging.
 
 **● isDebugEnabled**: *`boolean`*
 
-*Defined in ILogger.d.ts:14*
+*Defined in ILogger.d.ts:20*
 
 Determines whether debug mode is enabled.
 
@@ -45,7 +45,7 @@ ___
 
 **● logFlags**: *[LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)*
 
-*Defined in ILogger.d.ts:20*
+*Defined in ILogger.d.ts:26*
 
 Logging flags.
 
@@ -63,7 +63,7 @@ ___
 
 ▸ **logDebug**(message: *`string`*): `void`
 
-*Defined in ILogger.d.ts:27*
+*Defined in ILogger.d.ts:33*
 
 Logs message in debug mode.
 
@@ -82,9 +82,9 @@ ___
 
 ###  logError
 
-▸ **logError**(message: *`string`*, exception: *`any`*): `void`
+▸ **logError**(message: *`string`*, exception: *`Exception`*): `void`
 
-*Defined in ILogger.d.ts:35*
+*Defined in ILogger.d.ts:41*
 
 Logs message in error mode.
 
@@ -95,7 +95,7 @@ Logs message in error mode.
 | Param | Type | Description |
 | ------ | ------ | ------ |
 | message | `string` |  Message to be logged. |
-| exception | `any` |  Exception to be logged. |
+| exception | `Exception` |  Exception to be logged. |
 
 **Returns:** `void`
 

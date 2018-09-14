@@ -47,9 +47,9 @@ If item does not support upload-progress report and server is based on IT Hit We
 
 ###  getUploadProgress
 
-▸ **getUploadProgress**(): `Promise`<[IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]>
+▸ **getUploadProgress**(): `Promise`<`IEnumerable`<[IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)>>
 
-*Defined in ResumableUpload/IUploadProgress.d.ts:76*
+*Defined in ResumableUpload/IUploadProgress.d.ts:82*
 
 Gets IEnumerable with items that are being uploaded to this item subtree.
 
@@ -62,7 +62,7 @@ Engine calls [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) , [I
 
 *__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
 
-**Returns:** `Promise`<[IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]>
+**Returns:** `Promise`<`IEnumerable`<[IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)>>
 Information about upload progress.
 
 ___

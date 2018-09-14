@@ -43,7 +43,7 @@ Shall be thrown if quota limits are exceeded or there is no physical space left.
 
 *Overrides [DavException](ITHit.WebDAV.Server.DavException).[constructor](ITHit.WebDAV.Server.DavException#constructor)*
 
-*Defined in Quota/InsufficientStorageException.d.ts:10*
+*Defined in Quota/InsufficientStorageException.d.ts:16*
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[code](ITHit.WebDAV.Server.DavException#code)*
 
-*Defined in DavException.d.ts:31*
+*Defined in DavException.d.ts:37*
 
 HTTP status code and description that will be sent to client.
 
@@ -81,7 +81,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[errorDetails](ITHit.WebDAV.Server.DavException#errordetails)*
 
-*Defined in DavException.d.ts:26*
+*Defined in DavException.d.ts:32*
 
 Contains XML element name and namespace which will be written to the response body. It provides more information about error which can be interpreted by clients.
 
@@ -94,7 +94,7 @@ ___
 
 **● QUOTA_NOT_EXCEEDED**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in Quota/InsufficientStorageException.d.ts:16*
+*Defined in Quota/InsufficientStorageException.d.ts:22*
 
 Quota was exceeded.
 
@@ -107,7 +107,7 @@ ___
 
 **● SUFFICIENT_DISK_SPACE**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in Quota/InsufficientStorageException.d.ts:21*
+*Defined in Quota/InsufficientStorageException.d.ts:27*
 
 There is insufficient physical space to execute the request.
 
@@ -125,7 +125,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[canGroupWith](ITHit.WebDAV.Server.DavException#cangroupwith)*
 
-*Defined in DavException.d.ts:78*
+*Defined in DavException.d.ts:84*
 
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
 
@@ -151,7 +151,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[render](ITHit.WebDAV.Server.DavException#render)*
 
-*Defined in DavException.d.ts:52*
+*Defined in DavException.d.ts:58*
 
 Writes exception to the output writer.
 
@@ -180,7 +180,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[renderInline](ITHit.WebDAV.Server.DavException#renderinline)*
 
-*Defined in DavException.d.ts:67*
+*Defined in DavException.d.ts:73*
 
 Writes exception as part of MultistatusException.
 

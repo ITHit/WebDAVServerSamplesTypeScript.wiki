@@ -35,7 +35,7 @@ Serves for exchanging locking information with WebDAV engine.
 
 ⊕ **new LockInfo**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, token: *`string`*, timeOut: *`Date`*, owner: *`string`*, lockRoot: *`string`*): [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
 
-*Defined in Class2/LockInfo.d.ts:9*
+*Defined in Class2/LockInfo.d.ts:15*
 
 **Parameters:**
 
@@ -60,7 +60,7 @@ ___
 
 **● isDeep**: *`boolean`*
 
-*Defined in Class2/LockInfo.d.ts:25*
+*Defined in Class2/LockInfo.d.ts:31*
 
 Indicates whether a lock is enforceable on the subtree.
 
@@ -73,7 +73,7 @@ ___
 
 **● level**: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*
 
-*Defined in Class2/LockInfo.d.ts:20*
+*Defined in Class2/LockInfo.d.ts:26*
 
 Indicates whether a lock is shared or exclusive.
 
@@ -86,7 +86,7 @@ ___
 
 **● lockRoot**: *`string`*
 
-*Defined in Class2/LockInfo.d.ts:42*
+*Defined in Class2/LockInfo.d.ts:48*
 
 Parent item on which this lock is specified explicitely.
 
@@ -99,7 +99,7 @@ ___
 
 **● owner**: *`string`*
 
-*Defined in Class2/LockInfo.d.ts:37*
+*Defined in Class2/LockInfo.d.ts:43*
 
 Provides information about the principal taking out a lock.
 
@@ -112,7 +112,7 @@ ___
 
 **● timeOut**: *`Date`*
 
-*Defined in Class2/LockInfo.d.ts:32*
+*Defined in Class2/LockInfo.d.ts:38*
 
 Lock expiration time.
 
@@ -127,7 +127,7 @@ ___
 
 **● token**: *`string`*
 
-*Defined in Class2/LockInfo.d.ts:15*
+*Defined in Class2/LockInfo.d.ts:21*
 
 The lock token associated with a lock.
 

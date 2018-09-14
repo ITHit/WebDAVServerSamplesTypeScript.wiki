@@ -40,9 +40,9 @@ You will derive your class from this class only if you need to host your server 
 
 ###  contentEncoding
 
-**● contentEncoding**: *`any`*
+**● contentEncoding**: *`BufferEncoding`*
 
-*Defined in Extensibility/DavResponse.d.ts:34*
+*Defined in Extensibility/DavResponse.d.ts:41*
 
 Sets the HTTP character set of the output stream.
 
@@ -55,7 +55,7 @@ ___
 
 **● contentLength**: *`number`*
 
-*Defined in Extensibility/DavResponse.d.ts:39*
+*Defined in Extensibility/DavResponse.d.ts:46*
 
 Sets the content length of the output stream.
 
@@ -68,7 +68,7 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in Extensibility/DavResponse.d.ts:29*
+*Defined in Extensibility/DavResponse.d.ts:36*
 
 Sets the HTTP MIME type of the output stream.
 
@@ -81,7 +81,7 @@ ___
 
 **● isClientConnected**: *`boolean`*
 
-*Defined in Extensibility/DavResponse.d.ts:50*
+*Defined in Extensibility/DavResponse.d.ts:57*
 
 Gets a valus indicating whether client is still connected.
 
@@ -96,7 +96,7 @@ ___
 
 **● outputStream**: *`any`*
 
-*Defined in Extensibility/DavResponse.d.ts:44*
+*Defined in Extensibility/DavResponse.d.ts:51*
 
 Enables binary output to the outgoing HTTP content body.
 
@@ -109,7 +109,7 @@ ___
 
 **● statusCode**: *`number`*
 
-*Defined in Extensibility/DavResponse.d.ts:19*
+*Defined in Extensibility/DavResponse.d.ts:26*
 
 Gets or sets the HTTP status code of the output returned to the client.
 
@@ -122,7 +122,7 @@ ___
 
 **● statusDescription**: *`string`*
 
-*Defined in Extensibility/DavResponse.d.ts:24*
+*Defined in Extensibility/DavResponse.d.ts:31*
 
 Sets the HTTP status string of the output returned to the client.
 
@@ -138,7 +138,7 @@ ___
 
 ▸ **addHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:58*
+*Defined in Extensibility/DavResponse.d.ts:65*
 
 Adds the specified header and value to the HTTP headers for this response.
 
@@ -160,7 +160,7 @@ ___
 
 ▸ **clear**(): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:63*
+*Defined in Extensibility/DavResponse.d.ts:70*
 
 Clears all content output from the buffer stream.
 

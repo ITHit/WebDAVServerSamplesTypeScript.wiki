@@ -29,7 +29,7 @@ If you need to implement your own report, implement this interface and register 
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IReportHandler.d.ts:21*
+*Defined in Extensibility/IReportHandler.d.ts:27*
 
 Determines whether this report can be executed for an item.
 
@@ -49,9 +49,9 @@ ___
 
 ###  handleReport
 
-▸ **handleReport**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, reportElement: *`any`*): `Promise`<`void`>
+▸ **handleReport**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, reportElement: *`Element`*): `Promise`<`void`>
 
-*Defined in Extensibility/IReportHandler.d.ts:31*
+*Defined in Extensibility/IReportHandler.d.ts:37*
 
 Generates report response.
 
@@ -63,7 +63,7 @@ Generates report response.
 | ------ | ------ | ------ |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Context. |
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item for which request is sent. |
-| reportElement | `any` |  Root request XML element. |
+| reportElement | `Element` |  Root request XML element. |
 
 **Returns:** `Promise`<`void`>
 .

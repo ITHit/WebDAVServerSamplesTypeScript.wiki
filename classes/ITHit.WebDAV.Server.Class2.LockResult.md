@@ -31,7 +31,7 @@ Result of operation.
 
 ⊕ **new LockResult**(token: *`string`*, timeOut: *`Date`*): [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
-*Defined in Class2/LockResult.d.ts:7*
+*Defined in Class2/LockResult.d.ts:14*
 
 **Parameters:**
 
@@ -52,7 +52,7 @@ ___
 
 **● timeOut**: *`Date`*
 
-*Defined in Class2/LockResult.d.ts:18*
+*Defined in Class2/LockResult.d.ts:25*
 
 Gets/Sets timeout value;
 
@@ -65,7 +65,7 @@ ___
 
 **● token**: *`string`*
 
-*Defined in Class2/LockResult.d.ts:13*
+*Defined in Class2/LockResult.d.ts:20*
 
 Gets/sets lock token associated with the lock.
 

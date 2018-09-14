@@ -23,7 +23,7 @@ Logging options.
 
 **LogGetResponseBody**:  = 1
 
-*Defined in LogFlagsEnum.d.ts:7*
+*Defined in LogFlagsEnum.d.ts:14*
 
 ___
 <a id="logputrequestbody"></a>
@@ -32,7 +32,7 @@ ___
 
 **LogPutRequestBody**:  = 2
 
-*Defined in LogFlagsEnum.d.ts:8*
+*Defined in LogFlagsEnum.d.ts:15*
 
 ___
 

@@ -34,9 +34,9 @@ When a WebDAV client requires to protect an item from concurrent updates, it loc
 
 ###  getActiveLocks
 
-▸ **getActiveLocks**(): `Promise`<[LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)[]>
+▸ **getActiveLocks**(): `Promise`<`IEnumerable`<[LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)>>
 
-*Defined in Class2/ILock.d.ts:40*
+*Defined in Class2/ILock.d.ts:46*
 
 Gets the [IEnumerable`1](System.Collections.Generic.IEnumerable%601) with all locks for this item.
 
@@ -48,7 +48,7 @@ Gets the [IEnumerable`1](System.Collections.Generic.IEnumerable%601) with all lo
 
 *__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
 
-**Returns:** `Promise`<[LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)[]>
+**Returns:** `Promise`<`IEnumerable`<[LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)>>
 .
 
 ___
@@ -58,7 +58,7 @@ ___
 
 ▸ **lock**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, requestedTimeOut: *`Date`*, owner: *`string`*): `Promise`<[LockResult](ITHit.WebDAV.Server.Class2.LockResult)>
 
-*Defined in Class2/ILock.d.ts:61*
+*Defined in Class2/ILock.d.ts:67*
 
 Locks this item.
 
@@ -97,7 +97,7 @@ ___
 
 ▸ **refreshLock**(token: *`string`*, requestedTimeOut: *`Date`*): `Promise`<[RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)>
 
-*Defined in Class2/ILock.d.ts:78*
+*Defined in Class2/ILock.d.ts:84*
 
 Updates lock timeout information on this item.
 
@@ -132,7 +132,7 @@ ___
 
 ▸ **unlock**(lockToken: *`string`*): `Promise`<`void`>
 
-*Defined in Class2/ILock.d.ts:94*
+*Defined in Class2/ILock.d.ts:100*
 
 Removes lock with the specified token from this item.
 

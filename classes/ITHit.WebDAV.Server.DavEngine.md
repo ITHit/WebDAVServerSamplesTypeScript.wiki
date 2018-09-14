@@ -51,7 +51,7 @@ All updates invoked within one request execution shall be inside a single transa
 
 **● allowOffice12Versioning**: *`boolean`*
 
-*Defined in DavEngine.d.ts:114*
+*Defined in DavEngine.d.ts:120*
 
 Result of DocsGenerator activity
 
@@ -62,7 +62,7 @@ ___
 
 **● autoPutUnderVersionControl**: *`boolean`*
 
-*Defined in DavEngine.d.ts:90*
+*Defined in DavEngine.d.ts:96*
 
 Determines if placing file under version control is automatic.
 
@@ -81,7 +81,7 @@ ___
 
 **● calculateContentLength**: *`boolean`*
 
-*Defined in DavEngine.d.ts:62*
+*Defined in DavEngine.d.ts:68*
 
 Indicates if response content length is calculated. Default is **true**.
 
@@ -101,9 +101,9 @@ ___
 
 ###  contentEncoding
 
-**● contentEncoding**: *`any`*
+**● contentEncoding**: *`BufferEncoding`*
 
-*Defined in DavEngine.d.ts:95*
+*Defined in DavEngine.d.ts:101*
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
 
@@ -116,7 +116,7 @@ ___
 
 **● corsAllowedFor**: *`string`*
 
-*Defined in DavEngine.d.ts:77*
+*Defined in DavEngine.d.ts:83*
 
 Enables or disables CORS.
 
@@ -136,7 +136,7 @@ ___
 
 **● license**: *`string`*
 
-*Defined in DavEngine.d.ts:38*
+*Defined in DavEngine.d.ts:44*
 
 Gets or sets the license text.
 
@@ -151,7 +151,7 @@ ___
 
 **● logger**: *[ILogger](ITHit.WebDAV.Server.ILogger)*
 
-*Defined in DavEngine.d.ts:107*
+*Defined in DavEngine.d.ts:113*
 
 [ILogger](ITHit.WebDAV.Server.ILogger) instance which engine will use for logging.
 
@@ -166,7 +166,7 @@ ___
 
 **● outputXmlFormatting**: *`boolean`*
 
-*Defined in DavEngine.d.ts:112*
+*Defined in DavEngine.d.ts:118*
 
 Specifies whether XML written to the output will be formatted. Default is **false**.
 
@@ -179,7 +179,7 @@ ___
 
 **● useFullUris**: *`boolean`*
 
-*Defined in DavEngine.d.ts:101*
+*Defined in DavEngine.d.ts:107*
 
 Specifies whether engine shall use full or relative urls. Default is **true**.
 
@@ -197,7 +197,7 @@ ___
 
 ▸ **registerMethodHandler**(method: *`string`*, handler: *[IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)*): [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
 
-*Defined in DavEngine.d.ts:126*
+*Defined in DavEngine.d.ts:132*
 
 Registers custom method handler.
 
@@ -222,7 +222,7 @@ ___
 
 ▸ **registerOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)*): [IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)
 
-*Defined in DavEngine.d.ts:151*
+*Defined in DavEngine.d.ts:157*
 
 Registers custom options handler.
 
@@ -247,7 +247,7 @@ ___
 
 ▸ **registerPropertyHandler**(propName: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, handler: *[IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)*): [IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)
 
-*Defined in DavEngine.d.ts:139*
+*Defined in DavEngine.d.ts:145*
 
 Registers custom property handler.
 
@@ -272,7 +272,7 @@ ___
 
 ▸ **registerReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)*): [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
 
-*Defined in DavEngine.d.ts:164*
+*Defined in DavEngine.d.ts:170*
 
 Registers custom report handler.
 
@@ -298,7 +298,7 @@ ___
 
 ▸ **run**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in DavEngine.d.ts:174*
+*Defined in DavEngine.d.ts:180*
 
 Processes WebDAV request and generates WebDAV response.
 

@@ -40,7 +40,7 @@ The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavCon
 
 **● enableInputDebugLogging**: *`boolean`*
 
-*Defined in Extensibility/IMethodHandler.d.ts:47*
+*Defined in Extensibility/IMethodHandler.d.ts:53*
 
 Determines whether input read by this handler shall be logged if debug logging is enabled.
 
@@ -54,7 +54,7 @@ ___
 
 **● enableOutputBuffering**: *`boolean`*
 
-*Defined in Extensibility/IMethodHandler.d.ts:32*
+*Defined in Extensibility/IMethodHandler.d.ts:38*
 
 Determines whether engine can buffer content to calculate content length.
 
@@ -68,7 +68,7 @@ ___
 
 **● enableOutputDebugLogging**: *`boolean`*
 
-*Defined in Extensibility/IMethodHandler.d.ts:40*
+*Defined in Extensibility/IMethodHandler.d.ts:46*
 
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
 
@@ -85,7 +85,7 @@ ___
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IMethodHandler.d.ts:68*
+*Defined in Extensibility/IMethodHandler.d.ts:74*
 
 Determines whether this method shall be enlisted in 'supported-method-set' for .
 
@@ -107,7 +107,7 @@ ___
 
 ▸ **processRequest**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `Promise`<`void`>
 
-*Defined in Extensibility/IMethodHandler.d.ts:59*
+*Defined in Extensibility/IMethodHandler.d.ts:65*
 
 Enables processing of HTTP Web requests by a custom handler.
 

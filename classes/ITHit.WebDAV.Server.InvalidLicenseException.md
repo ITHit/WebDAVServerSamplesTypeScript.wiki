@@ -26,22 +26,22 @@ The license is invalid.
 
 ###  constructor
 
-⊕ **new InvalidLicenseException**(message: *`string`*, innerException: *`any`*): [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
+⊕ **new InvalidLicenseException**(message: *`string`*, innerException: *`Exception`*): [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
 
 ⊕ **new InvalidLicenseException**(message: *`string`*): [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
 
-*Defined in InvalidLicenseException.d.ts:8*
+*Defined in InvalidLicenseException.d.ts:15*
 
 **Parameters:**
 
 | Param | Type |
 | ------ | ------ |
 | message | `string` |
-| innerException | `any` |
+| innerException | `Exception` |
 
 **Returns:** [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
 
-*Defined in InvalidLicenseException.d.ts:9*
+*Defined in InvalidLicenseException.d.ts:16*
 
 **Parameters:**
 

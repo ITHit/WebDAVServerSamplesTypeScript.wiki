@@ -43,7 +43,7 @@ You will derive your class from this class only if you need to host your server 
 
 **● applicationPath**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:31*
+*Defined in Extensibility/DavRequest.d.ts:38*
 
 Gets virtual application root path on the server.
 
@@ -54,9 +54,9 @@ ___
 
 ###  clientLockTokens
 
-**● clientLockTokens**: *`string`[]*
+**● clientLockTokens**: *`IList`<`string`>*
 
-*Defined in Extensibility/DavRequest.d.ts:78*
+*Defined in Extensibility/DavRequest.d.ts:85*
 
 Gets a list of lock tokens submitted by the client.
 
@@ -69,9 +69,9 @@ ___
 
 ###  contentEncoding
 
-**● contentEncoding**: *`any`*
+**● contentEncoding**: *`BufferEncoding`*
 
-*Defined in Extensibility/DavRequest.d.ts:51*
+*Defined in Extensibility/DavRequest.d.ts:58*
 
 Gets the character set of the entity-body.
 
@@ -84,7 +84,7 @@ ___
 
 **● contentLength**: *`number`*
 
-*Defined in Extensibility/DavRequest.d.ts:56*
+*Defined in Extensibility/DavRequest.d.ts:63*
 
 Specifies the length, in bytes, of content sent by the client.
 
@@ -97,7 +97,7 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:46*
+*Defined in Extensibility/DavRequest.d.ts:53*
 
 Gets the MIME content type of the incoming request.
 
@@ -108,17 +108,13 @@ ___
 
 ###  headers
 
-**● headers**: *`object`*
+**● headers**: *`IDictionary`<`string`, `string`>*
 
-*Defined in Extensibility/DavRequest.d.ts:41*
+*Defined in Extensibility/DavRequest.d.ts:48*
 
 Gets a collection of HTTP headers.
 
 #####
-
-#### Type declaration
-
-[key: `string`]: `string`
 
 ___
 <a id="httpmethod"></a>
@@ -127,7 +123,7 @@ ___
 
 **● httpMethod**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:36*
+*Defined in Extensibility/DavRequest.d.ts:43*
 
 Gets the HTTP method specified by the client.
 
@@ -140,7 +136,7 @@ ___
 
 **● inputStream**: *`any`*
 
-*Defined in Extensibility/DavRequest.d.ts:61*
+*Defined in Extensibility/DavRequest.d.ts:68*
 
 Gets the contents of the incoming HTTP entity body.
 
@@ -153,7 +149,7 @@ ___
 
 **● rawUrl**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:21*
+*Defined in Extensibility/DavRequest.d.ts:28*
 
 Gets information about the URL of the current request.
 
@@ -166,7 +162,7 @@ ___
 
 **● urlPrefix**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:26*
+*Defined in Extensibility/DavRequest.d.ts:33*
 
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
 
@@ -179,7 +175,7 @@ ___
 
 **● userAgent**: *`string`*
 
-*Defined in Extensibility/DavRequest.d.ts:66*
+*Defined in Extensibility/DavRequest.d.ts:73*
 
 Gets the User-Agent header.
 

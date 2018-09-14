@@ -35,7 +35,7 @@ If you need to implement your own live property, implement this interface and re
 
 **● includeInAllProp**: *`boolean`*
 
-*Defined in Extensibility/IPropertyHandler.d.ts:23*
+*Defined in Extensibility/IPropertyHandler.d.ts:29*
 
 Gets a value indicating whether the property shall be included in 'allprop' response.
 
@@ -48,7 +48,7 @@ ___
 
 **● isReadonly**: *`boolean`*
 
-*Defined in Extensibility/IPropertyHandler.d.ts:18*
+*Defined in Extensibility/IPropertyHandler.d.ts:24*
 
 Gets a value indicating whether the property is readonly and cannot be updated.
 
@@ -64,7 +64,7 @@ ___
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IPropertyHandler.d.ts:53*
+*Defined in Extensibility/IPropertyHandler.d.ts:59*
 
 Determines whether this property can be set/retrieved form an item.
 
@@ -84,9 +84,9 @@ ___
 
 ###  update
 
-▸ **update**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, value: *`any`*): `Promise`<`void`>
+▸ **update**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, value: *`Element`*): `Promise`<`void`>
 
-*Defined in Extensibility/IPropertyHandler.d.ts:45*
+*Defined in Extensibility/IPropertyHandler.d.ts:51*
 
 Updates value of property.
 
@@ -98,7 +98,7 @@ Updates value of property.
 | ------ | ------ | ------ |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Context. |
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item in which to update property. |
-| value | `any` |  Xml with property value. |
+| value | `Element` |  Xml with property value. |
 
 **Returns:** `Promise`<`void`>
 .
@@ -110,7 +110,7 @@ ___
 
 ▸ **write**(writer: *`any`*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in Extensibility/IPropertyHandler.d.ts:35*
+*Defined in Extensibility/IPropertyHandler.d.ts:41*
 
 Writes property value to xml writer.
 

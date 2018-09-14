@@ -32,7 +32,7 @@ When deciding which action to perform when downloading a file some WebDAV client
 
 ▸ **extendTypesTable**(extension: *`string`*, mimeType: *`string`*): `void`
 
-*Defined in MimeType.d.ts:26*
+*Defined in MimeType.d.ts:33*
 
 Extends the list of content types or replaces existing value with a new one.
 
@@ -54,7 +54,7 @@ ___
 
 ▸ **getMimeType**(extension: *`string`*): `string`
 
-*Defined in MimeType.d.ts:34*
+*Defined in MimeType.d.ts:41*
 
 Returns the mime type corresponding to file extension.
 

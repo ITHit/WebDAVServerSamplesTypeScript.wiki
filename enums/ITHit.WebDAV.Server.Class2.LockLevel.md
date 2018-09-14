@@ -25,7 +25,7 @@ If a user sets an exclusive lock, other users will not be able to set any locks.
 
 **Exclusive**:  = 1
 
-*Defined in Class2/LockLevel.d.ts:11*
+*Defined in Class2/LockLevel.d.ts:18*
 
 ___
 <a id="shared"></a>
@@ -34,7 +34,7 @@ ___
 
 **Shared**:  = 0
 
-*Defined in Class2/LockLevel.d.ts:10*
+*Defined in Class2/LockLevel.d.ts:17*
 
 ___
 

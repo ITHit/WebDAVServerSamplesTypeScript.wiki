@@ -42,7 +42,7 @@ Exception which contains errors for multiple items or properties.
 
 *Overrides [DavException](ITHit.WebDAV.Server.DavException).[constructor](ITHit.WebDAV.Server.DavException#constructor)*
 
-*Defined in MultistatusException.d.ts:12*
+*Defined in MultistatusException.d.ts:18*
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[code](ITHit.WebDAV.Server.DavException#code)*
 
-*Defined in DavException.d.ts:31*
+*Defined in DavException.d.ts:37*
 
 HTTP status code and description that will be sent to client.
 
@@ -79,7 +79,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[errorDetails](ITHit.WebDAV.Server.DavException#errordetails)*
 
-*Defined in DavException.d.ts:26*
+*Defined in DavException.d.ts:32*
 
 Contains XML element name and namespace which will be written to the response body. It provides more information about error which can be interpreted by clients.
 
@@ -99,7 +99,7 @@ ___
 
 ▸ **addInnerException**(itemPath: *`string`*, propertyName: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, exception: *[DavException](ITHit.WebDAV.Server.DavException)*): `void`
 
-*Defined in MultistatusException.d.ts:20*
+*Defined in MultistatusException.d.ts:26*
 
 Adds all errors from exception to this one.
 
@@ -113,7 +113,7 @@ Adds all errors from exception to this one.
 
 **Returns:** `void`
 
-*Defined in MultistatusException.d.ts:28*
+*Defined in MultistatusException.d.ts:34*
 
 Adds item error.
 
@@ -128,7 +128,7 @@ Adds item error.
 
 **Returns:** `void`
 
-*Defined in MultistatusException.d.ts:37*
+*Defined in MultistatusException.d.ts:43*
 
 Addes property error.
 
@@ -153,7 +153,7 @@ ___
 
 *Inherited from [DavException](ITHit.WebDAV.Server.DavException).[canGroupWith](ITHit.WebDAV.Server.DavException#cangroupwith)*
 
-*Defined in DavException.d.ts:78*
+*Defined in DavException.d.ts:84*
 
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
 
@@ -179,7 +179,7 @@ ___
 
 *Overrides [DavException](ITHit.WebDAV.Server.DavException).[render](ITHit.WebDAV.Server.DavException#render)*
 
-*Defined in MultistatusException.d.ts:58*
+*Defined in MultistatusException.d.ts:64*
 
 Writes exception to the output writer.
 
@@ -208,7 +208,7 @@ ___
 
 *Overrides [DavException](ITHit.WebDAV.Server.DavException).[renderInline](ITHit.WebDAV.Server.DavException#renderinline)*
 
-*Defined in MultistatusException.d.ts:73*
+*Defined in MultistatusException.d.ts:79*
 
 Writes exception as part of MultistatusException.
 

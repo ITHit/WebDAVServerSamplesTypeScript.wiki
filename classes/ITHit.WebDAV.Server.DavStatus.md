@@ -54,7 +54,7 @@ Represents HTTP status code with description.
 
 **● code**: *`number`*
 
-*Defined in DavStatus.d.ts:132*
+*Defined in DavStatus.d.ts:139*
 
 HTTP status code.
 
@@ -67,7 +67,7 @@ ___
 
 **● description**: *`string`*
 
-*Defined in DavStatus.d.ts:137*
+*Defined in DavStatus.d.ts:144*
 
 Status description.
 
@@ -80,7 +80,7 @@ ___
 
 **● httpString**: *`string`*
 
-*Defined in DavStatus.d.ts:142*
+*Defined in DavStatus.d.ts:149*
 
 Formats status as HTTP string.
 
@@ -93,7 +93,7 @@ ___
 
 **● BAD_REQUEST**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:69*
+*Defined in DavStatus.d.ts:76*
 
 The request could not be understood by the server due to malformed syntax.
 
@@ -106,7 +106,7 @@ ___
 
 **● CONFLICT**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:22*
+*Defined in DavStatus.d.ts:29*
 
 The request could not be completed due to a conflict with the current state of the resource.
 
@@ -119,7 +119,7 @@ ___
 
 **● CREATED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:27*
+*Defined in DavStatus.d.ts:34*
 
 The request has been fulfilled and resulted in a new resource being created.
 
@@ -132,7 +132,7 @@ ___
 
 **● FAILED_DEPENDENCY**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:36*
+*Defined in DavStatus.d.ts:43*
 
 This status code means that the method could not be performed on the resource because the requested action depended on another action and that action failed. For example, if a command in a PROPPATCH method fails, then, at minimum, the rest of the commands will also fail with 424 (Failed Dependency).
 
@@ -145,7 +145,7 @@ ___
 
 **● FORBIDDEN**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:96*
+*Defined in DavStatus.d.ts:103*
 
 The server understood the request, but is refusing to fulfill it.
 
@@ -158,7 +158,7 @@ ___
 
 **● FOUND**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:120*
+*Defined in DavStatus.d.ts:127*
 
 The requested resource resides temporarily under a different URI.
 
@@ -171,7 +171,7 @@ ___
 
 **● INSUFFICIENT_STORAGE**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:127*
+*Defined in DavStatus.d.ts:134*
 
 The 507 (Insufficient Storage) status code means the method could not be performed on the resource because the server is unable to store the representation needed to successfully complete the request.
 
@@ -184,7 +184,7 @@ ___
 
 **● INTERNAL_ERROR**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:64*
+*Defined in DavStatus.d.ts:71*
 
 The server encountered an unexpected condition which prevented it from fulfilling the request.
 
@@ -197,7 +197,7 @@ ___
 
 **● LOCKED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:42*
+*Defined in DavStatus.d.ts:49*
 
 This status code means the source or destination resource of a method is locked.
 
@@ -210,7 +210,7 @@ ___
 
 **● MOVED_PERMANENTLY**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:115*
+*Defined in DavStatus.d.ts:122*
 
 The requested resource resides permanently under a different URI.
 
@@ -225,7 +225,7 @@ ___
 
 **● MULTISTATUS**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:75*
+*Defined in DavStatus.d.ts:82*
 
 The 207 (Multi-Status) status code provides status for multiple independent operations.
 
@@ -238,7 +238,7 @@ ___
 
 **● NOT_ALLOWED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:53*
+*Defined in DavStatus.d.ts:60*
 
 The method specified in the Request-Line is not allowed for the resource identified by the Request-URI.
 
@@ -251,7 +251,7 @@ ___
 
 **● NOT_FOUND**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:80*
+*Defined in DavStatus.d.ts:87*
 
 The server has not found anything matching the Request-URI.
 
@@ -264,7 +264,7 @@ ___
 
 **● NOT_IMPLEMENTED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:103*
+*Defined in DavStatus.d.ts:110*
 
 The server does not support the functionality required to fulfill the request. This is the appropriate response when the server does not recognize the request method and is not capable of supporting it for any resource.
 
@@ -277,7 +277,7 @@ ___
 
 **● NOT_MODIFIED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:86*
+*Defined in DavStatus.d.ts:93*
 
 If the client has performed a conditional GET request and access is allowed, but the document has not been modified, the server SHOULD respond with this status code.
 
@@ -290,7 +290,7 @@ ___
 
 **● NO_CONTENT**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:48*
+*Defined in DavStatus.d.ts:55*
 
 The server has fulfilled the request but does not need to return an entity-body, and might want to return updated metainformation.
 
@@ -303,7 +303,7 @@ ___
 
 **● OK**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:12*
+*Defined in DavStatus.d.ts:19*
 
 Successful result.
 
@@ -316,7 +316,7 @@ ___
 
 **● PARTIAL_CONTENT**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:91*
+*Defined in DavStatus.d.ts:98*
 
 The server has fulfilled the partial GET request for the resource.
 
@@ -329,7 +329,7 @@ ___
 
 **● PRECONDITION_FAILED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:59*
+*Defined in DavStatus.d.ts:66*
 
 The precondition given in one or more of the request-header fields evaluated to false when it was tested on the server.
 
@@ -342,7 +342,7 @@ ___
 
 **● UNAUTHORIZED**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:17*
+*Defined in DavStatus.d.ts:24*
 
 The request requires user authentication.
 
@@ -355,7 +355,7 @@ ___
 
 **● UNSUPPORTED_MEDIA_TYPE**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavStatus.d.ts:109*
+*Defined in DavStatus.d.ts:116*
 
 The server is refusing to service the request because the entity of the request is in a format not supported by the requested resource for the requested method.
 
@@ -373,7 +373,7 @@ ___
 
 ▸ **equals**(obj: *`any`*): `boolean`
 
-*Defined in DavStatus.d.ts:150*
+*Defined in DavStatus.d.ts:157*
 
 Indicates whether the current object is equal to another object of the same type.
 
@@ -388,7 +388,7 @@ Indicates whether the current object is equal to another object of the same type
 **Returns:** `boolean`
 true if the current object is equal to the <paramref name="other" /> parameter; otherwise, false.
 
-*Defined in DavStatus.d.ts:158*
+*Defined in DavStatus.d.ts:165*
 
 Indicates whether this instance and a specified object are equal.
 
@@ -410,7 +410,7 @@ ___
 
 ▸ **getHashCode**(): `number`
 
-*Defined in DavStatus.d.ts:165*
+*Defined in DavStatus.d.ts:172*
 
 Returns the hash code for this instance.
 

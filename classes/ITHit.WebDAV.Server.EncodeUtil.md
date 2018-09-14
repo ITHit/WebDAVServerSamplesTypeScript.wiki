@@ -29,7 +29,7 @@ This class shall be used to encode/decode parts of urls. Unlike class provided w
 
 ▸ **decodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.d.ts:24*
+*Defined in EncodeUtil.d.ts:31*
 
 Decodes url part.
 
@@ -51,7 +51,7 @@ ___
 
 ▸ **encodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.d.ts:16*
+*Defined in EncodeUtil.d.ts:23*
 
 Encodes url part.
 

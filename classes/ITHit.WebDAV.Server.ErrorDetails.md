@@ -53,7 +53,7 @@ Describes detail that can be passed to [DavException](ITHit.WebDAV.Server.DavExc
 
 **● name**: *`string`*
 
-*Defined in ErrorDetails.d.ts:156*
+*Defined in ErrorDetails.d.ts:163*
 
 Gets element name.
 
@@ -66,7 +66,7 @@ ___
 
 **● namespace**: *`string`*
 
-*Defined in ErrorDetails.d.ts:151*
+*Defined in ErrorDetails.d.ts:158*
 
 Gets element namespace.
 
@@ -79,7 +79,7 @@ ___
 
 **● CANNOT_COPY_HISTORY**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:31*
+*Defined in ErrorDetails.d.ts:38*
 
 If the request-URL identifies a version history, the request MUST fail. In order to create another version history whose versions have the same content and dead properties, the appropriate sequence of VERSION-CONTROL, CHECKOUT, PUT, PROPPATCH, and CHECKIN requests must be made
 
@@ -92,7 +92,7 @@ ___
 
 **● CANNOT_MODIFY_PROTECTED_PROPERTY**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:92*
+*Defined in ErrorDetails.d.ts:99*
 
 The client attempted to set a protected property in a PROPPATCH (such as DAV:getetag).
 
@@ -105,7 +105,7 @@ ___
 
 **● CANNOT_MODIFY_VERSION**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:71*
+*Defined in ErrorDetails.d.ts:78*
 
 If the request-URL identifies a version, the request MUST fail.
 
@@ -118,7 +118,7 @@ ___
 
 **● CANNOT_MODIFY_VERSION_CONTROLLED_CONTENT**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:54*
+*Defined in ErrorDetails.d.ts:61*
 
 If the request-URL identifies a resource with a DAV:checked-in property, the request MUST fail unless DAV:auto-version semantics will automatically check out the resource.
 
@@ -131,7 +131,7 @@ ___
 
 **● CANNOT_MODIFY_VERSION_CONTROLLED_PROPERTY**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:59*
+*Defined in ErrorDetails.d.ts:66*
 
 If the request attempts to modify a dead property, same semantics as PUT
 
@@ -144,7 +144,7 @@ ___
 
 **● CANNOT_RENAME_HISTORY**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:22*
+*Defined in ErrorDetails.d.ts:29*
 
 If the request-URL identifies a version history, the request MUST fail.
 
@@ -157,7 +157,7 @@ ___
 
 **● CANNOT_RENAME_VERSION**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:76*
+*Defined in ErrorDetails.d.ts:83*
 
 If the request-URL identifies a version, the request MUST fail.
 
@@ -170,7 +170,7 @@ ___
 
 **● LOCK_TOKEN_MATCHES_REQUEST_URI**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:133*
+*Defined in ErrorDetails.d.ts:140*
 
 A request may include a Lock-Token header to identify a lock for the UNLOCK method. However, if the Request-URI does not fall within the scope of the lock identified by the token, the server SHOULD use this error. The lock may have a scope that does not include the Request-URI, or the lock could have disappeared, or the token may be invalid.
 
@@ -183,7 +183,7 @@ ___
 
 **● LOCK_TOKEN_SUBMITTED**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:124*
+*Defined in ErrorDetails.d.ts:131*
 
 The request could not succeed because a lock token should have been submitted. This element, if present, MUST contain at least one URL of a locked resource that prevented the request. In cases of MOVE, COPY, and DELETE where collection locks are involved, it can be difficult for the client to find out which locked resource made the request fail -- but the server is only responsible for returning one such locked resource. The server MAY return every locked resource that prevented the request from succeeding if it knows them all.
 
@@ -196,7 +196,7 @@ ___
 
 **● MUST_BE_CHECKED_IN**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:12*
+*Defined in ErrorDetails.d.ts:19*
 
 If a version-controlled resource is being checked out, it MUST have a DAV:checked-in property
 
@@ -209,7 +209,7 @@ ___
 
 **● MUST_BE_CHECKED_OUT**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:17*
+*Defined in ErrorDetails.d.ts:24*
 
 If a version-controlled resource is being checked out, it MUST have a DAV:checked-out property
 
@@ -222,7 +222,7 @@ ___
 
 **● MUST_BE_CHECKED_OUT_VERSION_CONTROLLED_RESOURCE**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:36*
+*Defined in ErrorDetails.d.ts:43*
 
 The request-URL MUST identify a version-controlled resource with a DAV:checked-out property.
 
@@ -235,7 +235,7 @@ ___
 
 **● NO_CONFLICTING_LOCK**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:114*
+*Defined in ErrorDetails.d.ts:121*
 
 A LOCK request failed due the presence of an already existing conflicting lock. Note that a lock can be in conflict although the resource to which the request was directed is only indirectly locked. In this case, the precondition code can be used to inform the client about the resource that is the root of the conflicting lock, avoiding a separate lookup of the "lockdiscovery" property.
 
@@ -248,7 +248,7 @@ ___
 
 **● NO_EXTERNAL_ENTITIES**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:139*
+*Defined in ErrorDetails.d.ts:146*
 
 If the server rejects a client request because the request body contains an external entity, the server SHOULD use this error.
 
@@ -261,7 +261,7 @@ ___
 
 **● NO_VERSION_DELETE**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:81*
+*Defined in ErrorDetails.d.ts:88*
 
 A server MAY fail an attempt to DELETE a version.
 
@@ -274,7 +274,7 @@ ___
 
 **● NUMBER_OF_MATCHES_WITHIN_LIMITS**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:146*
+*Defined in ErrorDetails.d.ts:153*
 
 The number of matching principals must fall within server-specific, predefined limits. For example, this condition might be triggered if a search specification would cause the return of an extremely large number of responses.
 
@@ -287,7 +287,7 @@ ___
 
 **● PRESERVED_LIVE_PROPERTIES**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:105*
+*Defined in ErrorDetails.d.ts:112*
 
 The server received an otherwise-valid MOVE or COPY request, but cannot maintain the live properties with the same behavior at the destination. It may be that the server only supports some live properties in some parts of the repository, or simply has an internal error.
 
@@ -300,7 +300,7 @@ ___
 
 **● PROPFIND_FINITE_DEPTH**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:97*
+*Defined in ErrorDetails.d.ts:104*
 
 This server does not allow infinite-depth PROPFIND requests on collections.
 
@@ -313,7 +313,7 @@ ___
 
 **● SUPPORTED_LIVE_PROPERTY**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:66*
+*Defined in ErrorDetails.d.ts:73*
 
 If the request attempts to access a property defined by this document, the semantics of that property MUST be supported by the server.
 
@@ -326,7 +326,7 @@ ___
 
 **● SUPPORTED_REPORT**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:87*
+*Defined in ErrorDetails.d.ts:94*
 
 The specified report MUST be supported by the resource identified by the request-URL.
 
@@ -339,7 +339,7 @@ ___
 
 **● VERSION_HISTORY_IS_TREE**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in ErrorDetails.d.ts:46*
+*Defined in ErrorDetails.d.ts:53*
 
 If the request-URL identifies a checked-out version-controlled resource that will be automatically checked in when the lock is removed, then the versions identified by the DAV:predecessor-set of the checked-out resource MUST be descendants of the root version of the version history for the DAV:checked-out version.
 
@@ -357,7 +357,7 @@ ___
 
 ▸ **equals**(obj: *`any`*): `boolean`
 
-*Defined in ErrorDetails.d.ts:164*
+*Defined in ErrorDetails.d.ts:171*
 
 Indicates whether the current object is equal to another object of the same type.
 
@@ -372,7 +372,7 @@ Indicates whether the current object is equal to another object of the same type
 **Returns:** `boolean`
 true if the current object is equal to the <paramref name="other" /> parameter; otherwise, false.
 
-*Defined in ErrorDetails.d.ts:172*
+*Defined in ErrorDetails.d.ts:179*
 
 Indicates whether this instance and a specified object are equal.
 
@@ -394,7 +394,7 @@ ___
 
 ▸ **getHashCode**(): `number`
 
-*Defined in ErrorDetails.d.ts:179*
+*Defined in ErrorDetails.d.ts:186*
 
 Returns the hash code for this instance.
 

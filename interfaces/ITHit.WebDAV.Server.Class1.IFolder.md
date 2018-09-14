@@ -51,7 +51,7 @@ Defines properties and methods that WebDAV server folder items must implement. I
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[created](ITHit.WebDAV.Server.IHierarchyItem#created)*
 
-*Defined in IHierarchyItem.d.ts:28*
+*Defined in IHierarchyItem.d.ts:34*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
 
@@ -68,7 +68,7 @@ ___
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[modified](ITHit.WebDAV.Server.IHierarchyItem#modified)*
 
-*Defined in IHierarchyItem.d.ts:35*
+*Defined in IHierarchyItem.d.ts:41*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
 
@@ -87,7 +87,7 @@ ___
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[name](ITHit.WebDAV.Server.IHierarchyItem#name)*
 
-*Defined in IHierarchyItem.d.ts:23*
+*Defined in IHierarchyItem.d.ts:29*
 
 Gets the name of the item in repository.
 
@@ -104,7 +104,7 @@ ___
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[path](ITHit.WebDAV.Server.IHierarchyItem#path)*
 
-*Defined in IHierarchyItem.d.ts:52*
+*Defined in IHierarchyItem.d.ts:58*
 
 Unique item path in the repository relative to storage root.
 
@@ -139,7 +139,7 @@ ___
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto)*
 
-*Defined in IHierarchyItem.d.ts:77*
+*Defined in IHierarchyItem.d.ts:83*
 
 Creates a copy of this item with a new name in the destination folder.
 
@@ -179,7 +179,7 @@ ___
 
 ▸ **createFile**(name: *`string`*): `Promise`<[IFile](ITHit.WebDAV.Server.Class1.IFile)>
 
-*Defined in Class1/IFolder.d.ts:28*
+*Defined in Class1/IFolder.d.ts:34*
 
 Creates new WebDAV file with the specified name in this folder.
 
@@ -211,7 +211,7 @@ ___
 
 ▸ **createFolder**(name: *`string`*): `Promise`<`void`>
 
-*Defined in Class1/IFolder.d.ts:40*
+*Defined in Class1/IFolder.d.ts:46*
 
 Creates new WebDAV folder with the specified name in this folder.
 
@@ -244,7 +244,7 @@ ___
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[delete](ITHit.WebDAV.Server.IHierarchyItem#delete)*
 
-*Defined in IHierarchyItem.d.ts:109*
+*Defined in IHierarchyItem.d.ts:115*
 
 Deletes this item.
 
@@ -273,11 +273,11 @@ ___
 
 ###  getChildren
 
-▸ **getChildren**(propNames: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*): `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)[]>
+▸ **getChildren**(propNames: *`IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>*): `Promise`<`IEnumerable`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>>
 
 *Inherited from [IItemCollection](ITHit.WebDAV.Server.IItemCollection).[getChildren](ITHit.WebDAV.Server.IItemCollection#getchildren)*
 
-*Defined in IItemCollection.d.ts:19*
+*Defined in IItemCollection.d.ts:25*
 
 Gets direct children of this folder.
 
@@ -287,9 +287,9 @@ Gets direct children of this folder.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| propNames | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of properties requested by the client. |
+| propNames | `IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)> |  List of properties requested by the client. |
 
-**Returns:** `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)[]>
+**Returns:** `Promise`<`IEnumerable`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>>
 (System.Collections.Generic.IEnumerable`1)  with [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)  items. Each item is a file or folder item.
 
 ___
@@ -297,13 +297,13 @@ ___
 
 ###  getProperties
 
-▸ **getProperties**(props: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*, allprop: *`boolean`*): `Promise`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]>
+▸ **getProperties**(props: *`IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>*, allprop: *`boolean`*): `Promise`<`IEnumerable`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)>>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getProperties](ITHit.WebDAV.Server.IHierarchyItem#getproperties)*
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getProperties](ITHit.WebDAV.Server.IHierarchyItem#getproperties)*
 
-*Defined in IHierarchyItem.d.ts:120*
+*Defined in IHierarchyItem.d.ts:126*
 
 Gets values of all properties or selected properties for this item.
 
@@ -316,10 +316,10 @@ Gets values of all properties or selected properties for this item.
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| props | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  (System.Collections.Generic.IEnumerable`1) with property names which values are requested by WebDAV client. If a property does not exist for this hierarchy item then the property value shall not be returned. |
+| props | `IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)> |  (System.Collections.Generic.IEnumerable`1) with property names which values are requested by WebDAV client. If a property does not exist for this hierarchy item then the property value shall not be returned. |
 | allprop | `boolean` |  If it is <c>true</c> it means that besides properties listed in <paramref name="props" /> you need to return all properties you think may be useful to client. |
 
-**Returns:** `Promise`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]>
+**Returns:** `Promise`<`IEnumerable`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)>>
 Enumerable with property values.
 
 ___
@@ -327,13 +327,13 @@ ___
 
 ###  getPropertyNames
 
-▸ **getPropertyNames**(): `Promise`<[PropertyName](ITHit.WebDAV.Server.PropertyName)[]>
+▸ **getPropertyNames**(): `Promise`<`IEnumerable`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getPropertyNames](ITHit.WebDAV.Server.IHierarchyItem#getpropertynames)*
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getPropertyNames](ITHit.WebDAV.Server.IHierarchyItem#getpropertynames)*
 
-*Defined in IHierarchyItem.d.ts:129*
+*Defined in IHierarchyItem.d.ts:135*
 
 Gets names of all properties for this item.
 
@@ -342,7 +342,7 @@ Gets names of all properties for this item.
 
 Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
-**Returns:** `Promise`<[PropertyName](ITHit.WebDAV.Server.PropertyName)[]>
+**Returns:** `Promise`<`IEnumerable`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>>
 Enumerable with available property names.
 
 ___
@@ -356,7 +356,7 @@ ___
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto)*
 
-*Defined in IHierarchyItem.d.ts:96*
+*Defined in IHierarchyItem.d.ts:102*
 
 Moves this item to the destination folder under a new name.
 
@@ -390,13 +390,13 @@ ___
 
 ###  updateProperties
 
-▸ **updateProperties**(setProps: *[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]*, delProps: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
+▸ **updateProperties**(setProps: *`IList`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)>*, delProps: *`IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)*
 
 *Overrides [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)*
 
-*Defined in IHierarchyItem.d.ts:156*
+*Defined in IHierarchyItem.d.ts:162*
 
 Adds, modifies and removes properties for this item.
 
@@ -437,8 +437,8 @@ The standard requires that request which updates properties is atomic (PROPPATCH
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| setProps | [PropertyValue](ITHit.WebDAV.Server.PropertyValue)[] |  List of properties to be set. |
-| delProps | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of property names to be removed. Properties that don't exist shall be skipped. |
+| setProps | `IList`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)> |  List of properties to be set. |
+| delProps | `IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
 | multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into <paramref name="multistatus" /> using [addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `Promise`<`void`>

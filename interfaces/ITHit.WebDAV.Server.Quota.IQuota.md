@@ -27,7 +27,7 @@ If your server implementation needs to support quotas, this interface must be im
 
 ▸ **getAvailableBytes**(): `Promise`<`number`>
 
-*Defined in Quota/IQuota.d.ts:21*
+*Defined in Quota/IQuota.d.ts:28*
 
 Value in bytes representing the amount of additional disk space beyond the current allocation that can be allocated to the folder (or other item) before further allocations will be refused.
 
@@ -46,7 +46,7 @@ ___
 
 ▸ **getUsedBytes**(): `Promise`<`number`>
 
-*Defined in Quota/IQuota.d.ts:36*
+*Defined in Quota/IQuota.d.ts:43*
 
 Value in bytes representing the amount of space used by this folder/file and possibly a number of other similar folders/files, where the set of "similar" meets at least the criterion that allocating space to any folder/file in the set will count against the [getAvailableBytes](ITHit.WebDAV.Server.Quota.IQuota#getavailablebytes) . It MUST include the total count including usage derived from sub-items if appropriate. It SHOULD include metadata storage size if metadata storage is counted against the [getAvailableBytes](ITHit.WebDAV.Server.Quota.IQuota#getavailablebytes)
 

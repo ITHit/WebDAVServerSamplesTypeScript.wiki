@@ -49,7 +49,7 @@ You can implement your own request and response classes to run the Engine in vir
 
 ⊕ **new DavContextBase**(request: *[DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)*, response: *[DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)*): [DavContextBase](ITHit.WebDAV.Server.DavContextBase)
 
-*Defined in DavContextBase.d.ts:25*
+*Defined in DavContextBase.d.ts:31*
 
 **Parameters:**
 
@@ -70,7 +70,7 @@ ___
 
 **● engine**: *[DavEngine](ITHit.WebDAV.Server.DavEngine)*
 
-*Defined in DavContextBase.d.ts:57*
+*Defined in DavContextBase.d.ts:63*
 
 Instance of DavEngine which is currently executing the request.
 
@@ -81,9 +81,9 @@ ___
 
 ###  exception
 
-**● exception**: *`any`*
+**● exception**: *`Exception`*
 
-*Defined in DavContextBase.d.ts:38*
+*Defined in DavContextBase.d.ts:44*
 
 Exception which occurred during request execution.
 
@@ -101,7 +101,7 @@ ___
 
 **● request**: *[DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)*
 
-*Defined in DavContextBase.d.ts:45*
+*Defined in DavContextBase.d.ts:51*
 
 Object representing current request.
 
@@ -116,7 +116,7 @@ ___
 
 **● response**: *[DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)*
 
-*Defined in DavContextBase.d.ts:52*
+*Defined in DavContextBase.d.ts:58*
 
 Object representing current response.
 
@@ -134,7 +134,7 @@ ___
 
 ▸ **beforeResponse**(): `Promise`<`void`>
 
-*Defined in DavContextBase.d.ts:75*
+*Defined in DavContextBase.d.ts:81*
 
 This method is called right before engine starts writing response.
 
@@ -158,7 +158,7 @@ ___
 
 ▸ **ensureBeforeResponseWasCalled**(): `Promise`<`void`>
 
-*Defined in DavContextBase.d.ts:80*
+*Defined in DavContextBase.d.ts:86*
 
 Calls [beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) only first time this method is invoked.
 
@@ -173,7 +173,7 @@ ___
 
 ▸ **getHierarchyItem**(path: *`string`*): `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)>
 
-*Defined in DavContextBase.d.ts:102*
+*Defined in DavContextBase.d.ts:108*
 
 Implementation of this abstract method is used by WebDAV engine to find hierarchy item objects by path.
 
@@ -198,7 +198,7 @@ ___
 
 ▸ **localizeSatus**(status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*): [DavStatus](ITHit.WebDAV.Server.DavStatus)
 
-*Defined in DavContextBase.d.ts:88*
+*Defined in DavContextBase.d.ts:94*
 
 May be overriden to localize HTTP status message.
 

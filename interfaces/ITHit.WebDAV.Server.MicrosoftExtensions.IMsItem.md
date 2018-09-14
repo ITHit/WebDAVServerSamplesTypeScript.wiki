@@ -27,7 +27,7 @@ Implement this interface if your repository will be viewed by Windows Explorer, 
 
 ▸ **getFileAttributes**(): `Promise`<`number`>
 
-*Defined in MicrosoftExtensions/IMsItem.d.ts:15*
+*Defined in MicrosoftExtensions/IMsItem.d.ts:22*
 
 Retrieves file attributes.
 
@@ -43,7 +43,7 @@ ___
 
 ▸ **setFileAttributes**(value: *`number`*): `Promise`<`void`>
 
-*Defined in MicrosoftExtensions/IMsItem.d.ts:27*
+*Defined in MicrosoftExtensions/IMsItem.d.ts:34*
 
 Updates file attributes.
 
