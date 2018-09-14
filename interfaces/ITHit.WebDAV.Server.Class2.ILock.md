@@ -64,9 +64,15 @@ Locks this item.
 
 #####
 *__remarks__*:   
-This method is called when item is being locked by WebDAV client. In your implementation you must do the following:
-
-1.  2.  Generate the new lock-token, usually GUID.3\. Save information about the lock in a storage.4\. Associate the lock with the item in the repository.5\. Return the lock-token to the Engine. Optionally in in this method you can modify the lock timeout requested by client. For example instead of infinity lock you can set lock for some limited time. You must return both lock-token and lock timeout via [LockResult](ITHit.WebDAV.Server.Class2.LockResult) return value, the engine than sends the lock-token and timeout values back to WebDAV client.
+This method is called when item is being locked by WebDAV client. In your implementation you must do the following:  
+1.Generate the new lock-token, usually GUID.  
+  
+2.Save information about the lock in a storage.  
+  
+3.Associate the lock with the item in the repository.  
+  
+4.Return the lock-token to the Engine.  
+Optionally in in this method you can modify the lock timeout requested by client. For example instead of infinity lock you can set lock for some limited time. You must return both lock-token and lock timeout via [LockResult](ITHit.WebDAV.Server.Class2.LockResult) return value, the engine than sends the lock-token and timeout values back to WebDAV client.
 
 *__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.LockedException) This folder was locked. Client did not provide the lock token.
 
