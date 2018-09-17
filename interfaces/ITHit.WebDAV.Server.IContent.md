@@ -35,7 +35,7 @@ Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Cla
 
 **● contentLength**: *`number`*
 
-*Defined in IContent.d.ts:33*
+*Defined in IContent.d.ts:34*
 
 Gets the size of the file content in bytes.
 
@@ -53,7 +53,7 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in IContent.d.ts:27*
+*Defined in IContent.d.ts:28*
 
 Gets the media type of the file.
 
@@ -71,7 +71,7 @@ ___
 
 **● etag**: *`string`*
 
-*Defined in IContent.d.ts:46*
+*Defined in IContent.d.ts:47*
 
 Gets entity tag - string that identifies current state of resource's content.
 
@@ -92,9 +92,9 @@ ___
 
 ###  read
 
-▸ **read**(output: *`any`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
+▸ **read**(output: *`ServerResponse`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
 
-*Defined in IContent.d.ts:67*
+*Defined in IContent.d.ts:68*
 
 Reads the file content from the repository and writes it to the specified stream.
 
@@ -113,7 +113,7 @@ Client application can request only a part of a file specifying **Range** header
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| output | `any` |  Output stream. |
+| output | `ServerResponse` |  Output stream. |
 | startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
 | count | `number` |  The number of bytes to be written to the output stream. |
 
@@ -125,9 +125,9 @@ ___
 
 ###  write
 
-▸ **write**(content: *`any`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
+▸ **write**(content: *`IncomingMessage`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
-*Defined in IContent.d.ts:69*
+*Defined in IContent.d.ts:70*
 
 Result of DocsGenerator activity
 
@@ -135,7 +135,7 @@ Result of DocsGenerator activity
 
 | Param | Type |
 | ------ | ------ |
-| content | `any` |
+| content | `IncomingMessage` |
 | contentType | `string` |
 | startIndex | `number` |
 | totalFileSize | `number` |

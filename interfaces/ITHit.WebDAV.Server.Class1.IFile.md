@@ -51,7 +51,7 @@ This interface represents a file in a repository. This is a marker interface der
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[contentLength](ITHit.WebDAV.Server.IContent#contentlength)*
 
-*Defined in IContent.d.ts:33*
+*Defined in IContent.d.ts:34*
 
 Gets the size of the file content in bytes.
 
@@ -71,7 +71,7 @@ ___
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[contentType](ITHit.WebDAV.Server.IContent#contenttype)*
 
-*Defined in IContent.d.ts:27*
+*Defined in IContent.d.ts:28*
 
 Gets the media type of the file.
 
@@ -106,7 +106,7 @@ ___
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[etag](ITHit.WebDAV.Server.IContent#etag)*
 
-*Defined in IContent.d.ts:46*
+*Defined in IContent.d.ts:47*
 
 Gets entity tag - string that identifies current state of resource's content.
 
@@ -351,11 +351,11 @@ ___
 
 ###  read
 
-▸ **read**(output: *`any`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
+▸ **read**(output: *`ServerResponse`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[read](ITHit.WebDAV.Server.IContent#read)*
 
-*Defined in IContent.d.ts:67*
+*Defined in IContent.d.ts:68*
 
 Reads the file content from the repository and writes it to the specified stream.
 
@@ -374,7 +374,7 @@ Client application can request only a part of a file specifying **Range** header
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| output | `any` |  Output stream. |
+| output | `ServerResponse` |  Output stream. |
 | startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
 | count | `number` |  The number of bytes to be written to the output stream. |
 
@@ -443,11 +443,11 @@ ___
 
 ###  write
 
-▸ **write**(content: *`any`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
+▸ **write**(content: *`IncomingMessage`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[write](ITHit.WebDAV.Server.IContent#write)*
 
-*Defined in IContent.d.ts:69*
+*Defined in IContent.d.ts:70*
 
 Result of DocsGenerator activity
 
@@ -455,7 +455,7 @@ Result of DocsGenerator activity
 
 | Param | Type |
 | ------ | ------ |
-| content | `any` |
+| content | `IncomingMessage` |
 | contentType | `string` |
 | startIndex | `number` |
 | totalFileSize | `number` |
