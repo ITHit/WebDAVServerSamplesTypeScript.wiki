@@ -1,10 +1,8 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Class2](ITHit.WebDAV.Server.Class2) > [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
+[ithit.webdav.server](Home) > [Class2](ITHit.WebDAV.Server.Class2) > [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
 # Class: LockResult
 
-Result of operation.
-
-#####
+Result of @see ILock.Lock operation.
 
 ## Hierarchy
 
@@ -29,16 +27,18 @@ Result of operation.
 
 ###  constructor
 
-⊕ **new LockResult**(token: *`string`*, timeOut: *`Date`*): [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
+⊕ **new LockResult**(token: *`string`*, timeOut: *`number`*): [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
-*Defined in Class2/LockResult.d.ts:14*
+*Defined in Class2/LockResult.ts:14*
+
+Initializes a new instance of the LockResult class.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| token | `string` |
-| timeOut | `Date` |
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| token | `string` |  Lock token associated with a lock. |
+| timeOut | `number` |  Timeout value. TimeSpan.MaxValue means 'never'. |
 
 **Returns:** [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
@@ -50,13 +50,11 @@ ___
 
 ###  timeOut
 
-**● timeOut**: *`Date`*
+**● timeOut**: *`number`*
 
-*Defined in Class2/LockResult.d.ts:25*
+*Defined in Class2/LockResult.ts:14*
 
-Gets/Sets timeout value;
-
-#####
+Gets/Sets timeout value
 
 ___
 <a id="token"></a>
@@ -65,11 +63,9 @@ ___
 
 **● token**: *`string`*
 
-*Defined in Class2/LockResult.d.ts:20*
+*Defined in Class2/LockResult.ts:9*
 
 Gets/sets lock token associated with the lock.
-
-#####
 
 ___
 

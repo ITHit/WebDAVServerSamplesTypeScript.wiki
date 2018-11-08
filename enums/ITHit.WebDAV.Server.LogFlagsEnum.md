@@ -1,17 +1,15 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)
+[ithit.webdav.server](Home) > [LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)
 
 # Enumeration: LogFlagsEnum
 
 Logging options.
 
-#####
-
 ## Index
 
 ### Enumeration members
 
-* [LogGetResponseBody](ITHit.WebDAV.Server.LogFlagsEnum#loggetresponsebody)
-* [LogPutRequestBody](ITHit.WebDAV.Server.LogFlagsEnum#logputrequestbody)
+* [logGetResponseBody](ITHit.WebDAV.Server.LogFlagsEnum#loggetresponsebody)
+* [logPutRequestBody](ITHit.WebDAV.Server.LogFlagsEnum#logputrequestbody)
 
 ---
 
@@ -19,20 +17,32 @@ Logging options.
 
 <a id="loggetresponsebody"></a>
 
-###  LogGetResponseBody
+###  logGetResponseBody
 
-**LogGetResponseBody**:  = 1
+**logGetResponseBody**:  = 1
 
-*Defined in LogFlagsEnum.d.ts:14*
+*Defined in LogFlagsEnum.ts:14*
+
+If this flag is set the GET response body will be logged.
+
+*__remarks__*: The body of the GET response may be very large and often not human readable.
+
+*__remarks__*: It make sense to enable GET body logging for CalDAV and CardDAV servers and disable in other cases.
 
 ___
 <a id="logputrequestbody"></a>
 
-###  LogPutRequestBody
+###  logPutRequestBody
 
-**LogPutRequestBody**:  = 2
+**logPutRequestBody**:  = 2
 
-*Defined in LogFlagsEnum.d.ts:15*
+*Defined in LogFlagsEnum.ts:21*
+
+If this flag is set the PUT request body will be logged.
+
+*__remarks__*: The body of the PUT request may be very large and often not human readable.
+
+*__remarks__*: It make sense to enable PUT body logging for CalDAV and CardDAV servers and disable in other cases.
 
 ___
 

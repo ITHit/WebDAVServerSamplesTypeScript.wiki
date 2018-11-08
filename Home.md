@@ -1,6 +1,4 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server)
 
-# Module: Server
 
 ## Index
 
@@ -9,11 +7,9 @@
 * [Class1](ITHit.WebDAV.Server.Class1)
 * [Class2](ITHit.WebDAV.Server.Class2)
 * [Extensibility](ITHit.WebDAV.Server.Extensibility)
-* [MicrosoftExtensions](ITHit.WebDAV.Server.MicrosoftExtensions)
+* [Logger](ITHit.WebDAV.Server.Logger)
 * [Paging](ITHit.WebDAV.Server.Paging)
-* [Quota](ITHit.WebDAV.Server.Quota)
 * [ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)
-* [Search](ITHit.WebDAV.Server.Search)
 
 ### Enumerations
 
@@ -27,8 +23,6 @@
 * [DavStatus](ITHit.WebDAV.Server.DavStatus)
 * [EncodeUtil](ITHit.WebDAV.Server.EncodeUtil)
 * [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)
-* [InvalidLicenseException](ITHit.WebDAV.Server.InvalidLicenseException)
-* [MimeType](ITHit.WebDAV.Server.MimeType)
 * [MultistatusException](ITHit.WebDAV.Server.MultistatusException)
 * [PropertyName](ITHit.WebDAV.Server.PropertyName)
 * [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
@@ -40,5 +34,21 @@
 * [IItemCollection](ITHit.WebDAV.Server.IItemCollection)
 * [ILogger](ITHit.WebDAV.Server.ILogger)
 
+### Variables
+
+* [DAV](#dav)
+
 ---
+
+## Variables
+
+<a id="dav"></a>
+
+### `<Const>` DAV
+
+**● DAV**: *"DAV:"* = "DAV:"
+
+*Defined in ErrorDetails.ts:1*
+
+___
 

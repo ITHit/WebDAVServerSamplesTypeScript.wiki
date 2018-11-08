@@ -1,12 +1,10 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Class1](ITHit.WebDAV.Server.Class1) > [IFile](ITHit.WebDAV.Server.Class1.IFile)
+[ithit.webdav.server](Home) > [Class1](ITHit.WebDAV.Server.Class1) > [IFile](ITHit.WebDAV.Server.Class1.IFile)
 
 # Interface: IFile
 
 Represents a file in the WebDAV repository.
 
-#####
-*__remarks__*:   
-This interface represents a file in a repository. This is a marker interface derived from [IContent](ITHit.WebDAV.Server.IContent) and [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) , it does not add any additional properties or methods. [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) property must return the MIME type of the file.
+*__remarks__*: This interface represents a file in a repository. This is a marker interface derived from [IContent](ITHit.WebDAV.Server.IContent) and [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) , it does not add any additional properties or methods. {@link IContent.ContentType} property must return the MIME type of the file.
 
 ## Hierarchy
 
@@ -51,16 +49,9 @@ This interface represents a file in a repository. This is a marker interface der
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[contentLength](ITHit.WebDAV.Server.IContent#contentlength)*
 
-*Defined in IContent.d.ts:34*
+*Defined in IContent.ts:23*
 
 Gets the size of the file content in bytes.
-
-#####
-*__remarks__*:   
-
-A value of this property is used when listing folder content (in PROPFIND request) as well as when reading file content (in GET request and HEAD requests).
-
-A value returned by this property must exacly match the ammount of bytes returned by method. Otherwise the file content will be truncated or the GET request will never finish writing output.
 
 ___
 <a id="contenttype"></a>
@@ -71,16 +62,9 @@ ___
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[contentType](ITHit.WebDAV.Server.IContent#contenttype)*
 
-*Defined in IContent.d.ts:28*
+*Defined in IContent.ts:19*
 
-Gets the media type of the file.
-
-#####
-*__remarks__*:   
-
-The mime-type provided by this property is returned in a Content-Type header with GET request.
-
-When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
+Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
 
 ___
 <a id="created"></a>
@@ -91,11 +75,9 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[created](ITHit.WebDAV.Server.IHierarchyItem#created)*
 
-*Defined in IHierarchyItem.d.ts:34*
+*Defined in IHierarchyItem.ts:32*
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
-
-#####
 
 ___
 <a id="etag"></a>
@@ -106,18 +88,9 @@ ___
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[etag](ITHit.WebDAV.Server.IContent#etag)*
 
-*Defined in IContent.d.ts:47*
+*Defined in IContent.ts:30*
 
-Gets entity tag - string that identifies current state of resource's content.
-
-#####
-*__remarks__*:   
-
-This property shall return different value if content changes. Typically you will return either file content cheksum or hash or counter which increases with every modification. Change ETag every time a file content is updated in [write](ITHit.WebDAV.Server.IContent#write) method, together with a modification date. Do NOT change ETag when locking/unlocking a file.
-
-Return null to indicate that server doesn't support ETags. Note that many client applications, including Microsoft Office, require ETag for correct functioning.
-
-More information about ETags could be found here: [http://en.wikipedia.org/wiki/HTTP_ETag](http://en.wikipedia.org/wiki/HTTP_ETag).
+Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP\_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
 
 ___
 <a id="modified"></a>
@@ -128,13 +101,11 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[modified](ITHit.WebDAV.Server.IHierarchyItem#modified)*
 
-*Defined in IHierarchyItem.d.ts:41*
+*Defined in IHierarchyItem.ts:39*
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
 
-#####
-*__remarks__*:   
-Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
+*__remarks__*: Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
 
 ___
 <a id="name"></a>
@@ -145,11 +116,9 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[name](ITHit.WebDAV.Server.IHierarchyItem#name)*
 
-*Defined in IHierarchyItem.d.ts:29*
+*Defined in IHierarchyItem.ts:27*
 
 Gets the name of the item in repository.
-
-#####
 
 ___
 <a id="path"></a>
@@ -160,26 +129,13 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[path](ITHit.WebDAV.Server.IHierarchyItem#path)*
 
-*Defined in IHierarchyItem.d.ts:58*
+*Defined in IHierarchyItem.ts:51*
 
 Unique item path in the repository relative to storage root.
 
-#####
-*__remarks__*:   
+*__remarks__*: The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call {@link DavRequest.ApplicationPath} property and attach it to url returned by {@link Path} property.
 
-The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.applicationPath](ITHit.WebDAV.Server.Extensibility.DavRequest#applicationpath) property and attach it to url returned by [path](ITHit.WebDAV.Server.IHierarchyItem#path) property.
-
-Every part of the path (between '/' characters) shall be encoded, for example using [EncodeUtil](ITHit.WebDAV.Server.EncodeUtil) .
-
-Examples:
-
-*   File: myfolder/my%20doc.docx
-  
-*   Folder: myfolder/folder/
-  
-*   History item: myfolder/mydoc.docx?history
-  
-*   Version: myfolder/mydoc.docx?version=5
+*__remarks__*: Every part of the path (between '/' characters) shall be encoded,
 
 ___
 
@@ -189,102 +145,95 @@ ___
 
 ###  copyTo
 
-▸ **copyTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
+▸ **copyTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `void`
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto)*
 
-*Defined in IHierarchyItem.d.ts:83*
+*Defined in IHierarchyItem.ts:76*
 
 Creates a copy of this item with a new name in the destination folder.
 
-#####
-*__remarks__*:   
+*__exception__*: LockedException Destination item was locked and client did not provide lock token.
 
-If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error container.
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
+*__exception__*: InsufficientStorageException Quota limit is reached.
 
-*__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.LockedException) Destination item was locked and client did not provide lock token.
+*__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
 
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
+*__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) if destination folder doesn't exist.
 
-*__throws__*: [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException) Quota limit is reached.
+*__remarks__*: If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
 
-*__throws__*: [MultistatusException](ITHit.WebDAV.Server.MultistatusException) Errors has occured during processing of item in the subtree and whole operation shall be aborted.
-
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases. Possible status value is if destination folder doesn't exist.
+*__remarks__*: A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  If some items fail to copy but operation in whole shall be continued, add information about the error into <paramref name="multistatus" /> using [addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string, DavException)} . |
 
-**Returns:** `Promise`<`void`>
-.
+**Returns:** `void`
 
 ___
 <a id="delete"></a>
 
 ###  delete
 
-▸ **delete**(multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
+▸ **delete**(multistatus: *`Error`*): `Promise`<`void`>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[delete](ITHit.WebDAV.Server.IHierarchyItem#delete)*
 
-*Defined in IHierarchyItem.d.ts:115*
+*Defined in IHierarchyItem.ts:112*
 
 Deletes this item.
 
-#####
-*__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.LockedException) This item or its parent was locked and client did not provide lock token.
+*__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
 
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-*__throws__*: [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException) Quota limit is reached.
+*__exception__*: InsufficientStorageException Quota limit is reached.
 
-*__throws__*: [MultistatusException](ITHit.WebDAV.Server.MultistatusException) Errors has occured during processing of item in the subtree and whole operation shall be aborted.
+*__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
 
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases. Possible status value is if destination folder doesn't exist.
+*__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) if destination folder doesn't exist.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
-| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  If some items fail to delete but operation in whole shall be continued, add information about the error into <paramref name="multistatus" /> using [addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,DavException)} . |
 
 **Returns:** `Promise`<`void`>
-.
 
 ___
 <a id="getproperties"></a>
 
 ###  getProperties
 
-▸ **getProperties**(props: *`IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>*, allprop: *`boolean`*): `Promise`<`IEnumerable`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)>>
+▸ **getProperties**(props: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*, allprop: *`boolean`*): `Promise`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getProperties](ITHit.WebDAV.Server.IHierarchyItem#getproperties)*
 
-*Defined in IHierarchyItem.d.ts:126*
+*Defined in IHierarchyItem.ts:123*
 
-Gets values of all properties or selected properties for this item.
+Gets values of all properties or selected properties for this item. If a property does not exist for this hierarchy item then the property value shall not be returned.
 
-#####
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
+*__exception__*: DavException In other cases.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
-| props | `IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)> |  (System.Collections.Generic.IEnumerable`1) with property names which values are requested by WebDAV client. If a property does not exist for this hierarchy item then the property value shall not be returned. |
-| allprop | `boolean` |  If it is <c>true</c> it means that besides properties listed in <paramref name="props" /> you need to return all properties you think may be useful to client. |
+| props | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |
+| allprop | `boolean` |  If it is true it means that besides properties listed in @paramref props you need to return all properties you think may be useful to client. |
 
-**Returns:** `Promise`<`IEnumerable`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)>>
+**Returns:** `Promise`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]>
 Enumerable with property values.
 
 ___
@@ -292,20 +241,17 @@ ___
 
 ###  getPropertyNames
 
-▸ **getPropertyNames**(): `Promise`<`IEnumerable`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>>
+▸ **getPropertyNames**(): `Promise`<[PropertyName](ITHit.WebDAV.Server.PropertyName)[]>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getPropertyNames](ITHit.WebDAV.Server.IHierarchyItem#getpropertynames)*
 
-*Defined in IHierarchyItem.d.ts:135*
+*Defined in IHierarchyItem.ts:131*
 
 Gets names of all properties for this item.
 
-#####
-*__remarks__*:   
+*__remarks__*: Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
 
-Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
-
-**Returns:** `Promise`<`IEnumerable`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>>
+**Returns:** `Promise`<[PropertyName](ITHit.WebDAV.Server.PropertyName)[]>
 Enumerable with available property names.
 
 ___
@@ -313,38 +259,35 @@ ___
 
 ###  moveTo
 
-▸ **moveTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
+▸ **moveTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, multistatus: *`Error`*): `void`
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto)*
 
-*Defined in IHierarchyItem.d.ts:102*
+*Defined in IHierarchyItem.ts:96*
 
 Moves this item to the destination folder under a new name.
 
-#####
-*__remarks__*:   
-If the item is locked the server must not move any locks with the item. However, items must be added to an existing lock at the destination.
+*__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
 
-*__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.LockedException) The source or the destination item was locked and client did not provide lock token.
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
+*__exception__*: InsufficientStorageException Quota limit is reached.
 
-*__throws__*: [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException) Quota limit is reached.
+*__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
 
-*__throws__*: [MultistatusException](ITHit.WebDAV.Server.MultistatusException) Errors has occured during processing of item in the subtree and whole operation shall be aborted.
+*__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) if destination folder doesn't exist.
 
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases. Possible status value is if destination folder doesn't exist.
+*__remarks__*: If the item is locked the server must not move any locks with the item. However, items must be added to an existing lock at the destination.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
-| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  If some items fail to copy but operation in whole shall be continued, add information about the error into <paramref name="multistatus" /> using [addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,DavException)} . |
 
-**Returns:** `Promise`<`void`>
-.
+**Returns:** `void`
 
 ___
 <a id="read"></a>
@@ -355,88 +298,71 @@ ___
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[read](ITHit.WebDAV.Server.IContent#read)*
 
-*Defined in IContent.d.ts:68*
+*Defined in IContent.ts:44*
 
-Reads the file content from the repository and writes it to the specified stream.
+Reads the file content from the repository and writes it to the specified stream. By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: Client application can request only a part of a file specifying @b Range header. Download managers may use this header to download single file using several threads at a time.
 
-#####
-*__remarks__*:   
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: `HttpContext.Current.Response.BufferOutput = false;`
-
-Client application can request only a part of a file specifying **Range** header. Download managers may use this header to download single file using several threads at a time.
-
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
-
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
+*__exception__*: DavException In other cases.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | output | `ServerResponse` |  Output stream. |
 | startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
 | count | `number` |  The number of bytes to be written to the output stream. |
 
 **Returns:** `Promise`<`void`>
-.
 
 ___
 <a id="updateproperties"></a>
 
 ###  updateProperties
 
-▸ **updateProperties**(setProps: *`IList`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)>*, delProps: *`IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)>*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
+▸ **updateProperties**(setProps: *[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]*, delProps: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*, multistatus: *`Error`*): `void`
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)*
 
-*Defined in IHierarchyItem.d.ts:162*
+*Defined in IHierarchyItem.ts:171*
 
 Adds, modifies and removes properties for this item.
 
-#####
-*__remarks__*:   
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-In your [updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
+*__exception__*: InsufficientStorageException Quota limit is reached.
 
-*   [IAclHierarchyItem.setOwner](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#setowner)
-  
-*   [IAclHierarchyItem.setGroup](ITHit.WebDAV.Server.Acl.IAclHierarchyItem#setgroup)
-  
-*   [IVersionableItem.setAutoVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#setautoversion)
-  
-*   [IDeltaVItem.setComment](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcomment)
-  
-*   [IDeltaVItem.setCreatorDisplayName](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcreatordisplayname)
-  
-*   [IPrincipal.setGroupMembers](ITHit.WebDAV.Server.Acl.IPrincipal#setgroupmembers)
-  
-*   [updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)
-  
-Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
+*__exception__*: LockedException This item was locked and client did not provide lock token.
 
-The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
+*__exception__*: MultistatusException The exception shall contain statuses for all properties that failed to update. Typical property error statuses:
 
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
+*   [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) - the client has provided a value whose semantics are not appropriate for the property, this includes trying to set read-only properties.
+*   [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) - indicates this action would have succeeded if it were not for the conflict with updating/removing some other property.
 
-*__throws__*: [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException) Quota limit is reached.
+*__exception__*: DavException In other cases.
 
-*__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.LockedException) This item was locked and client did not provide lock token.
+*__remarks__*: In your {@link IHierarchyItem.UpdateProperties} implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*__throws__*: [MultistatusException](ITHit.WebDAV.Server.MultistatusException) The exception shall contain statuses for all properties that failed to update. Typical property error statuses: \- the client has provided a value whose semantics are not appropriate for the property, this includes trying to set read-only properties. \- indicates this action would have succeeded if it were not for the conflict with updating/removing some other property.
+*   {@link IAclHierarchyItem.SetOwner(IPrincipal)}
+*   {@link IAclHierarchyItem.SetGroup(IPrincipal)}
+*   {@link IVersionableItem.SetAutoVersion(AutoVersion)}
+*   {@link IDeltaVItem.SetComment(string)}
+*   {@link IDeltaVItem.SetCreatorDisplayName(string)}
+*   {@link IPrincipal.SetGroupMembers(IList{IPrincipal})}
+*   {@link IHierarchyItem.UpdateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
 
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
+*__remarks__*: The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in {@link DavContextBase.BeforeResponse} .
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
-| setProps | `IList`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)> |  List of properties to be set. |
-| delProps | `IList`<[PropertyName](ITHit.WebDAV.Server.PropertyName)> |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into <paramref name="multistatus" /> using [addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| setProps | [PropertyValue](ITHit.WebDAV.Server.PropertyValue)[] |  List of properties to be set. |
+| delProps | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of property names to be removed. Properties that don't exist shall be skipped. |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in {@link DavContextBase.BeforeResponse} , add information about the error into @paramref multistatus using {@link MultistatusException.AddInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
-**Returns:** `Promise`<`void`>
-.
+**Returns:** `void`
 
 ___
 <a id="write"></a>
@@ -447,20 +373,36 @@ ___
 
 *Inherited from [IContent](ITHit.WebDAV.Server.IContent).[write](ITHit.WebDAV.Server.IContent#write)*
 
-*Defined in IContent.d.ts:70*
+*Defined in IContent.ts:75*
 
-Result of DocsGenerator activity
+Saves the content of the file from the specified stream to the WebDAV repository.
+
+*__exception__*: LockedException The file was locked and client did not provide lock token.
+
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
+
+*__exception__*: InsufficientStorageException Quota limit is reached.
+
+*__exception__*: DavException In other cases.
+
+*__desc__*: IIS and ASP.NET does not support files upload larger than 2Gb. If you need to upload files larger than 2Gb you must develop HttpListener-based WebDAV server or implement resumable upload interfaces. If you are creating HttpHandler-based WebDAV server you must specify the file maximum upload size in web.config of your web application. By default maximum upload size is set to 4096 KB (4 MB) by ASP.NET. This limit is used to prevent denial of service attacks caused by users posting large files to the server. To increase the upload limit add <httpRuntime> section to your web application web.config file and specify the limit in kilobytes
+
+*__desc__*: When client uploads file to IIS, ASP.NET first creates the file in a the temporary upload directory. Only when the entire file is uploaded to server you can read its content from stream. By default ASP.NET uploads files to @b %FrameworkInstallLocation%\\Temporary ASP.NET Files folder. You must make sure you have enough disk space to keep temporary files uploaded to your server. To change this folder location add the following section to your web.config file
+
+*__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload.PutUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| content | `IncomingMessage` |
-| contentType | `string` |
-| startIndex | `number` |
-| totalFileSize | `number` |
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| content | `IncomingMessage` |  Stream to read the content of the file from. |
+| contentType | `string` |  Indicates the media type of the file. |
+| startIndex | `number` |  Start offset to which content shall be saved. |
+| totalFileSize | `number` |  Entire length of the file. Is is not less then length of @paramref content stream. |
 
 **Returns:** `Promise`<`boolean`>
+Boolean value indicating whether entire stream was written. This value is used by engine to take decision whether
+autocheckin shall be performed.
 
 ___
 

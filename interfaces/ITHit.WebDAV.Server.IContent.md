@@ -1,10 +1,8 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [IContent](ITHit.WebDAV.Server.IContent)
+[ithit.webdav.server](Home) > [IContent](ITHit.WebDAV.Server.IContent)
 
 # Interface: IContent
 
-Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Class1.IFile) .
-
-#####
+Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Class1.IFile).
 
 ## Hierarchy
 
@@ -35,16 +33,9 @@ Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Cla
 
 **● contentLength**: *`number`*
 
-*Defined in IContent.d.ts:34*
+*Defined in IContent.ts:23*
 
 Gets the size of the file content in bytes.
-
-#####
-*__remarks__*:   
-
-A value of this property is used when listing folder content (in PROPFIND request) as well as when reading file content (in GET request and HEAD requests).
-
-A value returned by this property must exacly match the ammount of bytes returned by method. Otherwise the file content will be truncated or the GET request will never finish writing output.
 
 ___
 <a id="contenttype"></a>
@@ -53,16 +44,9 @@ ___
 
 **● contentType**: *`string`*
 
-*Defined in IContent.d.ts:28*
+*Defined in IContent.ts:19*
 
-Gets the media type of the file.
-
-#####
-*__remarks__*:   
-
-The mime-type provided by this property is returned in a Content-Type header with GET request.
-
-When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
+Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
 
 ___
 <a id="etag"></a>
@@ -71,18 +55,9 @@ ___
 
 **● etag**: *`string`*
 
-*Defined in IContent.d.ts:47*
+*Defined in IContent.ts:30*
 
-Gets entity tag - string that identifies current state of resource's content.
-
-#####
-*__remarks__*:   
-
-This property shall return different value if content changes. Typically you will return either file content cheksum or hash or counter which increases with every modification. Change ETag every time a file content is updated in [write](ITHit.WebDAV.Server.IContent#write) method, together with a modification date. Do NOT change ETag when locking/unlocking a file.
-
-Return null to indicate that server doesn't support ETags. Note that many client applications, including Microsoft Office, require ETag for correct functioning.
-
-More information about ETags could be found here: [http://en.wikipedia.org/wiki/HTTP_ETag](http://en.wikipedia.org/wiki/HTTP_ETag).
+Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP\_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
 
 ___
 
@@ -94,31 +69,23 @@ ___
 
 ▸ **read**(output: *`ServerResponse`*, startIndex: *`number`*, count: *`number`*): `Promise`<`void`>
 
-*Defined in IContent.d.ts:68*
+*Defined in IContent.ts:44*
 
-Reads the file content from the repository and writes it to the specified stream.
+Reads the file content from the repository and writes it to the specified stream. By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: Client application can request only a part of a file specifying @b Range header. Download managers may use this header to download single file using several threads at a time.
 
-#####
-*__remarks__*:   
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
 
-By default ASP.NET buffers content on server side before sending output. You must turn off buffering to eliminate keeping entire file content in memory before sending: `HttpContext.Current.Response.BufferOutput = false;`
-
-Client application can request only a part of a file specifying **Range** header. Download managers may use this header to download single file using several threads at a time.
-
-*__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.NeedPrivilegesException} The user doesn't have enough privileges.
-
-*__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
+*__exception__*: DavException In other cases.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | output | `ServerResponse` |  Output stream. |
 | startIndex | `number` |  The zero-bazed byte offset in file content at which to begin copying bytes to the output stream. |
 | count | `number` |  The number of bytes to be written to the output stream. |
 
 **Returns:** `Promise`<`void`>
-.
 
 ___
 <a id="write"></a>
@@ -127,20 +94,36 @@ ___
 
 ▸ **write**(content: *`IncomingMessage`*, contentType: *`string`*, startIndex: *`number`*, totalFileSize: *`number`*): `Promise`<`boolean`>
 
-*Defined in IContent.d.ts:70*
+*Defined in IContent.ts:75*
 
-Result of DocsGenerator activity
+Saves the content of the file from the specified stream to the WebDAV repository.
+
+*__exception__*: LockedException The file was locked and client did not provide lock token.
+
+*__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
+
+*__exception__*: InsufficientStorageException Quota limit is reached.
+
+*__exception__*: DavException In other cases.
+
+*__desc__*: IIS and ASP.NET does not support files upload larger than 2Gb. If you need to upload files larger than 2Gb you must develop HttpListener-based WebDAV server or implement resumable upload interfaces. If you are creating HttpHandler-based WebDAV server you must specify the file maximum upload size in web.config of your web application. By default maximum upload size is set to 4096 KB (4 MB) by ASP.NET. This limit is used to prevent denial of service attacks caused by users posting large files to the server. To increase the upload limit add <httpRuntime> section to your web application web.config file and specify the limit in kilobytes
+
+*__desc__*: When client uploads file to IIS, ASP.NET first creates the file in a the temporary upload directory. Only when the entire file is uploaded to server you can read its content from stream. By default ASP.NET uploads files to @b %FrameworkInstallLocation%\\Temporary ASP.NET Files folder. You must make sure you have enough disk space to keep temporary files uploaded to your server. To change this folder location add the following section to your web.config file
+
+*__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload.PutUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| content | `IncomingMessage` |
-| contentType | `string` |
-| startIndex | `number` |
-| totalFileSize | `number` |
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| content | `IncomingMessage` |  Stream to read the content of the file from. |
+| contentType | `string` |  Indicates the media type of the file. |
+| startIndex | `number` |  Start offset to which content shall be saved. |
+| totalFileSize | `number` |  Entire length of the file. Is is not less then length of @paramref content stream. |
 
 **Returns:** `Promise`<`boolean`>
+Boolean value indicating whether entire stream was written. This value is used by engine to take decision whether
+autocheckin shall be performed.
 
 ___
 

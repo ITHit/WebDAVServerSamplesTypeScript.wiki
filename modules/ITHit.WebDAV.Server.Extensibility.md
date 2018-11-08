@@ -1,4 +1,4 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Extensibility](ITHit.WebDAV.Server.Extensibility)
+[ithit.webdav.server](Home) > [Extensibility](ITHit.WebDAV.Server.Extensibility)
 
 # Module: Extensibility
 

@@ -1,4 +1,4 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [ResumableUpload](ITHit.WebDAV.Server.ResumableUpload) > [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
+[ithit.webdav.server](Home) > [ResumableUpload](ITHit.WebDAV.Server.ResumableUpload) > [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
 
 # Interface: IResumableUploadBase
 

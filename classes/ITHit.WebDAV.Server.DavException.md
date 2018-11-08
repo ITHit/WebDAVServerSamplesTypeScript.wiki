@@ -1,22 +1,20 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [DavException](ITHit.WebDAV.Server.DavException)
+[ithit.webdav.server](Home) > [DavException](ITHit.WebDAV.Server.DavException)
 
 # Class: DavException
 
 Exception which can be thrown by WebDAV interface implementations.
 
-#####
-*__remarks__*:   
-There are some other exceptions derived from this one which contain specific fields, like [NeedPrivilegesException](ITHit.WebDAV.Server.Acl.NeedPrivilegesException) .
+*__remarks__*: There are some other exceptions derived from this one which contain specific fields, like {@link NeedPrivilegesException}.
 
 ## Hierarchy
 
-**DavException**
+ `Error`
+
+**↳ DavException**
 
 ↳  [MultistatusException](ITHit.WebDAV.Server.MultistatusException)
 
 ↳  [LockedException](ITHit.WebDAV.Server.Class2.LockedException)
-
-↳  [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException)
 
 ## Index
 
@@ -27,7 +25,12 @@ There are some other exceptions derived from this one which contain specific fie
 ### Properties
 
 * [code](ITHit.WebDAV.Server.DavException#code)
+* [data](ITHit.WebDAV.Server.DavException#data)
 * [errorDetails](ITHit.WebDAV.Server.DavException#errordetails)
+* [message](ITHit.WebDAV.Server.DavException#message)
+* [name](ITHit.WebDAV.Server.DavException#name)
+* [stack](ITHit.WebDAV.Server.DavException#stack)
+* [Error](ITHit.WebDAV.Server.DavException#error)
 
 ### Methods
 
@@ -43,84 +46,20 @@ There are some other exceptions derived from this one which contain specific fie
 
 ###  constructor
 
-⊕ **new DavException**(message: *`string`*): [DavException](ITHit.WebDAV.Server.DavException)
+⊕ **new DavException**(message: *`string`*, innerException?: *[Error](ITHit.WebDAV.Server.DavException#error)*, status?: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*, errorDetails?: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*): [DavException](ITHit.WebDAV.Server.DavException)
 
-⊕ **new DavException**(message: *`string`*, innerException: *`Exception`*): [DavException](ITHit.WebDAV.Server.DavException)
+*Defined in DavException.ts:25*
 
-⊕ **new DavException**(message: *`string`*, status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*): [DavException](ITHit.WebDAV.Server.DavException)
-
-⊕ **new DavException**(message: *`string`*, innerException: *`Exception`*, status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*): [DavException](ITHit.WebDAV.Server.DavException)
-
-⊕ **new DavException**(message: *`string`*, status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*, errorDetails: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*): [DavException](ITHit.WebDAV.Server.DavException)
-
-⊕ **new DavException**(message: *`string`*, innerException: *`Exception`*, status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*, errorDetails: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*): [DavException](ITHit.WebDAV.Server.DavException)
-
-*Defined in DavException.d.ts:20*
+Initializes a new instance of the [DavException](ITHit.WebDAV.Server.DavException) class with a specified error message, description, status code and a reference to the inner exception that is the cause of this exception.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
+| Name | Type | Description |
+| ------ | ------ | ------ |
 | message | `string` |
-
-**Returns:** [DavException](ITHit.WebDAV.Server.DavException)
-
-*Defined in DavException.d.ts:21*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
-| innerException | `Exception` |
-
-**Returns:** [DavException](ITHit.WebDAV.Server.DavException)
-
-*Defined in DavException.d.ts:22*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
-| status | [DavStatus](ITHit.WebDAV.Server.DavStatus) |
-
-**Returns:** [DavException](ITHit.WebDAV.Server.DavException)
-
-*Defined in DavException.d.ts:23*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
-| innerException | `Exception` |
-| status | [DavStatus](ITHit.WebDAV.Server.DavStatus) |
-
-**Returns:** [DavException](ITHit.WebDAV.Server.DavException)
-
-*Defined in DavException.d.ts:24*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
-| status | [DavStatus](ITHit.WebDAV.Server.DavStatus) |
-| errorDetails | [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails) |
-
-**Returns:** [DavException](ITHit.WebDAV.Server.DavException)
-
-*Defined in DavException.d.ts:25*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| message | `string` |
-| innerException | `Exception` |
-| status | [DavStatus](ITHit.WebDAV.Server.DavStatus) |
-| errorDetails | [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails) |
+| `Optional` innerException | [Error](ITHit.WebDAV.Server.DavException#error) |  The exception that is the cause of the current exception, or a null reference (Nothing in Visual Basic) if no inner exception is specified. |
+| `Optional` status | [DavStatus](ITHit.WebDAV.Server.DavStatus) |
+| `Optional` errorDetails | [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails) |  XML element name and namespace which provides more specific information about error. |
 
 **Returns:** [DavException](ITHit.WebDAV.Server.DavException)
 
@@ -134,11 +73,18 @@ ___
 
 **● code**: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*
 
-*Defined in DavException.d.ts:37*
+*Defined in DavException.ts:18*
 
 HTTP status code and description that will be sent to client.
 
-#####
+___
+<a id="data"></a>
+
+###  data
+
+**● data**: *`any`[]*
+
+*Defined in DavException.ts:25*
 
 ___
 <a id="errordetails"></a>
@@ -147,11 +93,54 @@ ___
 
 **● errorDetails**: *[ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)*
 
-*Defined in DavException.d.ts:32*
+*Defined in DavException.ts:24*
 
 Contains XML element name and namespace which will be written to the response body. It provides more information about error which can be interpreted by clients.
 
-#####
+___
+<a id="message"></a>
+
+###  message
+
+**● message**: *`string`*
+
+*Inherited from Error.message*
+
+*Defined in node_modules/typescript/lib/lib.es5.d.ts:904*
+
+___
+<a id="name"></a>
+
+###  name
+
+**● name**: *`string`*
+
+*Inherited from Error.name*
+
+*Defined in node_modules/typescript/lib/lib.es5.d.ts:903*
+
+___
+<a id="stack"></a>
+
+### `<Optional>` stack
+
+**● stack**: * `undefined` &#124; `string`
+*
+
+*Inherited from Error.stack*
+
+*Overrides Error.stack*
+
+*Defined in node_modules/typescript/lib/lib.es5.d.ts:905*
+
+___
+<a id="error"></a>
+
+### `<Static>` Error
+
+**● Error**: *`ErrorConstructor`*
+
+*Defined in node_modules/typescript/lib/lib.es5.d.ts:914*
 
 ___
 
@@ -163,22 +152,20 @@ ___
 
 ▸ **canGroupWith**(other: *[DavException](ITHit.WebDAV.Server.DavException)*): `boolean`
 
-*Defined in DavException.d.ts:84*
+*Defined in DavException.ts:109*
 
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
 
-#####
-*__remarks__*:   
-This method shall return true if both exceptions would produce the same output in method not taking into account property name.
+*__remarks__*: This method shall return true if both exceptions would produce the same output in @see Render method not taking into account property name.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | other | [DavException](ITHit.WebDAV.Server.DavException) |  Exception to test. |
 
 **Returns:** `boolean`
-<c>true</c> if exceptions can be reported as one.
+true if exceptions can be reported as one.
 
 ___
 <a id="render"></a>
@@ -187,23 +174,19 @@ ___
 
 ▸ **render**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, renderContent: *`boolean`*): `Promise`<`void`>
 
-*Defined in DavException.d.ts:58*
+*Defined in DavException.ts:61*
 
 Writes exception to the output writer.
 
-#####
-*__remarks__*:   
-Full response shall be formed, including HTTP status and headers. `<![CDATA[ HTTP/1.1 409 Conflict Content-Type: text/xml; charset="utf-8" Content-Length: 97`
-
-`<D:error xmlns:D="DAV:"> <D:must-be-checked-out/> <D:responsedescription>Item must be checked out. ]]>`
+*__remarks__*: Full response shall be formed, including HTTP status and headers.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
-| context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) . |
-| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Instance of [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) . |
-| renderContent | `boolean` |  Some methods, like "HEAD" forbid any content in response, this parameter will be <c>false</c> in this case and nothing shall be written in the response. |
+| context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase). |
+| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Instance of [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem). |
+| renderContent | `boolean` |  Some methods, like "HEAD" forbid any content in response, this parameter will be false in this case and nothing shall be written in the response. |
 
 **Returns:** `Promise`<`void`>
 
@@ -212,24 +195,22 @@ ___
 
 ###  renderInline
 
-▸ **renderInline**(writer: *`any`*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
+▸ **renderInline**(writer: *`any`*, context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `void`
 
-*Defined in DavException.d.ts:73*
+*Defined in DavException.ts:93*
 
 Writes exception as part of MultistatusException.
 
-#####
-*__remarks__*:   
-Only body shall be written. Text in [message](System.Exception#message) shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception. `]]>`
+*__remarks__*: Only body shall be written. Text in {@link Exception.message} shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
-| writer | `any` |  (System.Xml.XmlWriter) to which to write exception. |
+| writer | `any` |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) . |
 
-**Returns:** `Promise`<`void`>
+**Returns:** `void`
 
 ___
 

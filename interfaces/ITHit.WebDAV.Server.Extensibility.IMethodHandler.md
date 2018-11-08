@@ -1,17 +1,14 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Extensibility](ITHit.WebDAV.Server.Extensibility) > [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
+[ithit.webdav.server](Home) > [Extensibility](ITHit.WebDAV.Server.Extensibility) > [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
 
 # Interface: IMethodHandler
 
 Represents HTTP method handler.
 
-#####
-*__remarks__*:   
+*__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call {@link DavEngine.RegisterMethodHandler} method passing HTTP method name and object instance implementing. The original handler, if any, is returned from {@link DavEngine.RegisterMethodHandler} method.
 
-The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call [DavEngine.registerMethodHandler](ITHit.WebDAV.Server.DavEngine#registermethodhandler) method passing HTTP method name and object instance implementing [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) . The original handler, if any, is returned from [DavEngine.registerMethodHandler](ITHit.WebDAV.Server.DavEngine#registermethodhandler) method.
+*__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to ProcessRequest method as a parameter.
 
-The [processRequest](ITHit.WebDAV.Server.Extensibility.IMethodHandler#processrequest) method of this interface is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
-
-The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) when all update methods have been called and the handler is about to start writing response.
+*__remarks__*: The handler must call {@link DavContextBase.BeforeResponse} when all update methods have been called and the handler is about to start writing response.
 
 ## Hierarchy
 
@@ -40,11 +37,10 @@ The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavCon
 
 **● enableInputDebugLogging**: *`boolean`*
 
-*Defined in Extensibility/IMethodHandler.d.ts:53*
+*Defined in Extensibility/IMethodHandler.ts:43*
 
 Determines whether input read by this handler shall be logged if debug logging is enabled.
 
-#####
 *__returns__*: Boolean indicating whether input shall be logged in debug mode.
 
 ___
@@ -54,12 +50,11 @@ ___
 
 **● enableOutputBuffering**: *`boolean`*
 
-*Defined in Extensibility/IMethodHandler.d.ts:38*
+*Defined in Extensibility/IMethodHandler.ts:31*
 
 Determines whether engine can buffer content to calculate content length.
 
-#####
-*__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if [DavEngine.calculateContentLength](ITHit.WebDAV.Server.DavEngine#calculatecontentlength) is true.
+*__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngine.CalculateContentLength} is true.
 
 ___
 <a id="enableoutputdebuglogging"></a>
@@ -68,11 +63,10 @@ ___
 
 **● enableOutputDebugLogging**: *`boolean`*
 
-*Defined in Extensibility/IMethodHandler.d.ts:46*
+*Defined in Extensibility/IMethodHandler.ts:37*
 
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
 
-#####
 *__returns__*: Boolean indicating whether output shall be logged in debug mode.
 
 ___
@@ -85,45 +79,39 @@ ___
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IMethodHandler.d.ts:74*
+*Defined in Extensibility/IMethodHandler.ts:58*
 
-Determines whether this method shall be enlisted in 'supported-method-set' for .
-
-#####
+Determines whether this method shall be enlisted in 'supported-method-set' for item .
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) or <b>null</b>. |
+| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from {@link DavContextBase.GetHierarchyItem} or null. |
 
 **Returns:** `boolean`
-Boolean indicating whether this handler implementation can handle request for the item.
 
 ___
 <a id="processrequest"></a>
 
 ###  processRequest
 
-▸ **processRequest**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `Promise`<`void`>
+▸ **processRequest**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `void`
 
-*Defined in Extensibility/IMethodHandler.d.ts:65*
+*Defined in Extensibility/IMethodHandler.ts:52*
 
 Enables processing of HTTP Web requests by a custom handler.
 
-#####
-*__remarks__*:   
-The [processRequest](ITHit.WebDAV.Server.Extensibility.IMethodHandler#processrequest) method is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to this method. If [getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) returns null the null is passed.
+*__remarks__*: The {@link IMethodHandler.ProcessRequest} method is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to this method. If {@link DavContextBase.GetHierarchyItem} returns null the null is passed.
 
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of your context class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) class. |
-| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from [getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) or <b>null</b>. |
+| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from {@link DavContextBase.GetHierarchyItem} or null. |
 
-**Returns:** `Promise`<`void`>
-.
+**Returns:** `void`
 
 ___
 

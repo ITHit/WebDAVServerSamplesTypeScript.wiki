@@ -1,15 +1,10 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Extensibility](ITHit.WebDAV.Server.Extensibility) > [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
+[ithit.webdav.server](Home) > [Extensibility](ITHit.WebDAV.Server.Extensibility) > [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
 
 # Class: DavResponse
 
 Represents HTTP response.
 
-#####
-*__remarks__*:   
-
-Usually you do not have to implement this class if you host your server in ASP.NET Core, ASP.NET, OWIN or HttpListener. The library provides ready to use WebDAV context, request and response implementrations for each of the ablove environments.
-
-You will derive your class from this class only if you need to host your server in any other environment from listed above and than pass instance of your class into the [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+*__remarks__*: Usually you do not have to implement this interfaces if you host your server in ASP.NET/IIS or in HttpListener as [DavContextBase](ITHit.WebDAV.Server.DavContextBase) provides overloaded constructors optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can implement this interface if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
 
 ## Hierarchy
 
@@ -17,116 +12,196 @@ You will derive your class from this class only if you need to host your server 
 
 ## Index
 
+### Constructors
+
+* [constructor](ITHit.WebDAV.Server.Extensibility.DavResponse#constructor)
+
 ### Properties
 
-* [contentEncoding](ITHit.WebDAV.Server.Extensibility.DavResponse#contentencoding)
+* [nativeResponce](ITHit.WebDAV.Server.Extensibility.DavResponse#nativeresponce)
+* [outputBuffer](ITHit.WebDAV.Server.Extensibility.DavResponse#outputbuffer)
+
+### Accessors
+
 * [contentLength](ITHit.WebDAV.Server.Extensibility.DavResponse#contentlength)
 * [contentType](ITHit.WebDAV.Server.Extensibility.DavResponse#contenttype)
 * [isClientConnected](ITHit.WebDAV.Server.Extensibility.DavResponse#isclientconnected)
-* [outputStream](ITHit.WebDAV.Server.Extensibility.DavResponse#outputstream)
 * [statusCode](ITHit.WebDAV.Server.Extensibility.DavResponse#statuscode)
-* [statusDescription](ITHit.WebDAV.Server.Extensibility.DavResponse#statusdescription)
+* [statusMessage](ITHit.WebDAV.Server.Extensibility.DavResponse#statusmessage)
+* [writable](ITHit.WebDAV.Server.Extensibility.DavResponse#writable)
 
 ### Methods
 
 * [addHeader](ITHit.WebDAV.Server.Extensibility.DavResponse#addheader)
-* [clear](ITHit.WebDAV.Server.Extensibility.DavResponse#clear)
+* [addToOutputBuffer](ITHit.WebDAV.Server.Extensibility.DavResponse#addtooutputbuffer)
+* [end](ITHit.WebDAV.Server.Extensibility.DavResponse#end)
+* [setHeader](ITHit.WebDAV.Server.Extensibility.DavResponse#setheader)
+* [write](ITHit.WebDAV.Server.Extensibility.DavResponse#write)
+* [writeHead](ITHit.WebDAV.Server.Extensibility.DavResponse#writehead)
 
 ---
 
-## Properties
+## Constructors
 
-<a id="contentencoding"></a>
+<a id="constructor"></a>
 
-###  contentEncoding
+###  constructor
 
-**● contentEncoding**: *`BufferEncoding`*
+⊕ **new DavResponse**(res: *`ServerResponse`*): [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
 
-*Defined in Extensibility/DavResponse.d.ts:41*
+*Defined in Extensibility/DavResponse.ts:89*
 
-Sets the HTTP character set of the output stream.
+**Parameters:**
 
-#####
+| Name | Type |
+| ------ | ------ |
+| res | `ServerResponse` |
+
+**Returns:** [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
 
 ___
+
+## Properties
+
+<a id="nativeresponce"></a>
+
+###  nativeResponce
+
+**● nativeResponce**: *`ServerResponse`*
+
+*Defined in Extensibility/DavResponse.ts:67*
+
+___
+<a id="outputbuffer"></a>
+
+###  outputBuffer
+
+**● outputBuffer**: *`string`* = ""
+
+*Defined in Extensibility/DavResponse.ts:65*
+
+___
+
+## Accessors
+
 <a id="contentlength"></a>
 
 ###  contentLength
 
-**● contentLength**: *`number`*
+setcontentLength(value: *`number`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:46*
+*Defined in Extensibility/DavResponse.ts:54*
 
 Sets the content length of the output stream.
 
-#####
+*__value__*: The value of the response's Content-Length header.
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| value | `number` |
+
+**Returns:** `void`
 
 ___
 <a id="contenttype"></a>
 
 ###  contentType
 
-**● contentType**: *`string`*
+setcontentType(value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:36*
+*Defined in Extensibility/DavResponse.ts:22*
 
 Sets the HTTP MIME type of the output stream.
 
-#####
+*__value__*: The HTTP MIME type of the output stream.
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| value | `string` |
+
+**Returns:** `void`
 
 ___
 <a id="isclientconnected"></a>
 
 ###  isClientConnected
 
-**● isClientConnected**: *`boolean`*
+getisClientConnected(): `boolean`
 
-*Defined in Extensibility/DavResponse.d.ts:57*
+*Defined in Extensibility/DavResponse.ts:62*
 
 Gets a valus indicating whether client is still connected.
 
-#####
-*__remarks__*:   
-Most probably this property will be refreshed only when some data fails to send to client.
+*__remarks__*: Most probably this property will be refreshed only when some data fails to send to client.
 
-___
-<a id="outputstream"></a>
-
-###  outputStream
-
-**● outputStream**: *`any`*
-
-*Defined in Extensibility/DavResponse.d.ts:51*
-
-Enables binary output to the outgoing HTTP content body.
-
-#####
+**Returns:** `boolean`
 
 ___
 <a id="statuscode"></a>
 
 ###  statusCode
 
-**● statusCode**: *`number`*
+getstatusCode(): `number`setstatusCode(value: *`number`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:26*
+*Defined in Extensibility/DavResponse.ts:26*
 
-Gets or sets the HTTP status code of the output returned to the client.
+**Returns:** `number`
 
-#####
+*Defined in Extensibility/DavResponse.ts:30*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| value | `number` |
+
+**Returns:** `void`
 
 ___
-<a id="statusdescription"></a>
+<a id="statusmessage"></a>
 
-###  statusDescription
+###  statusMessage
 
-**● statusDescription**: *`string`*
+getstatusMessage(): `string`setstatusMessage(value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:31*
+*Defined in Extensibility/DavResponse.ts:42*
 
-Sets the HTTP status string of the output returned to the client.
+**Returns:** `string`
 
-#####
+*Defined in Extensibility/DavResponse.ts:46*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| value | `string` |
+
+**Returns:** `void`
+
+___
+<a id="writable"></a>
+
+###  writable
+
+getwritable(): `boolean`setwritable(value: *`boolean`*): `void`
+
+*Defined in Extensibility/DavResponse.ts:34*
+
+**Returns:** `boolean`
+
+*Defined in Extensibility/DavResponse.ts:38*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| value | `boolean` |
+
+**Returns:** `void`
 
 ___
 
@@ -138,15 +213,13 @@ ___
 
 ▸ **addHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:65*
+*Defined in Extensibility/DavResponse.ts:103*
 
 Adds the specified header and value to the HTTP headers for this response.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | name | `string` |  The name of the HTTP header to set. |
 | value | `string` |  The value for the name header. |
@@ -154,17 +227,92 @@ Adds the specified header and value to the HTTP headers for this response.
 **Returns:** `void`
 
 ___
-<a id="clear"></a>
+<a id="addtooutputbuffer"></a>
 
-###  clear
+###  addToOutputBuffer
 
-▸ **clear**(): `void`
+▸ **addToOutputBuffer**(chunk: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.d.ts:70*
+*Defined in Extensibility/DavResponse.ts:69*
 
-Clears all content output from the buffer stream.
+**Parameters:**
 
-#####
+| Name | Type |
+| ------ | ------ |
+| chunk | `string` |
+
+**Returns:** `void`
+
+___
+<a id="end"></a>
+
+###  end
+
+▸ **end**(cb?: * `undefined` &#124; `function`*): `void`
+
+*Defined in Extensibility/DavResponse.ts:77*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| `Optional` cb |  `undefined` &#124; `function`|
+
+**Returns:** `void`
+
+___
+<a id="setheader"></a>
+
+###  setHeader
+
+▸ **setHeader**(name: *`string`*, value: * `number` &#124; `string` &#124; `string`[]*): `void`
+
+*Defined in Extensibility/DavResponse.ts:94*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| name | `string` |
+| value |  `number` &#124; `string` &#124; `string`[]|
+
+**Returns:** `void`
+
+___
+<a id="write"></a>
+
+###  write
+
+▸ **write**(chunk: *`any`*, encoding?: * `undefined` &#124; `string`*, cb?: * `undefined` &#124; `function`*): `boolean`
+
+*Defined in Extensibility/DavResponse.ts:87*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| chunk | `any` |
+| `Optional` encoding |  `undefined` &#124; `string`|
+| `Optional` cb |  `undefined` &#124; `function`|
+
+**Returns:** `boolean`
+
+___
+<a id="writehead"></a>
+
+###  writeHead
+
+▸ **writeHead**(statusCode: *`number`*, reasonPhrase?: * `undefined` &#124; `string`*, headers?: *`OutgoingHttpHeaders`*): `void`
+
+*Defined in Extensibility/DavResponse.ts:73*
+
+**Parameters:**
+
+| Name | Type |
+| ------ | ------ |
+| statusCode | `number` |
+| `Optional` reasonPhrase |  `undefined` &#124; `string`|
+| `Optional` headers | `OutgoingHttpHeaders` |
 
 **Returns:** `void`
 

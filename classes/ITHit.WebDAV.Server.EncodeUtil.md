@@ -1,12 +1,10 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [EncodeUtil](ITHit.WebDAV.Server.EncodeUtil)
+[ithit.webdav.server](Home) > [EncodeUtil](ITHit.WebDAV.Server.EncodeUtil)
 
 # Class: EncodeUtil
 
 Encodes/Decodes url parts.
 
-#####
-*__remarks__*:   
-This class shall be used to encode/decode parts of urls. Unlike class provided with .Net, this class encodes ' '(space) as %2b.
+*__remarks__*: This class shall be used to encode/decode parts of urls. Unlike {@link HttpUtility} class provided with .Net, this class encodes ' '(space) as %2b.
 
 ## Hierarchy
 
@@ -29,15 +27,13 @@ This class shall be used to encode/decode parts of urls. Unlike class provided w
 
 ▸ **decodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.d.ts:31*
+*Defined in EncodeUtil.ts:27*
 
 Decodes url part.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | part | `string` |  Url part to decode. |
 
@@ -51,15 +47,13 @@ ___
 
 ▸ **encodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.d.ts:23*
+*Defined in EncodeUtil.ts:14*
 
 Encodes url part.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | part | `string` |  Url part to encode. |
 

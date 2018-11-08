@@ -1,4 +1,4 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Paging](ITHit.WebDAV.Server.Paging)
+[ithit.webdav.server](Home) > [Paging](ITHit.WebDAV.Server.Paging)
 
 # Module: Paging
 
@@ -7,12 +7,11 @@
 ### Classes
 
 * [OrderProperty](ITHit.WebDAV.Server.Paging.OrderProperty)
-* [PageResults](ITHit.WebDAV.Server.Paging.PageResults)
+* [PageResult](ITHit.WebDAV.Server.Paging.PageResult)
 
 ### Interfaces
 
 * [IPaging](ITHit.WebDAV.Server.Paging.IPaging)
-* [IPagingSearch](ITHit.WebDAV.Server.Paging.IPagingSearch)
 
 ---
 

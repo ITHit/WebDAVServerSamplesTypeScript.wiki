@@ -1,10 +1,8 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
+[ithit.webdav.server](Home) > [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
 # Class: PropertyValue
 
 Describes one property associated with hierarchy item object.
-
-#####
 
 ## Hierarchy
 
@@ -29,28 +27,18 @@ Describes one property associated with hierarchy item object.
 
 ###  constructor
 
-⊕ **new PropertyValue**(name: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*): [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
+⊕ **new PropertyValue**(name?: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, value?: * `undefined` &#124; `string`*): [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
-⊕ **new PropertyValue**(name: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, value: *`string`*): [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
+*Defined in PropertyValue.ts:18*
 
-*Defined in PropertyValue.d.ts:15*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| name | [PropertyName](ITHit.WebDAV.Server.PropertyName) |
-
-**Returns:** [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
-
-*Defined in PropertyValue.d.ts:16*
+Initializes new instance.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| name | [PropertyName](ITHit.WebDAV.Server.PropertyName) |
-| value | `string` |
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| `Optional` name | [PropertyName](ITHit.WebDAV.Server.PropertyName) |  Property name. |
+| `Optional` value |  `undefined` &#124; `string`|  Property value. |
 
 **Returns:** [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
@@ -64,11 +52,9 @@ ___
 
 **● qualifiedName**: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*
 
-*Defined in PropertyValue.d.ts:27*
+*Defined in PropertyValue.ts:14*
 
-Name of the property.
-
-#####
+Name of the property
 
 ___
 <a id="value"></a>
@@ -77,11 +63,9 @@ ___
 
 **● value**: *`string`*
 
-*Defined in PropertyValue.d.ts:22*
+*Defined in PropertyValue.ts:18*
 
-The value of the property.
-
-#####
+The value of the property
 
 ___
 

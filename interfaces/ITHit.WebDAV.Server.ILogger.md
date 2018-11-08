@@ -1,14 +1,16 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [ILogger](ITHit.WebDAV.Server.ILogger)
+[ithit.webdav.server](Home) > [ILogger](ITHit.WebDAV.Server.ILogger)
 
 # Interface: ILogger
 
 Engine uses this interface to perform logging.
 
-#####
-
 ## Hierarchy
 
 **ILogger**
+
+## Implemented by
+
+* [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl)
 
 ## Index
 
@@ -32,11 +34,9 @@ Engine uses this interface to perform logging.
 
 **● isDebugEnabled**: *`boolean`*
 
-*Defined in ILogger.d.ts:20*
+*Defined in ILogger.ts:15*
 
 Determines whether debug mode is enabled.
-
-#####
 
 ___
 <a id="logflags"></a>
@@ -45,13 +45,11 @@ ___
 
 **● logFlags**: *[LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)*
 
-*Defined in ILogger.d.ts:26*
+*Defined in ILogger.ts:21*
 
 Logging flags.
 
-#####
-*__remarks__*:   
-By default Engine does not log GET response body and PUT request body.
+*__remarks__*: By default Engine does not log GET response body and PUT request body.
 
 ___
 
@@ -63,15 +61,13 @@ ___
 
 ▸ **logDebug**(message: *`string`*): `void`
 
-*Defined in ILogger.d.ts:33*
+*Defined in ILogger.ts:26*
 
 Logs message in debug mode.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | message | `string` |  Message to be logged. |
 
@@ -82,20 +78,18 @@ ___
 
 ###  logError
 
-▸ **logError**(message: *`string`*, exception: *`Exception`*): `void`
+▸ **logError**(message: *`string`*, exception?: *[Error](ITHit.WebDAV.Server.DavException#error)*): `void`
 
-*Defined in ILogger.d.ts:41*
+*Defined in ILogger.ts:33*
 
 Logs message in error mode.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | message | `string` |  Message to be logged. |
-| exception | `Exception` |  Exception to be logged. |
+| `Optional` exception | [Error](ITHit.WebDAV.Server.DavException#error) |  Exception to be logged. |
 
 **Returns:** `void`
 

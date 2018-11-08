@@ -1,12 +1,10 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Extensibility](ITHit.WebDAV.Server.Extensibility) > [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
+[ithit.webdav.server](Home) > [Extensibility](ITHit.WebDAV.Server.Extensibility) > [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
 
 # Interface: IReportHandler
 
 Provides point of extension to REPORT requests.
 
-#####
-*__remarks__*:   
-If you need to implement your own report, implement this interface and register it with [DavEngine.registerReportHandler](ITHit.WebDAV.Server.DavEngine#registerreporthandler) method. Engine will call this handler when it needs to execute a report.
+*__remarks__*: If you need to implement your own report, implement this interface and register it with {@link DavEngine.RegisterReportHandler} method. Engine will call this handler when it needs to execute a report.
 
 ## Hierarchy
 
@@ -29,44 +27,39 @@ If you need to implement your own report, implement this interface and register 
 
 ▸ **appliesTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `boolean`
 
-*Defined in Extensibility/IReportHandler.d.ts:27*
+*Defined in Extensibility/IReportHandler.ts:20*
 
 Determines whether this report can be executed for an item.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item to determine whether the report applies to it. |
 
 **Returns:** `boolean`
-<c>true</c> if the report applies to the item.
+true if the report applies to the item.
 
 ___
 <a id="handlereport"></a>
 
 ###  handleReport
 
-▸ **handleReport**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, reportElement: *`Element`*): `Promise`<`void`>
+▸ **handleReport**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*, item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*, reportElement: *`HTMLElement`*): `Promise`<`void`>
 
-*Defined in Extensibility/IReportHandler.d.ts:37*
+*Defined in Extensibility/IReportHandler.ts:28*
 
 Generates report response.
 
-#####
-
 **Parameters:**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Context. |
 | item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item for which request is sent. |
-| reportElement | `Element` |  Root request XML element. |
+| reportElement | `HTMLElement` |  Root request XML element. |
 
 **Returns:** `Promise`<`void`>
-.
 
 ___
 

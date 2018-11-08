@@ -1,4 +1,4 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Class2](ITHit.WebDAV.Server.Class2)
+[ithit.webdav.server](Home) > [Class2](ITHit.WebDAV.Server.Class2)
 
 # Module: Class2
 

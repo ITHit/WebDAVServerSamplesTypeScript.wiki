@@ -1,10 +1,8 @@
-[](Home) > [ITHit](ITHit) > [WebDAV](ITHit.WebDAV) > [Server](ITHit.WebDAV.Server) > [Class2](ITHit.WebDAV.Server.Class2) > [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
+[ithit.webdav.server](Home) > [Class2](ITHit.WebDAV.Server.Class2) > [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
 
 # Class: RefreshLockResult
 
-Result of [ILock.refreshLock](ITHit.WebDAV.Server.Class2.ILock#refreshlock) operation.
-
-#####
+Result of @see ILockAsync.RefreshLockAsync operation.
 
 ## Hierarchy
 
@@ -31,18 +29,20 @@ Result of [ILock.refreshLock](ITHit.WebDAV.Server.Class2.ILock#refreshlock) oper
 
 ###  constructor
 
-⊕ **new RefreshLockResult**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, timeOut: *`Date`*, owner: *`string`*): [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
+⊕ **new RefreshLockResult**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, timeOut: *`number`*, owner: *`string`*): [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
 
-*Defined in Class2/RefreshLockResult.d.ts:15*
+*Defined in Class2/RefreshLockResult.ts:26*
+
+Initializes a new instance of the RefreshLockResult class.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| level | [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) |
-| isDeep | `boolean` |
-| timeOut | `Date` |
-| owner | `string` |
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| level | [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) |  Determines whether lock is shared. |
+| isDeep | `boolean` |  Indicates whether a lock is enforceable on the subtree. |
+| timeOut | `number` |  Timeout value. TimeSpan.MaxValue means 'never'. |
+| owner | `string` |  Principal taking out a lock. |
 
 **Returns:** [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)
 
@@ -56,11 +56,9 @@ ___
 
 **● isDeep**: *`boolean`*
 
-*Defined in Class2/RefreshLockResult.d.ts:26*
+*Defined in Class2/RefreshLockResult.ts:16*
 
 Indicates whether a lock is enforceable on the subtree.
-
-#####
 
 ___
 <a id="level"></a>
@@ -69,11 +67,9 @@ ___
 
 **● level**: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*
 
-*Defined in Class2/RefreshLockResult.d.ts:21*
+*Defined in Class2/RefreshLockResult.ts:11*
 
 Determines whether lock is isShared.
-
-#####
 
 ___
 <a id="owner"></a>
@@ -82,24 +78,20 @@ ___
 
 **● owner**: *`string`*
 
-*Defined in Class2/RefreshLockResult.d.ts:36*
+*Defined in Class2/RefreshLockResult.ts:26*
 
 Gets/sets information about the principal taking out a lock.
-
-#####
 
 ___
 <a id="timeout"></a>
 
 ###  timeOut
 
-**● timeOut**: *`Date`*
+**● timeOut**: *`number`*
 
-*Defined in Class2/RefreshLockResult.d.ts:31*
+*Defined in Class2/RefreshLockResult.ts:21*
 
 Gets/sets timeout.
-
-#####
 
 ___
 
