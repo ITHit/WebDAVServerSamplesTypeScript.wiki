@@ -2,13 +2,26 @@
 
 # Interface: IMethodHandler
 
+
 Represents HTTP method handler.
 
-*__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call {@link DavEngine.RegisterMethodHandler} method passing HTTP method name and object instance implementing. The original handler, if any, is returned from {@link DavEngine.RegisterMethodHandler} method.
 
-*__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to ProcessRequest method as a parameter.
+ 
+ *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call {@link DavEngine.RegisterMethodHandler} method passing HTTP method name and object instance implementing. The original handler, if any, is returned from {@link DavEngine.RegisterMethodHandler} method.
+ 
 
-*__remarks__*: The handler must call {@link DavContextBase.BeforeResponse} when all update methods have been called and the handler is about to start writing response.
+
+ 
+ *__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to ProcessRequest method as a parameter.
+ 
+
+
+
+ *__remarks__*: 
+
+The handler must call {@link DavContextBase.BeforeResponse} when all update methods have been called and the handler is about to start writing response.
+ 
+
 
 ## Hierarchy
 
@@ -39,9 +52,15 @@ Represents HTTP method handler.
 
 *Defined in Extensibility/IMethodHandler.ts:43*
 
+
 Determines whether input read by this handler shall be logged if debug logging is enabled.
 
-*__returns__*: Boolean indicating whether input shall be logged in debug mode.
+
+ 
+ *__returns__*: Boolean indicating whether input shall be logged in debug mode.
+ 
+
+
 
 ___
 <a id="enableoutputbuffering"></a>
@@ -52,9 +71,15 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:31*
 
+
 Determines whether engine can buffer content to calculate content length.
 
-*__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngine.CalculateContentLength} is true.
+
+ 
+ *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngine.CalculateContentLength} is true.
+ 
+
+
 
 ___
 <a id="enableoutputdebuglogging"></a>
@@ -65,9 +90,15 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:37*
 
+
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
 
-*__returns__*: Boolean indicating whether output shall be logged in debug mode.
+
+ 
+ *__returns__*: Boolean indicating whether output shall be logged in debug mode.
+ 
+
+
 
 ___
 
@@ -81,7 +112,9 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:58*
 
+
 Determines whether this method shall be enlisted in 'supported-method-set' for item .
+
 
 **Parameters:**
 
@@ -100,9 +133,17 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:52*
 
+
 Enables processing of HTTP Web requests by a custom handler.
 
-*__remarks__*: The {@link IMethodHandler.ProcessRequest} method is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to this method. If {@link DavContextBase.GetHierarchyItem} returns null the null is passed.
+
+
+ *__remarks__*: 
+
+The {@link IMethodHandler.ProcessRequest} method is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to this method. If {@link DavContextBase.GetHierarchyItem} returns null the null is passed.
+ 
+
+
 
 **Parameters:**
 

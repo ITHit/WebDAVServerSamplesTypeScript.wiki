@@ -27,6 +27,8 @@
       - [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)
       - [IItemCollection](ITHit.WebDAV.Server.IItemCollection)
       - [ILogger](ITHit.WebDAV.Server.ILogger)
+        - **[Class1](ITHit.WebDAV.Server.Class1)**
+        - **[Class2](ITHit.WebDAV.Server.Class2)**
       - [LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)
       - **[Logger](ITHit.WebDAV.Server.Logger)**
           - [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl)
@@ -37,7 +39,3 @@
           - [PageResult](ITHit.WebDAV.Server.Paging.PageResult)
       - [PropertyName](ITHit.WebDAV.Server.PropertyName)
       - [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
-      - **[ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)**
-          - [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)
-          - [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
-          - [IUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress)

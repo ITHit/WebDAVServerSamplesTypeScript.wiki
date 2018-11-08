@@ -2,9 +2,16 @@
 
 # Interface: IReportHandler
 
+
 Provides point of extension to REPORT requests.
 
-*__remarks__*: If you need to implement your own report, implement this interface and register it with {@link DavEngine.RegisterReportHandler} method. Engine will call this handler when it needs to execute a report.
+
+
+ *__remarks__*: 
+
+If you need to implement your own report, implement this interface and register it with {@link DavEngine.RegisterReportHandler} method. Engine will call this handler when it needs to execute a report.
+ 
+
 
 ## Hierarchy
 
@@ -29,7 +36,9 @@ Provides point of extension to REPORT requests.
 
 *Defined in Extensibility/IReportHandler.ts:20*
 
+
 Determines whether this report can be executed for an item.
+
 
 **Parameters:**
 
@@ -49,7 +58,9 @@ ___
 
 *Defined in Extensibility/IReportHandler.ts:28*
 
+
 Generates report response.
+
 
 **Parameters:**
 

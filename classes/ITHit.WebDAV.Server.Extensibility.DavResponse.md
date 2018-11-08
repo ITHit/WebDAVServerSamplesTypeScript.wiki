@@ -2,9 +2,16 @@
 
 # Class: DavResponse
 
+
 Represents HTTP response.
 
-*__remarks__*: Usually you do not have to implement this interfaces if you host your server in ASP.NET/IIS or in HttpListener as [DavContextBase](ITHit.WebDAV.Server.DavContextBase) provides overloaded constructors optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can implement this interface if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+
+
+ *__remarks__*: 
+
+Usually you do not have to implement this interfaces if you host your server in ASP.NET/IIS or in HttpListener as [DavContextBase](ITHit.WebDAV.Server.DavContextBase) provides overloaded constructors optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can implement this interface if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+ 
+
 
 ## Hierarchy
 
@@ -92,9 +99,15 @@ setcontentLength(value: *`number`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:54*
 
+
 Sets the content length of the output stream.
 
-*__value__*: The value of the response's Content-Length header.
+
+ 
+ *__value__*: The value of the response's Content-Length header.
+ 
+
+
 
 **Parameters:**
 
@@ -113,9 +126,15 @@ setcontentType(value: *`string`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:22*
 
+
 Sets the HTTP MIME type of the output stream.
 
-*__value__*: The HTTP MIME type of the output stream.
+
+ 
+ *__value__*: The HTTP MIME type of the output stream.
+ 
+
+
 
 **Parameters:**
 
@@ -134,9 +153,17 @@ getisClientConnected(): `boolean`
 
 *Defined in Extensibility/DavResponse.ts:62*
 
+
 Gets a valus indicating whether client is still connected.
 
-*__remarks__*: Most probably this property will be refreshed only when some data fails to send to client.
+
+
+ *__remarks__*: 
+
+Most probably this property will be refreshed only when some data fails to send to client.
+ 
+
+
 
 **Returns:** `boolean`
 
@@ -215,7 +242,9 @@ ___
 
 *Defined in Extensibility/DavResponse.ts:103*
 
+
 Adds the specified header and value to the HTTP headers for this response.
+
 
 **Parameters:**
 

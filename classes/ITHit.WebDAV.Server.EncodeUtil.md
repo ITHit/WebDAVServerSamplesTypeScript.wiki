@@ -2,9 +2,16 @@
 
 # Class: EncodeUtil
 
+
 Encodes/Decodes url parts.
 
-*__remarks__*: This class shall be used to encode/decode parts of urls. Unlike {@link HttpUtility} class provided with .Net, this class encodes ' '(space) as %2b.
+
+
+ *__remarks__*: 
+
+This class shall be used to encode/decode parts of urls. Unlike {@link HttpUtility} class provided with .Net, this class encodes ' '(space) as %2b.
+ 
+
 
 ## Hierarchy
 
@@ -29,7 +36,9 @@ Encodes/Decodes url parts.
 
 *Defined in EncodeUtil.ts:27*
 
+
 Decodes url part.
+
 
 **Parameters:**
 
@@ -49,7 +58,9 @@ ___
 
 *Defined in EncodeUtil.ts:14*
 
+
 Encodes url part.
+
 
 **Parameters:**
 

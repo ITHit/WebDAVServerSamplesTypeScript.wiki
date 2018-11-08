@@ -2,6 +2,7 @@
 
 # Interface: ILogger
 
+
 Engine uses this interface to perform logging.
 
 ## Hierarchy
@@ -36,7 +37,9 @@ Engine uses this interface to perform logging.
 
 *Defined in ILogger.ts:15*
 
+
 Determines whether debug mode is enabled.
+
 
 ___
 <a id="logflags"></a>
@@ -47,9 +50,17 @@ ___
 
 *Defined in ILogger.ts:21*
 
+
 Logging flags.
 
-*__remarks__*: By default Engine does not log GET response body and PUT request body.
+
+
+ *__remarks__*: 
+
+By default Engine does not log GET response body and PUT request body.
+ 
+
+
 
 ___
 
@@ -63,7 +74,9 @@ ___
 
 *Defined in ILogger.ts:26*
 
+
 Logs message in debug mode.
+
 
 **Parameters:**
 
@@ -82,7 +95,9 @@ ___
 
 *Defined in ILogger.ts:33*
 
+
 Logs message in error mode.
+
 
 **Parameters:**
 

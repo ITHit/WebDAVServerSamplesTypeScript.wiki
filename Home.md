@@ -9,7 +9,7 @@
 * [Extensibility](ITHit.WebDAV.Server.Extensibility)
 * [Logger](ITHit.WebDAV.Server.Logger)
 * [Paging](ITHit.WebDAV.Server.Paging)
-* [ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)
+* [ResumableUpload]()
 
 ### Enumerations
 

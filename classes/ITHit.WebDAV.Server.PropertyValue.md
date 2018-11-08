@@ -2,6 +2,7 @@
 
 # Class: PropertyValue
 
+
 Describes one property associated with hierarchy item object.
 
 ## Hierarchy
@@ -31,7 +32,9 @@ Describes one property associated with hierarchy item object.
 
 *Defined in PropertyValue.ts:18*
 
+
 Initializes new instance.
+
 
 **Parameters:**
 
@@ -54,7 +57,9 @@ ___
 
 *Defined in PropertyValue.ts:14*
 
+
 Name of the property
+
 
 ___
 <a id="value"></a>
@@ -65,7 +70,9 @@ ___
 
 *Defined in PropertyValue.ts:18*
 
+
 The value of the property
+
 
 ___
 

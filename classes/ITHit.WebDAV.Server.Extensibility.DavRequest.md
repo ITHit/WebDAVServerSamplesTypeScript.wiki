@@ -2,13 +2,26 @@
 
 # Class: DavRequest
 
+
 Represents an incoming HTTP request.
 
-*__remarks__*: 
 
-*__param__*: {@link ClientLockTokens} property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
 
-*__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+ *__remarks__*: 
+
+
+ 
+
+
+ 
+ *__param__*: {@link ClientLockTokens} property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
+ 
+
+
+ 
+ *__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+ 
+
 
 ## Hierarchy
 
@@ -203,7 +216,9 @@ ___
 
 *Defined in node_modules/@types/node/index.d.ts:1262*
 
+
 Only valid for request obtained from http.Server.
+
 
 ___
 <a id="protocol"></a>
@@ -246,7 +261,7 @@ ___
 
 *Inherited from Readable.readable*
 
-*Defined in node_modules/@types/node/index.d.ts:6499*
+*Defined in node_modules/@types/node/index.d.ts:6495*
 
 ___
 <a id="readablehighwatermark"></a>
@@ -257,7 +272,7 @@ ___
 
 *Inherited from Readable.readableHighWaterMark*
 
-*Defined in node_modules/@types/node/index.d.ts:6500*
+*Defined in node_modules/@types/node/index.d.ts:6496*
 
 ___
 <a id="readablelength"></a>
@@ -268,7 +283,7 @@ ___
 
 *Inherited from Readable.readableLength*
 
-*Defined in node_modules/@types/node/index.d.ts:6501*
+*Defined in node_modules/@types/node/index.d.ts:6497*
 
 ___
 <a id="socket"></a>
@@ -293,7 +308,9 @@ ___
 
 *Defined in node_modules/@types/node/index.d.ts:1270*
 
+
 Only valid for response obtained from http.ClientRequest.
+
 
 ___
 <a id="statusmessage"></a>
@@ -307,7 +324,9 @@ ___
 
 *Defined in node_modules/@types/node/index.d.ts:1274*
 
+
 Only valid for response obtained from http.ClientRequest.
+
 
 ___
 <a id="trailers"></a>
@@ -358,9 +377,15 @@ getapplicationPath(): `string`
 
 *Defined in Extensibility/DavRequest.ts:50*
 
+
 Gets virtual application root path on the server.
 
-*__value__*: The virtual path of the current application.
+
+ 
+ *__value__*: The virtual path of the current application.
+ 
+
+
 
 **Returns:** `string`
 
@@ -373,11 +398,22 @@ getclientLockTokens(): `string`[]
 
 *Defined in Extensibility/DavRequest.ts:81*
 
+
 Gets a list of lock tokens submitted by client.
 
-*__value__*: StringCollection object containing collection of lock tokens submitted by client.
 
-*__remarks__*: ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILock.LockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
+ 
+ *__value__*: StringCollection object containing collection of lock tokens submitted by client.
+ 
+
+
+
+ *__remarks__*: 
+
+ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILock.LockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
+ 
+
+
 
 **Returns:** `string`[]
 
@@ -390,9 +426,15 @@ gethttpMethod(): `string`
 
 *Defined in Extensibility/DavRequest.ts:58*
 
+
 Gets the HTTP method specified by the client.
 
-*__value__*: A String that contains the method used in the request.
+
+ 
+ *__value__*: A String that contains the method used in the request.
+ 
+
+
 
 **Returns:** `string`
 
@@ -416,9 +458,15 @@ getrawUrl(): `string`
 
 *Defined in Extensibility/DavRequest.ts:34*
 
+
 Gets information about the URL of the current request.
 
-*__value__*: Url, like /somefolder/?query
+
+ 
+ *__value__*: Url, like /somefolder/?query
+ 
+
+
 
 **Returns:** `string`
 
@@ -431,9 +479,15 @@ geturlPrefix(): `string`
 
 *Defined in Extensibility/DavRequest.ts:42*
 
+
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
 
-*__value__*: Concatenated scheme, host and port.
+
+ 
+ *__value__*: Concatenated scheme, host and port.
+ 
+
+
 
 **Returns:** `string`
 
@@ -446,9 +500,15 @@ getuserAgent(): `string`
 
 *Defined in Extensibility/DavRequest.ts:66*
 
+
 Gets the User-Agent header.
 
-*__value__*: A string representing User-Agent header.
+
+ 
+ *__value__*: A string representing User-Agent header.
+ 
+
+
 
 **Returns:** `string`
 
@@ -464,7 +524,7 @@ ___
 
 *Inherited from Readable.[Symbol.asyncIterator]*
 
-*Defined in node_modules/@types/node/index.d.ts:6574*
+*Defined in node_modules/@types/node/index.d.ts:6570*
 
 **Returns:** `AsyncIterableIterator`<`any`>
 
@@ -477,7 +537,7 @@ ___
 
 *Inherited from Readable._destroy*
 
-*Defined in node_modules/@types/node/index.d.ts:6513*
+*Defined in node_modules/@types/node/index.d.ts:6509*
 
 **Parameters:**
 
@@ -497,7 +557,7 @@ ___
 
 *Inherited from Readable._read*
 
-*Defined in node_modules/@types/node/index.d.ts:6503*
+*Defined in node_modules/@types/node/index.d.ts:6499*
 
 **Parameters:**
 
@@ -528,7 +588,8 @@ ___
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6525*
+*Defined in node_modules/@types/node/index.d.ts:6521*
+
 
 Event emitter The defined events on documents including:
 
@@ -537,6 +598,7 @@ Event emitter The defined events on documents including:
 3.  end
 4.  readable
 5.  error
+
 
 **Parameters:**
 
@@ -551,7 +613,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6526*
+*Defined in node_modules/@types/node/index.d.ts:6522*
 
 **Parameters:**
 
@@ -566,7 +628,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6527*
+*Defined in node_modules/@types/node/index.d.ts:6523*
 
 **Parameters:**
 
@@ -581,7 +643,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6528*
+*Defined in node_modules/@types/node/index.d.ts:6524*
 
 **Parameters:**
 
@@ -596,7 +658,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6529*
+*Defined in node_modules/@types/node/index.d.ts:6525*
 
 **Parameters:**
 
@@ -611,7 +673,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6530*
+*Defined in node_modules/@types/node/index.d.ts:6526*
 
 **Parameters:**
 
@@ -664,7 +726,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6532*
+*Defined in node_modules/@types/node/index.d.ts:6528*
 
 **Parameters:**
 
@@ -678,7 +740,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6533*
+*Defined in node_modules/@types/node/index.d.ts:6529*
 
 **Parameters:**
 
@@ -693,7 +755,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6534*
+*Defined in node_modules/@types/node/index.d.ts:6530*
 
 **Parameters:**
 
@@ -707,7 +769,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6535*
+*Defined in node_modules/@types/node/index.d.ts:6531*
 
 **Parameters:**
 
@@ -721,7 +783,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6536*
+*Defined in node_modules/@types/node/index.d.ts:6532*
 
 **Parameters:**
 
@@ -736,7 +798,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6537*
+*Defined in node_modules/@types/node/index.d.ts:6533*
 
 **Parameters:**
 
@@ -881,7 +943,7 @@ ___
 
 *Inherited from Readable.isPaused*
 
-*Defined in node_modules/@types/node/index.d.ts:6508*
+*Defined in node_modules/@types/node/index.d.ts:6504*
 
 **Returns:** `boolean`
 
@@ -970,7 +1032,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6539*
+*Defined in node_modules/@types/node/index.d.ts:6535*
 
 **Parameters:**
 
@@ -985,7 +1047,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6540*
+*Defined in node_modules/@types/node/index.d.ts:6536*
 
 **Parameters:**
 
@@ -1000,7 +1062,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6541*
+*Defined in node_modules/@types/node/index.d.ts:6537*
 
 **Parameters:**
 
@@ -1015,7 +1077,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6542*
+*Defined in node_modules/@types/node/index.d.ts:6538*
 
 **Parameters:**
 
@@ -1030,7 +1092,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6543*
+*Defined in node_modules/@types/node/index.d.ts:6539*
 
 **Parameters:**
 
@@ -1045,7 +1107,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6544*
+*Defined in node_modules/@types/node/index.d.ts:6540*
 
 **Parameters:**
 
@@ -1077,7 +1139,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6546*
+*Defined in node_modules/@types/node/index.d.ts:6542*
 
 **Parameters:**
 
@@ -1092,7 +1154,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6547*
+*Defined in node_modules/@types/node/index.d.ts:6543*
 
 **Parameters:**
 
@@ -1107,7 +1169,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6548*
+*Defined in node_modules/@types/node/index.d.ts:6544*
 
 **Parameters:**
 
@@ -1122,7 +1184,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6549*
+*Defined in node_modules/@types/node/index.d.ts:6545*
 
 **Parameters:**
 
@@ -1137,7 +1199,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6550*
+*Defined in node_modules/@types/node/index.d.ts:6546*
 
 **Parameters:**
 
@@ -1152,7 +1214,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6551*
+*Defined in node_modules/@types/node/index.d.ts:6547*
 
 **Parameters:**
 
@@ -1172,7 +1234,7 @@ ___
 
 *Inherited from Readable.pause*
 
-*Defined in node_modules/@types/node/index.d.ts:6506*
+*Defined in node_modules/@types/node/index.d.ts:6502*
 
 **Returns:** `this`
 
@@ -1185,7 +1247,7 @@ ___
 
 *Inherited from internal.pipe*
 
-*Defined in node_modules/@types/node/index.d.ts:6484*
+*Defined in node_modules/@types/node/index.d.ts:6480*
 
 **Type parameters:**
 
@@ -1220,7 +1282,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6553*
+*Defined in node_modules/@types/node/index.d.ts:6549*
 
 **Parameters:**
 
@@ -1235,7 +1297,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6554*
+*Defined in node_modules/@types/node/index.d.ts:6550*
 
 **Parameters:**
 
@@ -1250,7 +1312,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6555*
+*Defined in node_modules/@types/node/index.d.ts:6551*
 
 **Parameters:**
 
@@ -1265,7 +1327,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6556*
+*Defined in node_modules/@types/node/index.d.ts:6552*
 
 **Parameters:**
 
@@ -1280,7 +1342,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6557*
+*Defined in node_modules/@types/node/index.d.ts:6553*
 
 **Parameters:**
 
@@ -1295,7 +1357,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6558*
+*Defined in node_modules/@types/node/index.d.ts:6554*
 
 **Parameters:**
 
@@ -1327,7 +1389,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6560*
+*Defined in node_modules/@types/node/index.d.ts:6556*
 
 **Parameters:**
 
@@ -1342,7 +1404,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6561*
+*Defined in node_modules/@types/node/index.d.ts:6557*
 
 **Parameters:**
 
@@ -1357,7 +1419,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6562*
+*Defined in node_modules/@types/node/index.d.ts:6558*
 
 **Parameters:**
 
@@ -1372,7 +1434,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6563*
+*Defined in node_modules/@types/node/index.d.ts:6559*
 
 **Parameters:**
 
@@ -1387,7 +1449,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6564*
+*Defined in node_modules/@types/node/index.d.ts:6560*
 
 **Parameters:**
 
@@ -1402,7 +1464,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6565*
+*Defined in node_modules/@types/node/index.d.ts:6561*
 
 **Parameters:**
 
@@ -1422,7 +1484,7 @@ ___
 
 *Inherited from Readable.push*
 
-*Defined in node_modules/@types/node/index.d.ts:6512*
+*Defined in node_modules/@types/node/index.d.ts:6508*
 
 **Parameters:**
 
@@ -1463,7 +1525,7 @@ ___
 
 *Inherited from Readable.read*
 
-*Defined in node_modules/@types/node/index.d.ts:6504*
+*Defined in node_modules/@types/node/index.d.ts:6500*
 
 **Parameters:**
 
@@ -1515,7 +1577,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6567*
+*Defined in node_modules/@types/node/index.d.ts:6563*
 
 **Parameters:**
 
@@ -1530,7 +1592,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6568*
+*Defined in node_modules/@types/node/index.d.ts:6564*
 
 **Parameters:**
 
@@ -1545,7 +1607,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6569*
+*Defined in node_modules/@types/node/index.d.ts:6565*
 
 **Parameters:**
 
@@ -1560,7 +1622,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6570*
+*Defined in node_modules/@types/node/index.d.ts:6566*
 
 **Parameters:**
 
@@ -1575,7 +1637,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6571*
+*Defined in node_modules/@types/node/index.d.ts:6567*
 
 **Parameters:**
 
@@ -1590,7 +1652,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6572*
+*Defined in node_modules/@types/node/index.d.ts:6568*
 
 **Parameters:**
 
@@ -1610,7 +1672,7 @@ ___
 
 *Inherited from Readable.resume*
 
-*Defined in node_modules/@types/node/index.d.ts:6507*
+*Defined in node_modules/@types/node/index.d.ts:6503*
 
 **Returns:** `this`
 
@@ -1623,7 +1685,7 @@ ___
 
 *Inherited from Readable.setEncoding*
 
-*Defined in node_modules/@types/node/index.d.ts:6505*
+*Defined in node_modules/@types/node/index.d.ts:6501*
 
 **Parameters:**
 
@@ -1700,7 +1762,7 @@ ___
 
 *Inherited from Readable.unpipe*
 
-*Defined in node_modules/@types/node/index.d.ts:6509*
+*Defined in node_modules/@types/node/index.d.ts:6505*
 
 **Parameters:**
 
@@ -1719,7 +1781,7 @@ ___
 
 *Inherited from Readable.unshift*
 
-*Defined in node_modules/@types/node/index.d.ts:6510*
+*Defined in node_modules/@types/node/index.d.ts:6506*
 
 **Parameters:**
 
@@ -1738,7 +1800,7 @@ ___
 
 *Inherited from Readable.wrap*
 
-*Defined in node_modules/@types/node/index.d.ts:6511*
+*Defined in node_modules/@types/node/index.d.ts:6507*
 
 **Parameters:**
 
@@ -1759,7 +1821,13 @@ ___
 
 *Defined in node_modules/@types/node/index.d.ts:1079*
 
-*__deprecated__*: since v4.0.0
+
+
+ 
+ *__deprecated__*: since v4.0.0
+ 
+
+
 
 **Parameters:**
 

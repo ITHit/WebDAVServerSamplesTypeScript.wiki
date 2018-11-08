@@ -2,6 +2,7 @@
 
 # Class: LockResult
 
+
 Result of @see ILock.Lock operation.
 
 ## Hierarchy
@@ -31,7 +32,9 @@ Result of @see ILock.Lock operation.
 
 *Defined in Class2/LockResult.ts:14*
 
+
 Initializes a new instance of the LockResult class.
+
 
 **Parameters:**
 
@@ -54,7 +57,9 @@ ___
 
 *Defined in Class2/LockResult.ts:14*
 
+
 Gets/Sets timeout value
+
 
 ___
 <a id="token"></a>
@@ -65,7 +70,9 @@ ___
 
 *Defined in Class2/LockResult.ts:9*
 
+
 Gets/sets lock token associated with the lock.
+
 
 ___
 
