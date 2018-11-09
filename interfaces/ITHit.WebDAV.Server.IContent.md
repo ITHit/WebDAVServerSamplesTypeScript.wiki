@@ -147,7 +147,7 @@ Saves the content of the file from the specified stream to the WebDAV repository
 
 
  
- *__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload.PutUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
+ *__desc__*: To avoid temporary file creation and pass content directly to engine set the {@link ResumableUpload.putUploadProgressAndResumeModule} module in your web.config file. Unlike IIS/ASP.NET, HttpListener-based server does not create any temporary files when handling uploads.
  
 
 

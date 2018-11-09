@@ -133,7 +133,7 @@ This method is called when item is being locked by WebDAV client. In your implem
 | ------ | ------ | ------ |
 | level |  [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) &#124; `null`|  Whether lock is shared or exclusive. If an exclusive lock is set other users are not be able to set any locks. If a shared lock is set other users are able to set shared lock on the item. |
 | isDeep |  `boolean` &#124; `null`|  Specifies if the lock applied only to this item or to the entire subtree. |
-| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. {@link TimeSpan.MaxValue} means infinity lock that never expires. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. Some clients may not provide any timeout. The @b null is passed in this case. |
+| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. {@link TimeSpan.maxValue} means infinity lock that never expires. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. Some clients may not provide any timeout. The @b null is passed in this case. |
 | owner |  `string` &#124; `null`|  Owner of the lock as specified by client. |
 
 **Returns:** `Promise`<[LockResult](ITHit.WebDAV.Server.Class2.LockResult)>
@@ -190,7 +190,7 @@ This method is called when WebDAV client wants to modify (usually prolong) timeo
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | token | `string` |  Lock token. |
-| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. {@link TimeSpan.MaxValue} means infinity lock that never expires. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. |
+| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. {@link TimeSpan.maxValue} means infinity lock that never expires. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. |
 
 **Returns:** `Promise`<[RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)>
 Instance of {@link RefreshLockResult} that contains information about the lock including timeout that was actually set.

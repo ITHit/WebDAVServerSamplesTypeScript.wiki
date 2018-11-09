@@ -129,7 +129,7 @@ Lock expiration time.
 
  *__remarks__*: 
 
-Lock timeout which was requested by client. {@link TimeSpan.MaxValue} means infinity lock that never expires. The null value means that timeout was not provided by a client.
+Lock timeout which was requested by client. {@link TimeSpan.maxValue} means infinity lock that never expires. The null value means that timeout was not provided by a client.
  
 
 

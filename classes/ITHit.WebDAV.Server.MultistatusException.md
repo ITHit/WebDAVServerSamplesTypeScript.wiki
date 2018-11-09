@@ -267,7 +267,7 @@ Writes exception as part of MultistatusException.
 
  *__remarks__*: 
 
-Only body shall be written. Text in {@link Exception.Message} shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception.
+Only body shall be written. Text in {@link Exception.message} shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception.
  
 
 

@@ -135,7 +135,7 @@ ___
 *Defined in PropertyName.ts:28*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetAclAsync} {@link IAclHierarchyItemAsync.SetAclAsync} .
+Refers to {@link IAclHierarchyItemAsync.GetAclAsync} {@link IAclHierarchyItemAsync.setAclAsync} .
 
 
 ___
@@ -148,7 +148,7 @@ ___
 *Defined in PropertyName.ts:33*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetAclRestrictionsAsync} .
+Refers to {@link IAclHierarchyItemAsync.getAclRestrictionsAsync} .
 
 
 ___
@@ -174,7 +174,7 @@ ___
 *Defined in PropertyName.ts:172*
 
 
-Refers to {@link IVersionableItemAsync.GetAutoVersionAsync}
+Refers to {@link IVersionableItemAsync.getAutoVersionAsync}
 
 
 ___
@@ -187,7 +187,7 @@ ___
 *Defined in PropertyName.ts:48*
 
 
-Refers to {@link IDeltaVItemAsync.GetCommentAsync} .
+Refers to {@link IDeltaVItemAsync.getCommentAsync} .
 
 
 ___
@@ -200,7 +200,7 @@ ___
 *Defined in PropertyName.ts:53*
 
 
-Refers to {@link IHierarchyItem.Created} .
+Refers to [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created) .
 
 
 ___
@@ -213,7 +213,7 @@ ___
 *Defined in PropertyName.ts:58*
 
 
-Refers to {@link IDeltaVItemAsync.GetCreatorDisplayNameAsync} .
+Refers to {@link IDeltaVItemAsync.getCreatorDisplayNameAsync} .
 
 
 ___
@@ -226,7 +226,7 @@ ___
 *Defined in PropertyName.ts:205*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetCurrentUserPrincipalAsync} .
+Refers to {@link IAclHierarchyItemAsync.getCurrentUserPrincipalAsync} .
 
 
 ___
@@ -239,7 +239,7 @@ ___
 *Defined in PropertyName.ts:63*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetCurrentUserPrivilegeSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.getCurrentUserPrivilegeSetAsync} .
 
 
 ___
@@ -278,7 +278,7 @@ ___
 *Defined in PropertyName.ts:78*
 
 
-Refers to {@link IContent.ContentLength} .
+Refers to [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) .
 
 
 ___
@@ -291,7 +291,7 @@ ___
 *Defined in PropertyName.ts:83*
 
 
-Refers to {@link IContent.ContentType} .
+Refers to [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) .
 
 
 ___
@@ -313,7 +313,7 @@ ___
 *Defined in PropertyName.ts:43*
 
 
-Refers to {@link IContent.Etag} .
+Refers to [IContent.etag](ITHit.WebDAV.Server.IContent#etag) .
 
 
 ___
@@ -326,7 +326,7 @@ ___
 *Defined in PropertyName.ts:88*
 
 
-Refers to {@link IHierarchyItem.Modified} .
+Refers to [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified) .
 
 
 ___
@@ -339,7 +339,7 @@ ___
 *Defined in PropertyName.ts:93*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetGroupAsync} .
+Refers to {@link IAclHierarchyItemAsync.getGroupAsync} .
 
 
 ___
@@ -352,7 +352,7 @@ ___
 *Defined in PropertyName.ts:103*
 
 
-Refers to {@link IPrincipalAsync.GetGroupMembershipAsync} .
+Refers to {@link IPrincipalAsync.getGroupMembershipAsync} .
 
 
 ___
@@ -365,7 +365,7 @@ ___
 *Defined in PropertyName.ts:98*
 
 
-Refers to {@link IPrincipalAsync.GetGroupMembersAsync} .
+Refers to {@link IPrincipalAsync.getGroupMembersAsync} .
 
 
 ___
@@ -378,7 +378,7 @@ ___
 *Defined in PropertyName.ts:108*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetInheritedAclSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.getInheritedAclSetAsync} .
 
 
 ___
@@ -404,7 +404,7 @@ ___
 *Defined in PropertyName.ts:118*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetOwnerAsync} .
+Refers to {@link IAclHierarchyItemAsync.getOwnerAsync} .
 
 
 ___
@@ -417,7 +417,7 @@ ___
 *Defined in PropertyName.ts:123*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetPrincipalCollectionSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.getPrincipalCollectionSetAsync} .
 
 
 ___
@@ -430,7 +430,7 @@ ___
 *Defined in PropertyName.ts:128*
 
 
-Is not directly supported. Is the same as {@link IHierarchyItem.Path} .
+Is not directly supported. Is the same as [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) .
 
 
 ___
@@ -443,7 +443,7 @@ ___
 *Defined in PropertyName.ts:215*
 
 
-Refers to {@link IQuotaAsync.GetAvailableBytesAsync()} .
+Refers to {@link IQuotaAsync.getAvailableBytesAsync} .
 
 
 ___
@@ -456,7 +456,7 @@ ___
 *Defined in PropertyName.ts:210*
 
 
-Refers to {@link IQuotaAsync.GetUsedBytesAsync()} .
+Refers to {@link IQuotaAsync.getUsedBytesAsync} .
 
 
 ___
@@ -487,7 +487,7 @@ ___
 *Defined in PropertyName.ts:133*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetSupportedPrivilegeSetAsync} .
+Refers to {@link IAclHierarchyItemAsync.getSupportedPrivilegeSetAsync} .
 
 
 ___
@@ -500,7 +500,7 @@ ___
 *Defined in PropertyName.ts:200*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetSupportedPrivilegeSetAsync}
+Refers to {@link IAclHierarchyItemAsync.getSupportedPrivilegeSetAsync}
 
 
 ___
@@ -513,7 +513,7 @@ ___
 *Defined in PropertyName.ts:195*
 
 
-Refers to {@link IVersionableItemAsync.VersionHistory}
+Refers to {@link IVersionableItemAsync.versionHistory}
 
 
 ___
@@ -526,7 +526,7 @@ ___
 *Defined in PropertyName.ts:23*
 
 
-Refers to {@link IVersion.VersionName} .
+Refers to {@link IVersion.versionName} .
 
 
 ___

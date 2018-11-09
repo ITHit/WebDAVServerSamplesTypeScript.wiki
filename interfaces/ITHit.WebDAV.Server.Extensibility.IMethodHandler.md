@@ -7,19 +7,19 @@ Represents HTTP method handler.
 
 
  
- *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call {@link DavEngine.RegisterMethodHandler} method passing HTTP method name and object instance implementing. The original handler, if any, is returned from {@link DavEngine.RegisterMethodHandler} method.
+ *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call [DavEngine.registerMethodHandler](ITHit.WebDAV.Server.DavEngine#registermethodhandler) method passing HTTP method name and object instance implementing. The original handler, if any, is returned from [DavEngine.registerMethodHandler](ITHit.WebDAV.Server.DavEngine#registermethodhandler) method.
  
 
 
  
- *__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to ProcessRequest method as a parameter.
+ *__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
  
 
 
 
  *__remarks__*: 
 
-The handler must call {@link DavContextBase.BeforeResponse} when all update methods have been called and the handler is about to start writing response.
+The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) when all update methods have been called and the handler is about to start writing response.
  
 
 
@@ -76,7 +76,7 @@ Determines whether engine can buffer content to calculate content length.
 
 
  
- *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if {@link DavEngine.CalculateContentLength} is true.
+ *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if [DavEngine.calculateContentLength](ITHit.WebDAV.Server.DavEngine#calculatecontentlength) is true.
  
 
 
@@ -120,7 +120,7 @@ Determines whether this method shall be enlisted in 'supported-method-set' for i
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from {@link DavContextBase.GetHierarchyItem} or null. |
+| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) or null. |
 
 **Returns:** `boolean`
 
@@ -140,7 +140,7 @@ Enables processing of HTTP Web requests by a custom handler.
 
  *__remarks__*: 
 
-The {@link IMethodHandler.ProcessRequest} method is called by the engine during {@link DavEngine.Run} call. The hierarchy item returned from {@link DavContextBase.GetHierarchyItem} is passed to this method. If {@link DavContextBase.GetHierarchyItem} returns null the null is passed.
+The {@link IMethodHandler.ProcessRequest} method is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to this method. If [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) returns null the null is passed.
  
 
 
@@ -150,7 +150,7 @@ The {@link IMethodHandler.ProcessRequest} method is called by the engine during 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of your context class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) class. |
-| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from {@link DavContextBase.GetHierarchyItem} or null. |
+| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) or null. |
 
 **Returns:** `void`
 

@@ -9,7 +9,7 @@ Provides point of extension to PROPFIND, PROPPATCH requests.
 
  *__remarks__*: 
 
-If you need to implement your own live property, implement this interface and register it with {@link DavEngine.RegisterPropertyHandler} method. Engine will call this handler when it needs to read/write the property.
+If you need to implement your own live property, implement this interface and register it with [DavEngine.registerPropertyHandler](ITHit.WebDAV.Server.DavEngine#registerpropertyhandler) method. Engine will call this handler when it needs to read/write the property.
  
 
 

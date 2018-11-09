@@ -9,7 +9,7 @@ Provides point of extension to OPTIONS request.
 
  *__remarks__*: 
 
-If you need to implement your own extension to WebDAV and add token to DAV header in OPTIONS response, implement this interface and register it with {@link DavEngine.RegisterOptionsHandler} method passing token as first argument to it. When building DAV header engine will call all registered options handlers to determine if this particular options is available for the item.
+If you need to implement your own extension to WebDAV and add token to DAV header in OPTIONS response, implement this interface and register it with [DavEngine.registerOptionsHandler](ITHit.WebDAV.Server.DavEngine#registeroptionshandler) method passing token as first argument to it. When building DAV header engine will call all registered options handlers to determine if this particular options is available for the item.
  
 
 
