@@ -2,7 +2,6 @@
 
 # Interface: IResumableUploadBase
 
-
 Implemented on files and folders that supports updating parts of its content.
 
 #####
