@@ -2,42 +2,31 @@
 
 # Class: DavContextBase
 
-
 Serves as the abstract base class for WebDAV context.
-
-
 
  *__remarks__*: 
 
 Context holds request, response and provides item factory method {@link DavContextBase.getHierarchyItemAsync} .
  
 
-
-
  *__remarks__*: 
 
 When you inherit from WebDAV Context class, you must override {@link DavContextBase.getHierarchyItemAsync} method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
  
-
-
 
  *__remarks__*: 
 
 In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to {@link DavEngine.runAsync}
  
 
-
-
  *__remarks__*: 
 
 You can implement your own request and response classes to run the Engine in virtually any hosting environment.
  
 
-
  
  *__threadsafety__*: Instance members of this class are not thread safe. You must create a separate instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) class for each request.
  
-
 
 ## Hierarchy
 
@@ -76,9 +65,7 @@ You can implement your own request and response classes to run the Engine in vir
 
 *Defined in DavContextBase.ts:51*
 
-
 Initializes a new instance of the WebDAV context. Initializes [DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest) and [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse) properties.
-
 
 **Parameters:**
 
@@ -101,9 +88,7 @@ ___
 
 *Defined in DavContextBase.ts:50*
 
-
 Instance of DavEngine which is currently executing the request.
-
 
 ___
 <a id="exception"></a>
@@ -114,24 +99,17 @@ ___
 
 *Defined in DavContextBase.ts:29*
 
-
 Exception which occurred during request execution.
-
-
 
  *__remarks__*: 
 
 This can be either exception raised by your implementation or exception raised be engine internally. In your {@link DavContextBase.beforeResponseAsync} implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
  
 
-
-
  *__remarks__*: 
 
 This exception will be sent to client.
  
-
-
 
 ___
 <a id="request"></a>
@@ -142,17 +120,12 @@ ___
 
 *Defined in DavContextBase.ts:37*
 
-
 Object representing current request.
-
-
 
  *__remarks__*: 
 
 This may not be necesserily the request that was passed to the constructor because engine may wraps the request and response.
  
-
-
 
 ___
 <a id="response"></a>
@@ -163,17 +136,12 @@ ___
 
 *Defined in DavContextBase.ts:45*
 
-
 Object representing current response.
-
-
 
  *__remarks__*: 
 
 This may not be necesserily the response that was passed to the constructor because engine may wrap the request and response.
  
-
-
 
 ___
 
@@ -187,38 +155,27 @@ ___
 
 *Defined in DavContextBase.ts:72*
 
-
 This method is called right before engine starts writing response.
-
-
 
  *__remarks__*: 
 
 Specifically this method is called when the request is parsed, engine has called all methods which shall change state of an item and is ready to start writing response.
  
 
-
-
  *__remarks__*: 
 
 However methods of interfaces which read data may also be called after this method.
  
-
-
 
  *__remarks__*: 
 
 This method can be overriden to either commit or rollback transaction.
  
 
-
-
  *__remarks__*: 
 
 In your implementation of [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) you need to call {@link DavContextBase.ensureBeforeResponseWasCalledAsync} instead of this method to avoid double execution.
  
-
-
 
 **Returns:** `void`
 
@@ -231,9 +188,7 @@ ___
 
 *Defined in DavContextBase.ts:77*
 
-
 Calls {@link DavContextBase.beforeResponseAsync} only first time this method is invoked.
-
 
 **Returns:** `void`
 
@@ -246,17 +201,12 @@ ___
 
 *Defined in DavContextBase.ts:105*
 
-
 Implementation of this abstract method is used by WebDAV engine to find hierarchy item objects by path.
-
-
 
  *__remarks__*: 
 
 When you inherit from the WebDAV Context class, you must override this abstract method. For WebDAV Class 1 and Class 2 server in this method implementation you will search for file or folder in your storage by path provided and return it to WebDAV engine. For DeltaV server in addition to folder or file item you will return version and history items.
  
-
-
 
 **Parameters:**
 
@@ -276,9 +226,7 @@ ___
 
 *Defined in DavContextBase.ts:91*
 
-
 May be overriden to localize HTTP status message.
-
 
 **Parameters:**
 

@@ -2,7 +2,6 @@
 
 # Class: RefreshLockResult
 
-
 Result of @see ILockAsync.RefreshLockAsync operation.
 
 ## Hierarchy
@@ -34,9 +33,7 @@ Result of @see ILockAsync.RefreshLockAsync operation.
 
 *Defined in Class2/RefreshLockResult.ts:26*
 
-
 Initializes a new instance of the RefreshLockResult class.
-
 
 **Parameters:**
 
@@ -61,9 +58,7 @@ ___
 
 *Defined in Class2/RefreshLockResult.ts:16*
 
-
 Indicates whether a lock is enforceable on the subtree.
-
 
 ___
 <a id="level"></a>
@@ -74,9 +69,7 @@ ___
 
 *Defined in Class2/RefreshLockResult.ts:11*
 
-
 Determines whether lock is isShared.
-
 
 ___
 <a id="owner"></a>
@@ -87,9 +80,7 @@ ___
 
 *Defined in Class2/RefreshLockResult.ts:26*
 
-
 Gets/sets information about the principal taking out a lock.
-
 
 ___
 <a id="timeout"></a>
@@ -100,9 +91,7 @@ ___
 
 *Defined in Class2/RefreshLockResult.ts:21*
 
-
 Gets/sets timeout.
-
 
 ___
 

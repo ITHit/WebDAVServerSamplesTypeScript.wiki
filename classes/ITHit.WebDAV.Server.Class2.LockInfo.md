@@ -2,7 +2,6 @@
 
 # Class: LockInfo
 
-
 Serves for exchanging locking information with WebDAV engine.
 
 ## Hierarchy
@@ -36,9 +35,7 @@ Serves for exchanging locking information with WebDAV engine.
 
 *Defined in Class2/LockInfo.ts:38*
 
-
 Initializes a new instance of the LockInfo class.
-
 
 **Parameters:**
 
@@ -66,9 +63,7 @@ ___
 
 *Defined in Class2/LockInfo.ts:21*
 
-
 Indicates whether a lock is enforceable on the subtree.
-
 
 ___
 <a id="level"></a>
@@ -80,9 +75,7 @@ ___
 
 *Defined in Class2/LockInfo.ts:16*
 
-
 Indicates whether a lock is shared or exclusive.
-
 
 ___
 <a id="lockroot"></a>
@@ -94,9 +87,7 @@ ___
 
 *Defined in Class2/LockInfo.ts:38*
 
-
 Parent item on which this lock is specified explicitely
-
 
 ___
 <a id="owner"></a>
@@ -108,9 +99,7 @@ ___
 
 *Defined in Class2/LockInfo.ts:33*
 
-
 Provides information about the principal taking out a lock.
-
 
 ___
 <a id="timeout"></a>
@@ -122,17 +111,12 @@ ___
 
 *Defined in Class2/LockInfo.ts:28*
 
-
 Lock expiration time.
-
-
 
  *__remarks__*: 
 
 Lock timeout which was requested by client. {@link TimeSpan.maxValue} means infinity lock that never expires. The null value means that timeout was not provided by a client.
  
-
-
 
 ___
 <a id="token"></a>
@@ -144,9 +128,7 @@ ___
 
 *Defined in Class2/LockInfo.ts:11*
 
-
 The lock token associated with a lock.
-
 
 ___
 

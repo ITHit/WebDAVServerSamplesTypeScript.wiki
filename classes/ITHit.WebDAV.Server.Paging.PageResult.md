@@ -2,7 +2,6 @@
 
 # Class: PageResult
 
-
 Represents result of paging.
 
 ## Hierarchy
@@ -32,9 +31,7 @@ Represents result of paging.
 
 *Defined in Paging/PageResult.ts:15*
 
-
 Initializes a new instance of the @see PageResult class with items and totalNumber.
-
 
 **Parameters:**
 
@@ -57,9 +54,7 @@ ___
 
 *Defined in Paging/PageResult.ts:10*
 
-
 List of {@link IHierarchyItemAsync} items. Each item represents a file or a folder item.
-
 
 ___
 <a id="totalnumber"></a>
@@ -70,9 +65,7 @@ ___
 
 *Defined in Paging/PageResult.ts:15*
 
-
 Total number of items.
-
 
 ___
 

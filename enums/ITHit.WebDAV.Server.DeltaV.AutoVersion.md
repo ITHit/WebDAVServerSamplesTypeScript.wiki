@@ -2,30 +2,22 @@
 
 # Enumeration: AutoVersion
 
-
 Auto versioning modes supported by item to be used with versioning unaware clients.
-
-
 
  *__remarks__*: 
 
 This enumeration determines how engine responds to WebDAV client requests that attempt to modify checked-in items content or properties. Each item that support versioning can function in one of the following auto-versioning modes:
  
 
-
-
  *__remarks__*: 
 
 NoAutoVersioning Mode. In this mode item must be checked-out before modifications. Clients that does not support DeltaV will not be able to modify checked-in items.
  
 
-
-
  *__remarks__*: 
 
 CheckOutCheckIn Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. Potentially many versions may be created. Workflow for versioning-unaware WebDAV client:
  
-
 
  
  *__list__*: number
@@ -37,8 +29,6 @@ CheckOutCheckIn Mode. In this mode any WebDAV client applications will be able t
 5.  Auto check-in performed.
 6.  Unlock request (optional).
  
-
-
 
  *__remarks__*: 
 
@@ -54,8 +44,6 @@ CheckOutUnlockedCheckIn Mode. In this mode any WebDAV client applications will b
 8.  Unlock performed.
  
 
-
-
  *__remarks__*: 
 
 CheckOut Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. If the item was not locked before the update it will be left in checked-out state after modifications. Workflow for versioning-unaware WebDAV client:
@@ -69,8 +57,6 @@ CheckOut Mode. In this mode any WebDAV client applications will be able to modif
 7.  Unlock performed.
  
 
-
-
  *__remarks__*: 
 
 LockedCheckOut Mode. Only WebDAV client applications that lock item before the update will be able to modify checked-in item. This mode minimizes amount of versions created by versioning unaware clients. Class 1 WebDAV applications will not be able to modify checked-in items. Workflow for versioning-unaware WebDAV client:
@@ -83,7 +69,6 @@ LockedCheckOut Mode. Only WebDAV client applications that lock item before the u
 6.  Check-in performed.
 7.  Unlock performed.
  
-
 
 ## Index
 
@@ -107,17 +92,12 @@ LockedCheckOut Mode. Only WebDAV client applications that lock item before the u
 
 *Defined in DeltaV/AutoVersion.ts:85*
 
-
 If client tries to modify checked-in item, engine will automatically call {@link IVersionableItem.CheckOut}. The [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) will not be called.
-
-
 
  *__remarks__*: 
 
 If item is locked, [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) will be called before the [ILock.unlock](ITHit.WebDAV.Server.Class2.ILock#unlock). If lock expires you must check-in item manually.
  
-
-
 
 ___
 <a id="checkoutcheckin"></a>
@@ -128,17 +108,12 @@ ___
 
 *Defined in DeltaV/AutoVersion.ts:68*
 
-
 Before any item modification (such as changing content or properties) by versioning unaware client engine will call [IVersionableItem.checkOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkout). After the item is modified [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) will be called.
-
-
 
  *__remarks__*: 
 
 This potentially can create a lot of versions.
  
-
-
 
 ___
 <a id="checkoutunlockedcheckin"></a>
@@ -149,17 +124,12 @@ ___
 
 *Defined in DeltaV/AutoVersion.ts:77*
 
-
 If client tries to modify checked-in item, engine will automatically call [IVersionableItem.checkOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkout). If item is not locked engine will call [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) when modification completes.
-
-
 
  *__remarks__*: 
 
 If item is locked, [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) will be called before the [ILock.unlock](ITHit.WebDAV.Server.Class2.ILock#unlock). If lock expires you must check-in item manually.
  
-
-
 
 ___
 <a id="lockedcheckout"></a>
@@ -170,24 +140,17 @@ ___
 
 *Defined in DeltaV/AutoVersion.ts:94*
 
-
 If client tries to modify locked checked-in item, engine will automatically call [IVersionableItem.checkOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkout).
-
-
 
  *__remarks__*: 
 
 {@link IVersionableItem.CheckIn} will be called before the [ILock.unlock](ITHit.WebDAV.Server.Class2.ILock#unlock). If lock expires you must check-in item manually.
  
 
-
-
  *__remarks__*: 
 
 If item is not locked - update request will fail.
  
-
-
 
 ___
 <a id="noautoversioning"></a>
@@ -198,9 +161,7 @@ ___
 
 *Defined in DeltaV/AutoVersion.ts:60*
 
-
 Auto versioning is not supported for checked-in items. Modification requests of versioning unaware clients will fail if item was not checked-out.
-
 
 ___
 
