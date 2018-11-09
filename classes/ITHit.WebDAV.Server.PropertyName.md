@@ -526,7 +526,7 @@ ___
 *Defined in PropertyName.ts:23*
 
 
-Refers to {@link IVersion.versionName} .
+Refers to [IVersion.versionName](ITHit.WebDAV.Server.DeltaV.IVersion#versionname) .
 
 
 ___

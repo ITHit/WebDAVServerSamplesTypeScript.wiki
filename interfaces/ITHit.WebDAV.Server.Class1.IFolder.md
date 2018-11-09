@@ -528,9 +528,9 @@ In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#upd
 
 *   {@link IAclHierarchyItem.setOwner}
 *   {@link IAclHierarchyItem.setGroup}
-*   {@link IVersionableItem.setAutoVersion}
-*   {@link IDeltaVItem.setComment}
-*   {@link IDeltaVItem.setCreatorDisplayName}
+*   [IVersionableItem.setAutoVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#setautoversion)
+*   [IDeltaVItem.setComment](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcomment)
+*   [IDeltaVItem.setCreatorDisplayName](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcreatordisplayname)
 *   {@link IPrincipal.setGroupMembers}
 *   [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
  

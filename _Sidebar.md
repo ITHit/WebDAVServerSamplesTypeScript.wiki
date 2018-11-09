@@ -14,6 +14,12 @@
       - [DavEngine](ITHit.WebDAV.Server.DavEngine)
       - [DavException](ITHit.WebDAV.Server.DavException)
       - [DavStatus](ITHit.WebDAV.Server.DavStatus)
+      - **[DeltaV](ITHit.WebDAV.Server.DeltaV)**
+          - [AutoVersion](ITHit.WebDAV.Server.DeltaV.AutoVersion)
+          - [IDeltaVItem](ITHit.WebDAV.Server.DeltaV.IDeltaVItem)
+          - [IHistory](ITHit.WebDAV.Server.DeltaV.IHistory)
+          - [IVersion](ITHit.WebDAV.Server.DeltaV.IVersion)
+          - [IVersionableItem](ITHit.WebDAV.Server.DeltaV.IVersionableItem)
       - [EncodeUtil](ITHit.WebDAV.Server.EncodeUtil)
       - [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails)
       - **[Extensibility](ITHit.WebDAV.Server.Extensibility)**
@@ -27,8 +33,6 @@
       - [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)
       - [IItemCollection](ITHit.WebDAV.Server.IItemCollection)
       - [ILogger](ITHit.WebDAV.Server.ILogger)
-        - **[Class1](ITHit.WebDAV.Server.Class1)**
-        - **[Class2](ITHit.WebDAV.Server.Class2)**
       - [LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)
       - **[Logger](ITHit.WebDAV.Server.Logger)**
           - [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl)
@@ -39,3 +43,7 @@
           - [PageResult](ITHit.WebDAV.Server.Paging.PageResult)
       - [PropertyName](ITHit.WebDAV.Server.PropertyName)
       - [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
+      - **[ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)**
+          - [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)
+          - [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
+          - [IUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress)
