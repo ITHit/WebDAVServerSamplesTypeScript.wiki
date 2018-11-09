@@ -2,6 +2,7 @@
 
 # Class: DefaultLoggerImpl
 
+
 Default logger implementation.
 
 ## Hierarchy
@@ -46,7 +47,9 @@ Default logger implementation.
 
 *Defined in Logger/DefaultLoggerImpl.ts:23*
 
+
 Initializes new instance.
+
 
 **Returns:** [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl)
 
@@ -64,7 +67,9 @@ ___
 
 *Defined in Logger/DefaultLoggerImpl.ts:16*
 
+
 Determines whether debug mode is enabled.
+
 
 ___
 <a id="logflags"></a>
@@ -77,12 +82,17 @@ ___
 
 *Defined in Logger/DefaultLoggerImpl.ts:23*
 
+
 Logging flags.
+
+
 
  *__remarks__*: 
 
 By default Engine does not log GET response body and PUT request body.
  
+
+
 
 ___
 
@@ -96,22 +106,30 @@ getfileSize(): `number`setfileSize(value: *`number`*): `void`
 
 *Defined in Logger/DefaultLoggerImpl.ts:67*
 
+
 Gets and sets maximum log file size in bytes.
+
 
  
  *__value__*: Maximum log file size in bytes. Default is 1048576 bytes.
  
+
+
 
  *__remarks__*: 
 
 When the file exceeds the size specified by FileSize the new log file is created. The old file is renamed to <filename>.<number>.
  
 
+
+
 **Returns:** `number`
 
 *Defined in Logger/DefaultLoggerImpl.ts:70*
 
+
 Gets and sets maximum log file size in bytes.
+
 
 **Parameters:**
 
@@ -130,13 +148,17 @@ getlogFile(): `string`setlogFile(value: *`string`*): `void`
 
 *Defined in Logger/DefaultLoggerImpl.ts:54*
 
+
 Log file path.
+
 
 **Returns:** `string`
 
 *Defined in Logger/DefaultLoggerImpl.ts:57*
 
+
 Log file path.
+
 
 **Parameters:**
 
@@ -155,22 +177,30 @@ getmaxBackups(): `number`setmaxBackups(value: *`number`*): `void`
 
 *Defined in Logger/DefaultLoggerImpl.ts:79*
 
+
 Gets and sets Maximum number of log file backups.
+
 
  
  *__value__*: Amount of log file backups. Default is 1.
  
+
+
 
  *__remarks__*: 
 
 If the amount of the backup files created is higher than MaxBackups the oldest file is automatically deleted.
  
 
+
+
 **Returns:** `number`
 
 *Defined in Logger/DefaultLoggerImpl.ts:82*
 
+
 Gets and sets Maximum number of log file backups.
+
 
 **Parameters:**
 
@@ -194,7 +224,9 @@ ___
 
 *Defined in Logger/DefaultLoggerImpl.ts:36*
 
+
 Logs in debug mode.
+
 
 **Parameters:**
 
@@ -215,7 +247,9 @@ ___
 
 *Defined in Logger/DefaultLoggerImpl.ts:47*
 
+
 Logs message in error mode.
+
 
 **Parameters:**
 

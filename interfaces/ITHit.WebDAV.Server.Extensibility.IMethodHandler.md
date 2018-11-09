@@ -2,20 +2,26 @@
 
 # Interface: IMethodHandler
 
+
 Represents HTTP method handler.
+
 
  
  *__desc__*: The IT Hit WebDAV Server Engine allows creating custom HTTP handlers and replacing original engine handlers. To add or replace handler call [DavEngine.registerMethodHandler](ITHit.WebDAV.Server.DavEngine#registermethodhandler) method passing HTTP method name and object instance implementing. The original handler, if any, is returned from [DavEngine.registerMethodHandler](ITHit.WebDAV.Server.DavEngine#registermethodhandler) method.
  
 
+
  
  *__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
  
+
+
 
  *__remarks__*: 
 
 The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) when all update methods have been called and the handler is about to start writing response.
  
+
 
 ## Hierarchy
 
@@ -46,11 +52,15 @@ The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavCon
 
 *Defined in Extensibility/IMethodHandler.ts:43*
 
+
 Determines whether input read by this handler shall be logged if debug logging is enabled.
+
 
  
  *__returns__*: Boolean indicating whether input shall be logged in debug mode.
  
+
+
 
 ___
 <a id="enableoutputbuffering"></a>
@@ -61,11 +71,15 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:31*
 
+
 Determines whether engine can buffer content to calculate content length.
+
 
  
  *__returns__*: Boolean indicating whether content shall be buffered to calculated content length. Engine will look at this property only if [DavEngine.calculateContentLength](ITHit.WebDAV.Server.DavEngine#calculatecontentlength) is true.
  
+
+
 
 ___
 <a id="enableoutputdebuglogging"></a>
@@ -76,11 +90,15 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:37*
 
+
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
+
 
  
  *__returns__*: Boolean indicating whether output shall be logged in debug mode.
  
+
+
 
 ___
 
@@ -94,7 +112,9 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:58*
 
+
 Determines whether this method shall be enlisted in 'supported-method-set' for item .
+
 
 **Parameters:**
 
@@ -113,12 +133,17 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:52*
 
+
 Enables processing of HTTP Web requests by a custom handler.
+
+
 
  *__remarks__*: 
 
 The {@link IMethodHandler.ProcessRequest} method is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to this method. If [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) returns null the null is passed.
  
+
+
 
 **Parameters:**
 
