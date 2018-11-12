@@ -6,7 +6,7 @@ Contains all versions of a particular version-controlled item.
 
  *__remarks__*: 
 
-The important property of this interface is {@link Path} property inherited from IHierarchyItem. The url returned by this property is used by client applications to remove item from version control. The client application submits DELETE WebDAV request to this url and the engine calls {@link IVersionableItemAsync.putUnderVersionControlAsync} passing false as a parameter. In your {@link IVersionableItemAsync.putUnderVersionControlAsync} you will usually delete all versions.
+The important property of this interface is {@link IHierarchyItem.path} property inherited from IHierarchyItem. The url returned by this property is used by client applications to remove item from version control. The client application submits DELETE WebDAV request to this url and the engine calls {@link IVersionableItemAsync.putUnderVersionControlAsync} passing false as a parameter. In your {@link IVersionableItemAsync.putUnderVersionControlAsync} you will usually delete all versions.
  
 
 ## Hierarchy
