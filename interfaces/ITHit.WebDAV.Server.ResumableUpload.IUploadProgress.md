@@ -77,7 +77,7 @@ Engine calls [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) , [I
 
 
  
- *__throws__*: \[DavException\]{@link ITHit.WebDAV.Server.DavException} In other cases.
+ *__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
  
 
 
