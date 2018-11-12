@@ -152,7 +152,7 @@ Determines whether two errors for different properties for the same item can be 
 
  *__remarks__*: 
 
-This method shall return true if both exceptions would produce the same output in [](ITHit.WebDAV.Server.Class2.LockedException#render)method not taking into account property name.
+This method shall return true if both exceptions would produce the same output in [render](ITHit.WebDAV.Server.Class2.LockedException#render) method not taking into account property name.
  
 
 

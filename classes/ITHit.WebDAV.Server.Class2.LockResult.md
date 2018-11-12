@@ -3,7 +3,7 @@
 # Class: LockResult
 
 
-Result of {@link ILock:lock} operation.
+Result of [ILock.lock](ITHit.WebDAV.Server.Class2.ILock#lock) operation.
 
 ## Hierarchy
 

@@ -3,7 +3,7 @@
 # Class: RefreshLockResult
 
 
-Result of [](ITHit.WebDAV.Server.Class2.ILock#refreshlock)operation.
+Result of [ILock.refreshLock](ITHit.WebDAV.Server.Class2.ILock#refreshlock) operation.
 
 ## Hierarchy
 

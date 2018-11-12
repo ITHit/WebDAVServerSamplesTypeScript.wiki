@@ -33,7 +33,7 @@ Represents result of paging.
 *Defined in Paging/PageResult.ts:15*
 
 
-Initializes a new instance of the [](ITHit.WebDAV.Server.Paging.PageResult)class with items and totalNumber.
+Initializes a new instance of the [PageResult](ITHit.WebDAV.Server.Paging.PageResult) class with items and totalNumber.
 
 
 **Parameters:**
