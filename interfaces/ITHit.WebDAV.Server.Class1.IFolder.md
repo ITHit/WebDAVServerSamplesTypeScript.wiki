@@ -114,7 +114,7 @@ Unique item path in the repository relative to storage root.
 
  *__remarks__*: 
 
-The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.applicationPath](ITHit.WebDAV.Server.Extensibility.DavRequest#applicationpath) property and attach it to url returned by {@link Path} property.
+The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.applicationPath](ITHit.WebDAV.Server.Extensibility.DavRequest#applicationpath) property and attach it to url returned by [path](ITHit.WebDAV.Server.Class1.IFolder#path) property.
  
 
 
@@ -231,7 +231,7 @@ Creates new WebDAV file with the specified name in this folder.
 
  *__remarks__*: 
 
-You must create a file in your repository during this call. After calling this method Engine calls {@link IContent.writeAsync}.
+You must create a file in your repository during this call. After calling this method Engine calls [IContent.write](ITHit.WebDAV.Server.IContent#write).
  
 
 

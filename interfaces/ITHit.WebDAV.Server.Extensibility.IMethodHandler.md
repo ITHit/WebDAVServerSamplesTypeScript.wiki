@@ -12,7 +12,7 @@ Represents HTTP method handler.
 
 
  
- *__desc__*: The {@link IMethodHandler.ProcessRequest} method of this interface is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
+ *__desc__*: The [IMethodHandler.processRequest](ITHit.WebDAV.Server.Extensibility.IMethodHandler#processrequest) method of this interface is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to ProcessRequest method as a parameter.
  
 
 
@@ -140,7 +140,7 @@ Enables processing of HTTP Web requests by a custom handler.
 
  *__remarks__*: 
 
-The {@link IMethodHandler.ProcessRequest} method is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to this method. If [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) returns null the null is passed.
+The [IMethodHandler.processRequest](ITHit.WebDAV.Server.Extensibility.IMethodHandler#processrequest) method is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to this method. If [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) returns null the null is passed.
  
 
 

@@ -58,7 +58,7 @@ ___
 *Defined in Paging/PageResult.ts:10*
 
 
-List of {@link IHierarchyItemAsync} items. Each item represents a file or a folder item.
+List of [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) items. Each item represents a file or a folder item.
 
 
 ___

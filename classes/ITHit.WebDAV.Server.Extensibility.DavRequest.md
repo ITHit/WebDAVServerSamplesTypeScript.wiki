@@ -14,7 +14,7 @@ Represents an incoming HTTP request.
 
 
  
- *__param__*: {@link ClientLockTokens} property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
+ *__param__*: [clientLockTokens](ITHit.WebDAV.Server.Extensibility.DavRequest#clientlocktokens) property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
  
 
 
@@ -410,7 +410,7 @@ Gets a list of lock tokens submitted by client.
 
  *__remarks__*: 
 
-ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your {@link ILock.lockAsync} method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
+ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your [ILock.lock](ITHit.WebDAV.Server.Class2.ILock#lock) method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
  
 
 
