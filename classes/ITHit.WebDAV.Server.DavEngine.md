@@ -121,14 +121,7 @@ Determines if placing file under version control is automatic.
 
  *__remarks__*: 
 
-Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
- 
-
-
-
- *__remarks__*: 
-
-If this property is true the [IVersionableItem.putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) will be called after item is created and prior item content or properties update.
+Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control. If this property is true the [IVersionableItem.putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) will be called after item is created and prior item content or properties update.
  
 
 
@@ -154,28 +147,7 @@ Indicates if response content length is calculated. Default is true.
 
  *__remarks__*: 
 
-If this property is set to true engine will calculate output content length and set [DavResponse.contentLength](ITHit.WebDAV.Server.Extensibility.DavResponse#contentlength) property before returning from [run](ITHit.WebDAV.Server.DavEngine#run) method. If you would like to send chunked responses you must set this property to false.
- 
-
-
-
- *__remarks__*: 
-
-ASP.NET will send chunked responses only to GET verb if HttpContext.Current.Response.BufferOutput = false and request is HTTP 1.1. Responses to all other verbs will not be chunked.
- 
-
-
-
- *__remarks__*: 
-
-To send chunked responses from HttpListener you must set this property to false and set HttpListenerContext.Response.SendChunked = true. If SendChunked=false and CalculateContentLength=false than HttpListener will not send any response because the content length will be unknown.
- 
-
-
-
- *__remarks__*: 
-
-Responses must not include both Content-Length header and Transfer-Encoding: chunked header. If server is sending chunked response client application will not be able to detect content length. Downloading a large file using download manager client will not be able to see the entire content length and evaluate time required for download.
+If this property is set to true engine will calculate output content length and set [DavResponse.contentLength](ITHit.WebDAV.Server.Extensibility.DavResponse#contentlength) property before returning from [run](ITHit.WebDAV.Server.DavEngine#run) method. If you would like to send chunked responses you must set this property to false. ASP.NET will send chunked responses only to GET verb if HttpContext.Current.Response.BufferOutput = false and request is HTTP 1.1. Responses to all other verbs will not be chunked. To send chunked responses from HttpListener you must set this property to false and set HttpListenerContext.Response.SendChunked = true. If SendChunked=false and CalculateContentLength=false than HttpListener will not send any response because the content length will be unknown. Responses must not include both Content-Length header and Transfer-Encoding: chunked header. If server is sending chunked response client application will not be able to detect content length. Downloading a large file using download manager client will not be able to see the entire content length and evaluate time required for download.
  
 
 
@@ -215,21 +187,7 @@ Enables or disables CORS.
 
  *__remarks__*: 
 
-If this property is set to \* CORS will be enabled for in all domains. In this case, if the Origin request header is available the Engine will extract the value of the Origin header and set the Access-Control-Allow-Origin header to the value of the Origin header. If Origin header is not available the Access-Control-Allow-Origin header will be set to '\*'.
- 
-
-
-
- *__remarks__*: 
-
-To enable CORS for a specific domain set this property to the name of the of the domain. To disable CORS set this property to null or empty string.
- 
-
-
-
- *__remarks__*: 
-
-If CORS is enabled Access-Control headers are included in all responses.
+If this property is set to \* CORS will be enabled for in all domains. In this case, if the Origin request header is available the Engine will extract the value of the Origin header and set the Access-Control-Allow-Origin header to the value of the Origin header. If Origin header is not available the Access-Control-Allow-Origin header will be set to '\*'. To enable CORS for a specific domain set this property to the name of the of the domain. To disable CORS set this property to null or empty string. If CORS is enabled Access-Control headers are included in all responses.
  
 
 

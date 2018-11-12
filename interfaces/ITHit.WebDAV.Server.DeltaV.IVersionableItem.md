@@ -9,54 +9,12 @@ This interface must be implemented on items that support versioning.
 
  *__remarks__*: 
 
-By default items in the repository are not under version control. When item is being put under version control engine calls [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) method passing true as a parameter. In your [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) [versionHistory](ITHit.WebDAV.Server.DeltaV.IVersionableItem#versionhistory) property must point to the object implementing [IHistory](ITHit.WebDAV.Server.DeltaV.IHistory) interface that will contain single version. The [isCheckedOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#ischeckedout) property must return false.
- 
-
-
-
- *__remarks__*: 
-
-If item is under version control it mast always have at last one version in its versions list.
- 
-
-
-
- *__remarks__*: 
-
-After the item had been put under version control client can issue checkout command. In your [checkOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkout) implementation you will mark item as checked-out and allow item modifications. When item is in check-out state WebDAV client can issue commands updating item contents and properties.
- 
-
-
-
- *__remarks__*: 
-
-Finally client issues check-in command or discards changes issuing uncheck-out command. In your [checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) implementation you will create a new version. The content and properties of the new version must be copied from this item. The item must be marked as checked-in. In your [unCheckOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#uncheckout) implementation you will discard changes and restore pre-checkout state. Content and properties must be copied from current version to this item. The item must be marked as checked-in.
- 
-
-
-
- *__remarks__*: 
-
-The typical versioning workflow:
+By default items in the repository are not under version control. When item is being put under version control engine calls [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) method passing true as a parameter. In your [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) [versionHistory](ITHit.WebDAV.Server.DeltaV.IVersionableItem#versionhistory) property must point to the object implementing [IHistory](ITHit.WebDAV.Server.DeltaV.IHistory) interface that will contain single version. The [isCheckedOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#ischeckedout) property must return false. If item is under version control it mast always have at last one version in its versions list. After the item had been put under version control client can issue checkout command. In your [checkOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkout) implementation you will mark item as checked-out and allow item modifications. When item is in check-out state WebDAV client can issue commands updating item contents and properties. Finally client issues check-in command or discards changes issuing uncheck-out command. In your [checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) implementation you will create a new version. The content and properties of the new version must be copied from this item. The item must be marked as checked-in. In your [unCheckOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#uncheckout) implementation you will discard changes and restore pre-checkout state. Content and properties must be copied from current version to this item. The item must be marked as checked-in. The typical versioning workflow:
 
 1.  Engine calls [IVersionableItem.putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol). Create new version, copy content and properties from this item to new version.
 2.  Engine calls [IVersionableItem.checkOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkout). Mark item as checked-out.
 3.  Engine calls [IContent.write](ITHit.WebDAV.Server.IContent#write) or [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties). Modify item content and properties.
-4.  Engine calls [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) or [IVersionableItem.unCheckOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#uncheckout). For [checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) - create new version, copy content and properties from this item to new version. For [unCheckOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#uncheckout) - copy content and properties from current version to this item. Mark item as checked-in.
- 
-
-
-
- *__remarks__*: 
-
-In your [updateToVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#updatetoversion) implementation you will create a new version and copy content and properties from [IVersion](ITHit.WebDAV.Server.DeltaV.IVersion) passed as a parameter to new version. You will also replace content and properties of this item. The new created version becomes current version. The [updateToVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#updatetoversion) method can only be called when item is in check-in state.
- 
-
-
-
- *__remarks__*: 
-
-When item is being removed from version control engine calls [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) method passing false as a parameter. In your implementation you will usually delete all versions. [versionHistory](ITHit.WebDAV.Server.DeltaV.IVersionableItem#versionhistory) property must return @b null after this call.
+4.  Engine calls [IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) or [IVersionableItem.unCheckOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#uncheckout). For [checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) - create new version, copy content and properties from this item to new version. For [unCheckOut](ITHit.WebDAV.Server.DeltaV.IVersionableItem#uncheckout) - copy content and properties from current version to this item. Mark item as checked-in. In your [updateToVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#updatetoversion) implementation you will create a new version and copy content and properties from [IVersion](ITHit.WebDAV.Server.DeltaV.IVersion) passed as a parameter to new version. You will also replace content and properties of this item. The new created version becomes current version. The [updateToVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#updatetoversion) method can only be called when item is in check-in state. When item is being removed from version control engine calls [putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) method passing false as a parameter. In your implementation you will usually delete all versions. [versionHistory](ITHit.WebDAV.Server.DeltaV.IVersionableItem#versionhistory) property must return @b null after this call.
  
 
 
@@ -220,11 +178,6 @@ Unique item path in the repository relative to storage root.
  *__remarks__*: 
 
 The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.applicationPath](ITHit.WebDAV.Server.Extensibility.DavRequest#applicationpath) property and attach it to url returned by [path](ITHit.WebDAV.Server.DeltaV.IVersionableItem#path) property.
- 
-
-
-
- *__remarks__*: 
 
 Every part of the path (between '/' characters) shall be encoded,
  
@@ -273,13 +226,6 @@ ___
 Creates new version. Copies all properties and content from this item.
 
 
-
- *__remarks__*: 
-
-
- 
-
-
  
  *__exception__*: LockedException This item was locked. Client did not provide the lock token.
  
@@ -308,14 +254,7 @@ Creates new version. Copies all properties and content from this item.
 
  *__remarks__*: 
 
-In your implementation you must create a new version. The content and properties of the new version must be copied from this item.
- 
-
-
-
- *__remarks__*: 
-
-After the call to this method method [IHistory.getCurrentVersion](ITHit.WebDAV.Server.DeltaV.IHistory#getcurrentversion) must return the created version.
+In your implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to this method method [IHistory.getCurrentVersion](ITHit.WebDAV.Server.DeltaV.IHistory#getcurrentversion) must return the created version.
  
 
 
@@ -420,14 +359,7 @@ Creates a copy of this item with a new name in the destination folder.
 
  *__remarks__*: 
 
-If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
- 
-
-
-
- *__remarks__*: 
-
-A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
+If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container. A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
  
 
 
@@ -727,28 +659,7 @@ Puts or removes current item from version control.
 
  *__remarks__*: 
 
-By default items in the repository are not under version control. When item is being put under version control engine calls {@link PutUnderVersionControl} method passing true as a parameter. In your {@link PutUnderVersionControl} implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to {@link PutUnderVersionControl} {@link VersionHistory} property must point to the object implementing [IHistory](ITHit.WebDAV.Server.DeltaV.IHistory) interface that will contain single version. The {@link IsCheckedOut} property must return @b false;
- 
-
-
-
- *__remarks__*: 
-
-If item is under version control it mast always have at last one version in its versions list.
- 
-
-
-
- *__remarks__*: 
-
-If [DavEngine.autoPutUnderVersionControl](ITHit.WebDAV.Server.DavEngine#autoputunderversioncontrol) is true and item is not under version control prior to any item content or properties update [IVersionableItem.putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) will be called.
- 
-
-
-
- *__remarks__*: 
-
-When item is being removed from version control engine calls {@link PutUnderVersionControl} method passing @b false as a parameter. In your implementation you will usually delete all versions. {@link VersionHistory} property must return null after this call.
+By default items in the repository are not under version control. When item is being put under version control engine calls {@link PutUnderVersionControl} method passing true as a parameter. In your {@link PutUnderVersionControl} implementation you must create a new version. The content and properties of the new version must be copied from this item. After the call to {@link PutUnderVersionControl} {@link VersionHistory} property must point to the object implementing [IHistory](ITHit.WebDAV.Server.DeltaV.IHistory) interface that will contain single version. The {@link IsCheckedOut} property must return @b false; If item is under version control it mast always have at last one version in its versions list. If [DavEngine.autoPutUnderVersionControl](ITHit.WebDAV.Server.DavEngine#autoputunderversioncontrol) is true and item is not under version control prior to any item content or properties update [IVersionableItem.putUnderVersionControl](ITHit.WebDAV.Server.DeltaV.IVersionableItem#putunderversioncontrol) will be called. When item is being removed from version control engine calls {@link PutUnderVersionControl} method passing @b false as a parameter. In your implementation you will usually delete all versions. {@link VersionHistory} property must return null after this call.
  
 
 
@@ -1032,14 +943,7 @@ In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#upd
 *   {@link IDeltaVItem.setComment(string)}
 *   {@link IDeltaVItem.setCreatorDisplayName(string)}
 *   {@link IPrincipal.setGroupMembers(IList{IPrincipal})}
-*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
- 
-
-
-
- *__remarks__*: 
-
-The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
+*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
  
 
 
@@ -1070,14 +974,7 @@ Updates content and properties of the item to those identified by @paramref vers
 
  *__remarks__*: 
 
-In your {@link UpdateToVersion} implementation you will create a new version and copy content and properties from [IVersion](ITHit.WebDAV.Server.DeltaV.IVersion) passed as a parameter to new version. You will also replace content and properties of this item. The new created version becomes current version.
- 
-
-
-
- *__remarks__*: 
-
-The {@link UpdateToVersion} method can only be called when item is in check-in state.
+In your {@link UpdateToVersion} implementation you will create a new version and copy content and properties from [IVersion](ITHit.WebDAV.Server.DeltaV.IVersion) passed as a parameter to new version. You will also replace content and properties of this item. The new created version becomes current version. The {@link UpdateToVersion} method can only be called when item is in check-in state.
  
 
 

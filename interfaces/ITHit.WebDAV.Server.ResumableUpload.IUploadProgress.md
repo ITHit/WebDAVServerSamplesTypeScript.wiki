@@ -57,12 +57,10 @@ If item does not support upload-progress report and server is based on IT Hit We
 
 ▸ **getUploadProgress**(): [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]
 
-*Defined in ResumableUpload/IUploadProgress.ts:74*
+*Defined in ResumableUpload/IUploadProgress.ts:73*
 
 
 Gets IEnumerable with items that are being uploaded to this item subtree.
-
-#####
 
 
 

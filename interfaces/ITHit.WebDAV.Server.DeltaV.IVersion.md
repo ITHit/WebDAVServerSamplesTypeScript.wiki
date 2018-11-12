@@ -9,28 +9,7 @@ Represents single item version.
 
  *__remarks__*: 
 
-Defines the properties and methods that item version must implement. In addition to methods and properties provided by [IDeltaVItem](ITHit.WebDAV.Server.DeltaV.IDeltaVItem) this interface also provides methods for getting version name, next version and previous version.
- 
-
-
-
- *__remarks__*: 
-
-Usually you will implement IVersion interface for your file version objects together with [IFile](ITHit.WebDAV.Server.Class1.IFile) interface. While @b IFile interface is optional for file versions it may be useful if your DeltaV client application will request content of the file version. In this case [IContent.read](ITHit.WebDAV.Server.IContent#read), [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) and [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) members of the [IFile](ITHit.WebDAV.Server.Class1.IFile) interface will be requested by the engine. Copying, moving, updating properties and content is not allowed for a version, your [IHierarchyItem.copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto), [IHierarchyItem.moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto), [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) and [IContent.write](ITHit.WebDAV.Server.IContent#write) implementations must throw [DavException](ITHit.WebDAV.Server.DavException) with status [DavStatus.NOT\_ALLOWED](ITHit.WebDAV.Server.DavStatus#not_allowed).
- 
-
-
-
- *__remarks__*: 
-
-Generally from your [versionName](ITHit.WebDAV.Server.DeltaV.IVersion#versionname) implementation you can return any string suitable for displaying to user as a version or the hierarchy item. This string must be unique among versions for this hierarchy item. Usually you will return “1”, “2”, etc or “3.1”, “3.4”, etc.
- 
-
-
-
- *__remarks__*: 
-
-[getSuccessor](ITHit.WebDAV.Server.DeltaV.IVersion#getsuccessor) and [getPredecessor](ITHit.WebDAV.Server.DeltaV.IVersion#getpredecessor) methods of this interface return next and previous version for the item. The [getVersionableItem](ITHit.WebDAV.Server.DeltaV.IVersion#getversionableitem) method returns the hierarchy item (usually file) to which this version belongs.
+Defines the properties and methods that item version must implement. In addition to methods and properties provided by [IDeltaVItem](ITHit.WebDAV.Server.DeltaV.IDeltaVItem) this interface also provides methods for getting version name, next version and previous version. Usually you will implement IVersion interface for your file version objects together with [IFile](ITHit.WebDAV.Server.Class1.IFile) interface. While @b IFile interface is optional for file versions it may be useful if your DeltaV client application will request content of the file version. In this case [IContent.read](ITHit.WebDAV.Server.IContent#read), [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) and [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) members of the [IFile](ITHit.WebDAV.Server.Class1.IFile) interface will be requested by the engine. Copying, moving, updating properties and content is not allowed for a version, your [IHierarchyItem.copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto), [IHierarchyItem.moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto), [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) and [IContent.write](ITHit.WebDAV.Server.IContent#write) implementations must throw [DavException](ITHit.WebDAV.Server.DavException) with status [DavStatus.NOT\_ALLOWED](ITHit.WebDAV.Server.DavStatus#not_allowed). Generally from your [versionName](ITHit.WebDAV.Server.DeltaV.IVersion#versionname) implementation you can return any string suitable for displaying to user as a version or the hierarchy item. This string must be unique among versions for this hierarchy item. Usually you will return “1”, “2”, etc or “3.1”, “3.4”, etc. [getSuccessor](ITHit.WebDAV.Server.DeltaV.IVersion#getsuccessor) and [getPredecessor](ITHit.WebDAV.Server.DeltaV.IVersion#getpredecessor) methods of this interface return next and previous version for the item. The [getVersionableItem](ITHit.WebDAV.Server.DeltaV.IVersion#getversionableitem) method returns the hierarchy item (usually file) to which this version belongs.
  
 
 
@@ -141,11 +120,6 @@ Unique item path in the repository relative to storage root.
  *__remarks__*: 
 
 The URL returned by this property is relative to storage root. If your server root is located at [http://example.webdavsystem.com:8080/myserver/](http://example.webdavsystem.com:8080/myserver/) and the item URL is [http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc](http://example.webdavsystem.com:8080/myserver/myfolder/myitem.doc) this property implementation must return myfolder/myitem.doc. To calculate the entire item URL the engine will call [DavRequest.applicationPath](ITHit.WebDAV.Server.Extensibility.DavRequest#applicationpath) property and attach it to url returned by [path](ITHit.WebDAV.Server.DeltaV.IVersion#path) property.
- 
-
-
-
- *__remarks__*: 
 
 Every part of the path (between '/' characters) shall be encoded,
  
@@ -224,14 +198,7 @@ Creates a copy of this item with a new name in the destination folder.
 
  *__remarks__*: 
 
-If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
- 
-
-
-
- *__remarks__*: 
-
-A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
+If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container. A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
  
 
 
@@ -721,14 +688,7 @@ In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#upd
 *   {@link IDeltaVItem.setComment(string)}
 *   {@link IDeltaVItem.setCreatorDisplayName(string)}
 *   {@link IPrincipal.setGroupMembers(IList{IPrincipal})}
-*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
- 
-
-
-
- *__remarks__*: 
-
-The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
+*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
  
 
 

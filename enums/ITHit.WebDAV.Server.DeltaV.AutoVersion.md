@@ -9,21 +9,7 @@ Auto versioning modes supported by item to be used with versioning unaware clien
 
  *__remarks__*: 
 
-This enumeration determines how engine responds to WebDAV client requests that attempt to modify checked-in items content or properties. Each item that support versioning can function in one of the following auto-versioning modes:
- 
-
-
-
- *__remarks__*: 
-
-NoAutoVersioning Mode. In this mode item must be checked-out before modifications. Clients that does not support DeltaV will not be able to modify checked-in items.
- 
-
-
-
- *__remarks__*: 
-
-CheckOutCheckIn Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. Potentially many versions may be created. Workflow for versioning-unaware WebDAV client:
+This enumeration determines how engine responds to WebDAV client requests that attempt to modify checked-in items content or properties. Each item that support versioning can function in one of the following auto-versioning modes: NoAutoVersioning Mode. In this mode item must be checked-out before modifications. Clients that does not support DeltaV will not be able to modify checked-in items. CheckOutCheckIn Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. Potentially many versions may be created. Workflow for versioning-unaware WebDAV client:
  
 
 
@@ -35,53 +21,29 @@ CheckOutCheckIn Mode. In this mode any WebDAV client applications will be able t
 3.  Auto check-out performed.
 4.  Modifications performed.
 5.  Auto check-in performed.
-6.  Unlock request (optional).
- 
-
-
-
- *__remarks__*: 
-
-CheckOutUnlockedCheckIn Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. If WebDAV client locks the item prior to update, the item will be checked in during unlock. This mode reduces the number of versions created by versioning unaware clients. The item is never left checked-out. This mode is recommended if you need to support both Class 1 and Class 2 WebDAV clients. Workflow for versioning-unaware WebDAV client:
-
-1.  Lock request (optional).
-2.  Modification request:
-3.  Auto check-out performed.
-4.  Modifications performed.
-5.  Auto check-in performed if item not locked.
-6.  Unlock request (optional).
-7.  Check-in performed.
-8.  Unlock performed.
- 
-
-
-
- *__remarks__*: 
-
-CheckOut Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. If the item was not locked before the update it will be left in checked-out state after modifications. Workflow for versioning-unaware WebDAV client:
-
-1.  Lock request (optional).
-2.  Modification request:
-3.  Auto check-out performed.
-4.  Modifications performed.
-5.  Unlock request (optional).
-6.  Check-in performed.
-7.  Unlock performed.
- 
-
-
-
- *__remarks__*: 
-
-LockedCheckOut Mode. Only WebDAV client applications that lock item before the update will be able to modify checked-in item. This mode minimizes amount of versions created by versioning unaware clients. Class 1 WebDAV applications will not be able to modify checked-in items. Workflow for versioning-unaware WebDAV client:
-
-1.  Lock request (required).
-2.  Modification request:
-3.  Auto check-out performed.
-4.  Modifications performed.
-5.  Unlock request (required).
-6.  Check-in performed.
-7.  Unlock performed.
+6.  Unlock request (optional). CheckOutUnlockedCheckIn Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. If WebDAV client locks the item prior to update, the item will be checked in during unlock. This mode reduces the number of versions created by versioning unaware clients. The item is never left checked-out. This mode is recommended if you need to support both Class 1 and Class 2 WebDAV clients. Workflow for versioning-unaware WebDAV client:
+7.  Lock request (optional).
+8.  Modification request:
+9.  Auto check-out performed.
+10.  Modifications performed.
+11.  Auto check-in performed if item not locked.
+12.  Unlock request (optional).
+13.  Check-in performed.
+14.  Unlock performed. CheckOut Mode. In this mode any WebDAV client applications will be able to modify checked-in items on server. If the item was not locked before the update it will be left in checked-out state after modifications. Workflow for versioning-unaware WebDAV client:
+15.  Lock request (optional).
+16.  Modification request:
+17.  Auto check-out performed.
+18.  Modifications performed.
+19.  Unlock request (optional).
+20.  Check-in performed.
+21.  Unlock performed. LockedCheckOut Mode. Only WebDAV client applications that lock item before the update will be able to modify checked-in item. This mode minimizes amount of versions created by versioning unaware clients. Class 1 WebDAV applications will not be able to modify checked-in items. Workflow for versioning-unaware WebDAV client:
+22.  Lock request (required).
+23.  Modification request:
+24.  Auto check-out performed.
+25.  Modifications performed.
+26.  Unlock request (required).
+27.  Check-in performed.
+28.  Unlock performed.
  
 
 
@@ -177,14 +139,7 @@ If client tries to modify locked checked-in item, engine will automatically call
 
  *__remarks__*: 
 
-[IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) will be called before the [ILock.unlock](ITHit.WebDAV.Server.Class2.ILock#unlock). If lock expires you must check-in item manually.
- 
-
-
-
- *__remarks__*: 
-
-If item is not locked - update request will fail.
+[IVersionableItem.checkIn](ITHit.WebDAV.Server.DeltaV.IVersionableItem#checkin) will be called before the [ILock.unlock](ITHit.WebDAV.Server.Class2.ILock#unlock). If lock expires you must check-in item manually. If item is not locked - update request will fail.
  
 
 
