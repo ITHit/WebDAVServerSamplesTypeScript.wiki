@@ -2,16 +2,12 @@
 
 # Interface: IPropertyHandler
 
-
 Provides point of extension to PROPFIND, PROPPATCH requests.
-
-
 
  *__remarks__*: 
 
 If you need to implement your own live property, implement this interface and register it with [DavEngine.registerPropertyHandler](ITHit.WebDAV.Server.DavEngine#registerpropertyhandler) method. Engine will call this handler when it needs to read/write the property.
  
-
 
 ## Hierarchy
 
@@ -42,9 +38,7 @@ If you need to implement your own live property, implement this interface and re
 
 *Defined in Extensibility/IPropertyHandler.ts:24*
 
-
 Gets a value indicating whether the property shall be included in 'allprop' response.
-
 
 ___
 <a id="isreadonly"></a>
@@ -55,9 +49,7 @@ ___
 
 *Defined in Extensibility/IPropertyHandler.ts:19*
 
-
 Gets a value indicating whether the property is readonly and cannot be updated.
-
 
 ___
 
@@ -71,9 +63,7 @@ ___
 
 *Defined in Extensibility/IPropertyHandler.ts:47*
 
-
 Determines whether this property can be set/retrieved form an item.
-
 
 **Parameters:**
 
@@ -93,9 +83,7 @@ ___
 
 *Defined in Extensibility/IPropertyHandler.ts:40*
 
-
 Updates value of property.
-
 
 **Parameters:**
 
@@ -116,17 +104,12 @@ ___
 
 *Defined in Extensibility/IPropertyHandler.ts:32*
 
-
 Writes property value to xml writer.
-
-
 
  *__remarks__*: 
 
 Property writer shall retrieve and validate all values first and only then write anything to writer. Otherwise exception may be thrown while retrieving properties and output XML will be broken.
  
-
-
 
 **Parameters:**
 

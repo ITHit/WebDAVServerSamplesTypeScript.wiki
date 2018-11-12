@@ -2,12 +2,9 @@
 
 # Interface: IResumableUpload
 
-
 Implemented by a file that supports updating parts of its content.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -40,7 +37,6 @@ To provide information about what segment of a file is being uploaded, the clien
 Internet Explorer 9 and earlier limitations is unable to randomly read file content and upload content using PUT verb. To overcome this limitation the Engine can process files uploaded using POST verb. Internet Explorer 9 and earlier still can display upload progress submitting upload-progress REPORT request (see [IUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress) interface description for more info).
  
 
-
 ## Hierarchy
 
  [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
@@ -71,12 +67,9 @@ Internet Explorer 9 and earlier limitations is unable to randomly read file cont
 
 *Defined in ResumableUpload/IResumableUpload.ts:39*
 
-
 Amount of bytes successfully saved to your storage.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -87,8 +80,6 @@ Client will use value returned by this property to restore broken upload. This v
 Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress) .
  
 
-
-
 ___
 <a id="lastchunksaved"></a>
 
@@ -98,20 +89,15 @@ ___
 
 *Defined in ResumableUpload/IResumableUpload.ts:29*
 
-
 The date and time when the last chunk of file was saved in your storage.
 
 ###
-
-
 
  *__remarks__*: 
 
   
 Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress) .
  
-
-
 
 ___
 <a id="totalcontentlength"></a>
@@ -122,12 +108,9 @@ ___
 
 *Defined in ResumableUpload/IResumableUpload.ts:51*
 
-
 Total file size that is being uploaded.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -136,12 +119,9 @@ Total file size that is being uploaded.
 This value is passed to [IContent.write](ITHit.WebDAV.Server.IContent#write) method. Usually AJAX/HTML based clients will use value returned by this property to display upload progress. Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress)
  
 
-
  
  *__returns__*: Total file size in bytes.
  
-
-
 
 ___
 
@@ -155,12 +135,9 @@ ___
 
 *Defined in ResumableUpload/IResumableUpload.ts:71*
 
-
 In this method implementation you can delete partially uploaded file.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -171,27 +148,21 @@ Often during long-continued upload you will keep the old file content to be retu
 If the item was automatically checked-out by the Engine when upload started it will be automatically checked-in by the Engine after this call.
  
 
-
  
  *__throws__*: \[LockedException\]{@link ITHit.WebDAV.Server.Class2.lockedException} This folder was locked. Client did not provide the lock token.
  
-
 
  
  *__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.needPrivilegesException} The user doesn't have enough privileges.
  
 
-
  
  *__throws__*: \[InsufficientStorageException\]{@link ITHit.WebDAV.Server.Quota.insufficientStorageException} Quota limit is reached.
  
 
-
  
  *__throws__*: \[DavException\]{@link ITHit.WebDAV.Server.davException} In other cases.
  
-
-
 
 **Returns:** `Promise`<`void`>
 

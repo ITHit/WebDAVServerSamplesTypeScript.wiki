@@ -2,30 +2,22 @@
 
 # Interface: ILock
 
-
 Defines the properties and methods that WebDAV Class 2 compliant server hierarchy items must implement.
-
-
 
  *__remarks__*: 
 
 This interface provides the means for locking the hierarchy item, updating lock timeout and accessing the list of applied locks. To create WebDAV Class 2 compliant server you must implement this interface on your file and folder items.
  
 
-
-
  *__remarks__*: 
 
 When this interface is implemented on an item the server reports Class 2 compliance, returning DAV: 1, 2, 3 header in response to the OPTIONS request. Note that while most WebDAV clients never lock folder items, you must still add this interface on folders, as soon as WebDAV clients submit OPTIONS request against folder items when discovering server compliance.
  
 
-
-
  *__remarks__*: 
 
 When a WebDAV client requires to protect an item from concurrent updates, it locks the item (usually file), submitting lock request to server. The server generates the new lock-token, marks the item as locked and returns the new lock-token to the client. The WebDAV client application keeps the lock-token and when it requires to perform any updates, it supplies the lock-token with the request. When the server receives the update request, it verifies that the lock token belongs to the item that is being updated and performs modifications.
  
-
 
 ## Hierarchy
 
@@ -52,27 +44,20 @@ When a WebDAV client requires to protect an item from concurrent updates, it loc
 
 *Defined in Class2/ILock.ts:28*
 
-
 Gets the {@link IEnumerable} with all locks for this item.
-
 
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
 
-
  
  *__exception__*: DavException In other cases.
  
-
-
 
  *__remarks__*: 
 
 This property must return all locks for the item including deep locks on any of the parent folders.
  
-
-
 
 **Returns:** `Promise`<[LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)[]>
 
@@ -85,35 +70,27 @@ ___
 
 *Defined in Class2/ILock.ts:55*
 
-
 Locks this item.
-
 
  
  *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
  
 
-
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
-
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
-
  
  *__exception__*: MultistatusException Errors has occured during processing of the subtree.
  
 
-
  
  *__exception__*: DavException In other cases.
  
-
-
 
  *__remarks__*: 
 
@@ -124,8 +101,6 @@ This method is called when item is being locked by WebDAV client. In your implem
 3.  Associate the lock with the item in the repository.
 4.  Return the lock-token to the Engine. Optionally in in this method you can modify the lock timeout requested by client. For example instead of infinity lock you can set lock for some limited time. You must return both lock-token and lock timeout via [LockResult](ITHit.WebDAV.Server.Class2.LockResult) return value, the engine than sends the lock-token and timeout values back to WebDAV client.
  
-
-
 
 **Parameters:**
 
@@ -148,42 +123,32 @@ ___
 
 *Defined in Class2/ILock.ts:73*
 
-
 Updates lock timeout information on this item.
-
 
  
  *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
  
 
-
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
-
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
-
  
  *__exception__*: MultistatusException Errors has occurred during processing of the subtree.
  
-
 
  
  *__exception__*: DavException In other cases.
  
 
-
-
  *__remarks__*: 
 
 This method is called when WebDAV client wants to modify (usually prolong) timeout for the previously set lock. In this method implementation you can update the lock timeout. Note that you can ignore the requested timout and set timeout that is different from the one requested by client.
  
-
-
 
 **Parameters:**
 
@@ -204,42 +169,32 @@ ___
 
 *Defined in Class2/ILock.ts:86*
 
-
 Removes lock with the specified token from this item.
-
 
  
  *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
  
 
-
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
-
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
-
  
  *__exception__*: MultistatusException Errors has occured during processing of the subtree.
  
-
 
  
  *__exception__*: DavException In other cases.
  
 
-
-
  *__remarks__*: 
 
 If this lock included more than one hierarchy item, the lock is removed from all items included in the lock.
  
-
-
 
 **Parameters:**
 
