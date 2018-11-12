@@ -3,7 +3,7 @@
 # Class: RefreshLockResult
 
 
-Result of @see ILockAsync.RefreshLockAsync operation.
+Result of @see ILock.refreshLock operation.
 
 ## Hierarchy
 

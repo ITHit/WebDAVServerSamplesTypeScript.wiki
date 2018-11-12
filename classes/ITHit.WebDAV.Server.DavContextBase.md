@@ -9,21 +9,21 @@ Serves as the abstract base class for WebDAV context.
 
  *__remarks__*: 
 
-Context holds request, response and provides item factory method {@link DavContextBase.getHierarchyItemAsync} .
+Context holds request, response and provides item factory method [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) .
  
 
 
 
  *__remarks__*: 
 
-When you inherit from WebDAV Context class, you must override {@link DavContextBase.getHierarchyItemAsync} method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
+When you inherit from WebDAV Context class, you must override [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
  
 
 
 
  *__remarks__*: 
 
-In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to {@link DavEngine.runAsync}
+In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run)
  
 
 
@@ -121,7 +121,7 @@ Exception which occurred during request execution.
 
  *__remarks__*: 
 
-This can be either exception raised by your implementation or exception raised be engine internally. In your {@link DavContextBase.beforeResponseAsync} implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
+This can be either exception raised by your implementation or exception raised be engine internally. In your [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
  
 
 
@@ -215,7 +215,7 @@ This method can be overriden to either commit or rollback transaction.
 
  *__remarks__*: 
 
-In your implementation of [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) you need to call {@link DavContextBase.ensureBeforeResponseWasCalledAsync} instead of this method to avoid double execution.
+In your implementation of [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) you need to call [DavContextBase.ensureBeforeResponseWasCalled](ITHit.WebDAV.Server.DavContextBase#ensurebeforeresponsewascalled) instead of this method to avoid double execution.
  
 
 
@@ -232,7 +232,7 @@ ___
 *Defined in DavContextBase.ts:77*
 
 
-Calls {@link DavContextBase.beforeResponseAsync} only first time this method is invoked.
+Calls [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) only first time this method is invoked.
 
 
 **Returns:** `void`

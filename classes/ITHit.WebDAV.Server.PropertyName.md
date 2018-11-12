@@ -135,7 +135,7 @@ ___
 *Defined in PropertyName.ts:28*
 
 
-Refers to {@link IAclHierarchyItemAsync.GetAclAsync} {@link IAclHierarchyItemAsync.setAclAsync} .
+Refers to {@link IAclHierarchyItem.GetAcl} {@link IAclHierarchyItem.setAcl} .
 
 
 ___
@@ -148,7 +148,7 @@ ___
 *Defined in PropertyName.ts:33*
 
 
-Refers to {@link IAclHierarchyItemAsync.getAclRestrictionsAsync} .
+Refers to {@link IAclHierarchyItem.getAclRestrictions} .
 
 
 ___
@@ -174,7 +174,7 @@ ___
 *Defined in PropertyName.ts:172*
 
 
-Refers to {@link IVersionableItemAsync.getAutoVersionAsync}
+Refers to [IVersionableItem.getAutoVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#getautoversion)
 
 
 ___
@@ -187,7 +187,7 @@ ___
 *Defined in PropertyName.ts:48*
 
 
-Refers to {@link IDeltaVItemAsync.getCommentAsync} .
+Refers to [IDeltaVItem.getComment](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#getcomment) .
 
 
 ___
@@ -213,7 +213,7 @@ ___
 *Defined in PropertyName.ts:58*
 
 
-Refers to {@link IDeltaVItemAsync.getCreatorDisplayNameAsync} .
+Refers to [IDeltaVItem.getCreatorDisplayName](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#getcreatordisplayname) .
 
 
 ___
@@ -226,7 +226,7 @@ ___
 *Defined in PropertyName.ts:205*
 
 
-Refers to {@link IAclHierarchyItemAsync.getCurrentUserPrincipalAsync} .
+Refers to {@link IAclHierarchyItem.getCurrentUserPrincipal} .
 
 
 ___
@@ -239,7 +239,7 @@ ___
 *Defined in PropertyName.ts:63*
 
 
-Refers to {@link IAclHierarchyItemAsync.getCurrentUserPrivilegeSetAsync} .
+Refers to {@link IAclHierarchyItem.getCurrentUserPrivilegeSet} .
 
 
 ___
@@ -339,7 +339,7 @@ ___
 *Defined in PropertyName.ts:93*
 
 
-Refers to {@link IAclHierarchyItemAsync.getGroupAsync} .
+Refers to {@link IAclHierarchyItem.getGroup} .
 
 
 ___
@@ -352,7 +352,7 @@ ___
 *Defined in PropertyName.ts:103*
 
 
-Refers to {@link IPrincipalAsync.getGroupMembershipAsync} .
+Refers to {@link IPrincipal.getGroupMembership} .
 
 
 ___
@@ -365,7 +365,7 @@ ___
 *Defined in PropertyName.ts:98*
 
 
-Refers to {@link IPrincipalAsync.getGroupMembersAsync} .
+Refers to {@link IPrincipal.getGroupMembers} .
 
 
 ___
@@ -378,7 +378,7 @@ ___
 *Defined in PropertyName.ts:108*
 
 
-Refers to {@link IAclHierarchyItemAsync.getInheritedAclSetAsync} .
+Refers to {@link IAclHierarchyItem.getInheritedAclSet} .
 
 
 ___
@@ -391,7 +391,7 @@ ___
 *Defined in PropertyName.ts:113*
 
 
-Refers to {@link ILockAsync.getActiveLocksAsync} .
+Refers to [ILock.getActiveLocks](ITHit.WebDAV.Server.Class2.ILock#getactivelocks) .
 
 
 ___
@@ -404,7 +404,7 @@ ___
 *Defined in PropertyName.ts:118*
 
 
-Refers to {@link IAclHierarchyItemAsync.getOwnerAsync} .
+Refers to {@link IAclHierarchyItem.getOwner} .
 
 
 ___
@@ -417,7 +417,7 @@ ___
 *Defined in PropertyName.ts:123*
 
 
-Refers to {@link IAclHierarchyItemAsync.getPrincipalCollectionSetAsync} .
+Refers to {@link IAclHierarchyItem.getPrincipalCollectionSet} .
 
 
 ___
@@ -443,7 +443,7 @@ ___
 *Defined in PropertyName.ts:215*
 
 
-Refers to {@link IQuotaAsync.getAvailableBytesAsync()} .
+Refers to {@link IQuota.getAvailableBytes()} .
 
 
 ___
@@ -456,7 +456,7 @@ ___
 *Defined in PropertyName.ts:210*
 
 
-Refers to {@link IQuotaAsync.getUsedBytesAsync()} .
+Refers to {@link IQuota.getUsedBytes()} .
 
 
 ___
@@ -487,7 +487,7 @@ ___
 *Defined in PropertyName.ts:133*
 
 
-Refers to {@link IAclHierarchyItemAsync.getSupportedPrivilegeSetAsync} .
+Refers to {@link IAclHierarchyItem.getSupportedPrivilegeSet} .
 
 
 ___
@@ -500,7 +500,7 @@ ___
 *Defined in PropertyName.ts:200*
 
 
-Refers to {@link IAclHierarchyItemAsync.getSupportedPrivilegeSetAsync}
+Refers to {@link IAclHierarchyItem.getSupportedPrivilegeSet}
 
 
 ___
@@ -513,7 +513,7 @@ ___
 *Defined in PropertyName.ts:195*
 
 
-Refers to {@link IVersionableItemAsync.versionHistory}
+Refers to [IVersionableItem.versionHistory](ITHit.WebDAV.Server.DeltaV.IVersionableItem#versionhistory)
 
 
 ___
