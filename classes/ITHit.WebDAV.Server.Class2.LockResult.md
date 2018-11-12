@@ -3,7 +3,7 @@
 # Class: LockResult
 
 
-Result of \[\[ILock:lock\]\] operation.
+Result of {@link ILock:lock} operation.
 
 ## Hierarchy
 

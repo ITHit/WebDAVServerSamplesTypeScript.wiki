@@ -202,7 +202,7 @@ Determines whether two errors for different properties for the same item can be 
 
  *__remarks__*: 
 
-This method shall return true if both exceptions would produce the same output in @see Render method not taking into account property name.
+This method shall return true if both exceptions would produce the same output in [](ITHit.WebDAV.Server.MultistatusException#render)method not taking into account property name.
  
 
 
