@@ -9,7 +9,13 @@ Represents single item version.
 
  *__remarks__*: 
 
-Defines the properties and methods that item version must implement. In addition to methods and properties provided by [IDeltaVItem](ITHit.WebDAV.Server.DeltaV.IDeltaVItem) this interface also provides methods for getting version name, next version and previous version. Usually you will implement IVersion interface for your file version objects together with [IFile](ITHit.WebDAV.Server.Class1.IFile) interface. While @b IFile interface is optional for file versions it may be useful if your DeltaV client application will request content of the file version. In this case [IContent.read](ITHit.WebDAV.Server.IContent#read), [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) and [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) members of the [IFile](ITHit.WebDAV.Server.Class1.IFile) interface will be requested by the engine. Copying, moving, updating properties and content is not allowed for a version, your [IHierarchyItem.copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto), [IHierarchyItem.moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto), [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) and [IContent.write](ITHit.WebDAV.Server.IContent#write) implementations must throw [DavException](ITHit.WebDAV.Server.DavException) with status [DavStatus.NOT\_ALLOWED](ITHit.WebDAV.Server.DavStatus#not_allowed). Generally from your [versionName](ITHit.WebDAV.Server.DeltaV.IVersion#versionname) implementation you can return any string suitable for displaying to user as a version or the hierarchy item. This string must be unique among versions for this hierarchy item. Usually you will return “1”, “2”, etc or “3.1”, “3.4”, etc. [getSuccessor](ITHit.WebDAV.Server.DeltaV.IVersion#getsuccessor) and [getPredecessor](ITHit.WebDAV.Server.DeltaV.IVersion#getpredecessor) methods of this interface return next and previous version for the item. The [getVersionableItem](ITHit.WebDAV.Server.DeltaV.IVersion#getversionableitem) method returns the hierarchy item (usually file) to which this version belongs.
+Defines the properties and methods that item version must implement. In addition to methods and properties provided by [IDeltaVItem](ITHit.WebDAV.Server.DeltaV.IDeltaVItem) this interface also provides methods for getting version name, next version and previous version.
+
+Usually you will implement IVersion interface for your file version objects together with [IFile](ITHit.WebDAV.Server.Class1.IFile) interface. While @b IFile interface is optional for file versions it may be useful if your DeltaV client application will request content of the file version. In this case [IContent.read](ITHit.WebDAV.Server.IContent#read), [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) and [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) members of the [IFile](ITHit.WebDAV.Server.Class1.IFile) interface will be requested by the engine. Copying, moving, updating properties and content is not allowed for a version, your [IHierarchyItem.copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto), [IHierarchyItem.moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto), [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) and [IContent.write](ITHit.WebDAV.Server.IContent#write) implementations must throw [DavException](ITHit.WebDAV.Server.DavException) with status [DavStatus.NOT\_ALLOWED](ITHit.WebDAV.Server.DavStatus#not_allowed).
+
+Generally from your [versionName](ITHit.WebDAV.Server.DeltaV.IVersion#versionname) implementation you can return any string suitable for displaying to user as a version or the hierarchy item. This string must be unique among versions for this hierarchy item. Usually you will return “1”, “2”, etc or “3.1”, “3.4”, etc.
+
+[getSuccessor](ITHit.WebDAV.Server.DeltaV.IVersion#getsuccessor) and [getPredecessor](ITHit.WebDAV.Server.DeltaV.IVersion#getpredecessor) methods of this interface return next and previous version for the item. The [getVersionableItem](ITHit.WebDAV.Server.DeltaV.IVersion#getversionableitem) method returns the hierarchy item (usually file) to which this version belongs.
  
 
 
@@ -133,7 +139,7 @@ ___
 
 **● versionName**: *`string`*
 
-*Defined in DeltaV/IVersion.ts:33*
+*Defined in DeltaV/IVersion.ts:36*
 
 
 Name of the version.
@@ -164,7 +170,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto)*
 
-*Defined in IHierarchyItem.ts:76*
+*Defined in IHierarchyItem.ts:77*
 
 
 Creates a copy of this item with a new name in the destination folder.
@@ -198,7 +204,9 @@ Creates a copy of this item with a new name in the destination folder.
 
  *__remarks__*: 
 
-If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container. A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
+If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
+
+A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
  
 
 
@@ -210,7 +218,7 @@ If error occurred while copying file located in a subtree, the server should try
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string, DavException)} . |
 
 **Returns:** `void`
 
@@ -223,7 +231,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[delete](ITHit.WebDAV.Server.IHierarchyItem#delete)*
 
-*Defined in IHierarchyItem.ts:112*
+*Defined in IHierarchyItem.ts:113*
 
 
 Deletes this item.
@@ -259,7 +267,7 @@ Deletes this item.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,DavException)} . |
 
 **Returns:** `Promise`<`void`>
 
@@ -342,7 +350,7 @@ ___
 
 ▸ **getPredecessor**(): `Promise`<[IVersion](ITHit.WebDAV.Server.DeltaV.IVersion)>
 
-*Defined in DeltaV/IVersion.ts:51*
+*Defined in DeltaV/IVersion.ts:54*
 
 
 Previous version or null if no previous version exists.
@@ -372,7 +380,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getProperties](ITHit.WebDAV.Server.IHierarchyItem#getproperties)*
 
-*Defined in IHierarchyItem.ts:123*
+*Defined in IHierarchyItem.ts:124*
 
 
 Gets values of all properties or selected properties for this item. If a property does not exist for this hierarchy item then the property value shall not be returned.
@@ -408,7 +416,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getPropertyNames](ITHit.WebDAV.Server.IHierarchyItem#getpropertynames)*
 
-*Defined in IHierarchyItem.ts:131*
+*Defined in IHierarchyItem.ts:132*
 
 
 Gets names of all properties for this item.
@@ -432,7 +440,7 @@ ___
 
 ▸ **getSuccessor**(): `Promise`<[IVersion](ITHit.WebDAV.Server.DeltaV.IVersion)>
 
-*Defined in DeltaV/IVersion.ts:42*
+*Defined in DeltaV/IVersion.ts:45*
 
 
 Next version or null if no next version exists.
@@ -460,7 +468,7 @@ ___
 
 ▸ **getVersionableItem**(): `Promise`<[IVersionableItem](ITHit.WebDAV.Server.DeltaV.IVersionableItem)>
 
-*Defined in DeltaV/IVersion.ts:57*
+*Defined in DeltaV/IVersion.ts:60*
 
 
 Hierarchy item for this version.
@@ -483,7 +491,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto)*
 
-*Defined in IHierarchyItem.ts:96*
+*Defined in IHierarchyItem.ts:97*
 
 
 Moves this item to the destination folder under a new name.
@@ -528,7 +536,7 @@ If the item is locked the server must not move any locks with the item. However,
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,DavException)} . |
 
 **Returns:** `void`
 
@@ -643,7 +651,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)*
 
-*Defined in IHierarchyItem.ts:171*
+*Defined in IHierarchyItem.ts:173*
 
 
 Adds, modifies and removes properties for this item.
@@ -682,13 +690,15 @@ Adds, modifies and removes properties for this item.
 
 In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*   {@link IAclHierarchyItem.setOwner}
-*   {@link IAclHierarchyItem.setGroup}
-*   [IVersionableItem.setAutoVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#setautoversion)
-*   [IDeltaVItem.setComment](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcomment)
-*   [IDeltaVItem.setCreatorDisplayName](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcreatordisplayname)
-*   {@link IPrincipal.setGroupMembers}
-*   [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
+*   {@link IAclHierarchyItem.setOwner(IPrincipal)}
+*   {@link IAclHierarchyItem.setGroup(IPrincipal)}
+*   {@link IVersionableItem.setAutoVersion(AutoVersion)}
+*   {@link IDeltaVItem.setComment(string)}
+*   {@link IDeltaVItem.setCreatorDisplayName(string)}
+*   {@link IPrincipal.setGroupMembers(IList{IPrincipal})}
+*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
+
+The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
  
 
 
@@ -699,7 +709,7 @@ In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#upd
 | ------ | ------ | ------ |
 | setProps | [PropertyValue](ITHit.WebDAV.Server.PropertyValue)[] |  List of properties to be set. |
 | delProps | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `void`
 

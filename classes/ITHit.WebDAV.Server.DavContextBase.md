@@ -9,7 +9,13 @@ Serves as the abstract base class for WebDAV context.
 
  *__remarks__*: 
 
-Context holds request, response and provides item factory method [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) . When you inherit from WebDAV Context class, you must override [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine. In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) You can implement your own request and response classes to run the Engine in virtually any hosting environment.
+Context holds request, response and provides item factory method [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) .
+
+When you inherit from WebDAV Context class, you must override [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
+
+In each HTTP request you will create separate instance of your class derived from WebDAV Context with one of its overloaded constructors and pass it to [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run)
+
+You can implement your own request and response classes to run the Engine in virtually any hosting environment.
  
 
 
@@ -53,7 +59,7 @@ Context holds request, response and provides item factory method [DavContextBase
 
 ⊕ **new DavContextBase**(request: *[DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)*, response: *[DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)*): [DavContextBase](ITHit.WebDAV.Server.DavContextBase)
 
-*Defined in DavContextBase.ts:51*
+*Defined in DavContextBase.ts:55*
 
 
 Initializes a new instance of the WebDAV context. Initializes [DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest) and [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse) properties.
@@ -78,7 +84,7 @@ ___
 
 **● engine**: *[DavEngine](ITHit.WebDAV.Server.DavEngine)*
 
-*Defined in DavContextBase.ts:50*
+*Defined in DavContextBase.ts:54*
 
 
 Instance of DavEngine which is currently executing the request.
@@ -91,7 +97,7 @@ ___
 
 **● exception**: *`Error`*
 
-*Defined in DavContextBase.ts:29*
+*Defined in DavContextBase.ts:33*
 
 
 Exception which occurred during request execution.
@@ -100,7 +106,9 @@ Exception which occurred during request execution.
 
  *__remarks__*: 
 
-This can be either exception raised by your implementation or exception raised be engine internally. In your [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) implementation you will use it to see if processing was successful or not and to commit or rollback a transaction. This exception will be sent to client.
+This can be either exception raised by your implementation or exception raised be engine internally. In your [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) implementation you will use it to see if processing was successful or not and to commit or rollback a transaction.
+
+This exception will be sent to client.
  
 
 
@@ -112,7 +120,7 @@ ___
 
 **● request**: *[DavRequest](ITHit.WebDAV.Server.Extensibility.DavRequest)*
 
-*Defined in DavContextBase.ts:37*
+*Defined in DavContextBase.ts:41*
 
 
 Object representing current request.
@@ -133,7 +141,7 @@ ___
 
 **● response**: *[DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)*
 
-*Defined in DavContextBase.ts:45*
+*Defined in DavContextBase.ts:49*
 
 
 Object representing current response.
@@ -157,7 +165,7 @@ ___
 
 ▸ **beforeResponse**(): `void`
 
-*Defined in DavContextBase.ts:72*
+*Defined in DavContextBase.ts:79*
 
 
 This method is called right before engine starts writing response.
@@ -166,7 +174,13 @@ This method is called right before engine starts writing response.
 
  *__remarks__*: 
 
-Specifically this method is called when the request is parsed, engine has called all methods which shall change state of an item and is ready to start writing response. However methods of interfaces which read data may also be called after this method. This method can be overriden to either commit or rollback transaction. In your implementation of [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) you need to call [DavContextBase.ensureBeforeResponseWasCalled](ITHit.WebDAV.Server.DavContextBase#ensurebeforeresponsewascalled) instead of this method to avoid double execution.
+Specifically this method is called when the request is parsed, engine has called all methods which shall change state of an item and is ready to start writing response.
+
+However methods of interfaces which read data may also be called after this method.
+
+This method can be overriden to either commit or rollback transaction.
+
+In your implementation of [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler) you need to call [DavContextBase.ensureBeforeResponseWasCalled](ITHit.WebDAV.Server.DavContextBase#ensurebeforeresponsewascalled) instead of this method to avoid double execution.
  
 
 
@@ -180,7 +194,7 @@ ___
 
 ▸ **ensureBeforeResponseWasCalled**(): `void`
 
-*Defined in DavContextBase.ts:77*
+*Defined in DavContextBase.ts:84*
 
 
 Calls [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) only first time this method is invoked.
@@ -195,7 +209,7 @@ ___
 
 ▸ **getHierarchyItem**(path: *`string`*): `Promise`<`any`>
 
-*Defined in DavContextBase.ts:105*
+*Defined in DavContextBase.ts:112*
 
 
 Implementation of this abstract method is used by WebDAV engine to find hierarchy item objects by path.
@@ -225,7 +239,7 @@ ___
 
 ▸ **localizeSatus**(status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*): [DavStatus](ITHit.WebDAV.Server.DavStatus)
 
-*Defined in DavContextBase.ts:91*
+*Defined in DavContextBase.ts:98*
 
 
 May be overriden to localize HTTP status message.
@@ -247,7 +261,7 @@ ___
 
 ▸ **setStatus**(status: *[DavStatus](ITHit.WebDAV.Server.DavStatus)*): `void`
 
-*Defined in DavContextBase.ts:107*
+*Defined in DavContextBase.ts:114*
 
 **Parameters:**
 

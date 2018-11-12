@@ -9,7 +9,11 @@ Defines the properties and methods that WebDAV Class 2 compliant server hierarch
 
  *__remarks__*: 
 
-This interface provides the means for locking the hierarchy item, updating lock timeout and accessing the list of applied locks. To create WebDAV Class 2 compliant server you must implement this interface on your file and folder items. When this interface is implemented on an item the server reports Class 2 compliance, returning DAV: 1, 2, 3 header in response to the OPTIONS request. Note that while most WebDAV clients never lock folder items, you must still add this interface on folders, as soon as WebDAV clients submit OPTIONS request against folder items when discovering server compliance. When a WebDAV client requires to protect an item from concurrent updates, it locks the item (usually file), submitting lock request to server. The server generates the new lock-token, marks the item as locked and returns the new lock-token to the client. The WebDAV client application keeps the lock-token and when it requires to perform any updates, it supplies the lock-token with the request. When the server receives the update request, it verifies that the lock token belongs to the item that is being updated and performs modifications.
+This interface provides the means for locking the hierarchy item, updating lock timeout and accessing the list of applied locks. To create WebDAV Class 2 compliant server you must implement this interface on your file and folder items.
+
+When this interface is implemented on an item the server reports Class 2 compliance, returning DAV: 1, 2, 3 header in response to the OPTIONS request. Note that while most WebDAV clients never lock folder items, you must still add this interface on folders, as soon as WebDAV clients submit OPTIONS request against folder items when discovering server compliance.
+
+When a WebDAV client requires to protect an item from concurrent updates, it locks the item (usually file), submitting lock request to server. The server generates the new lock-token, marks the item as locked and returns the new lock-token to the client. The WebDAV client application keeps the lock-token and when it requires to perform any updates, it supplies the lock-token with the request. When the server receives the update request, it verifies that the lock token belongs to the item that is being updated and performs modifications.
  
 
 
@@ -36,7 +40,7 @@ This interface provides the means for locking the hierarchy item, updating lock 
 
 ▸ **getActiveLocks**(): `Promise`<[LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)[]>
 
-*Defined in Class2/ILock.ts:28*
+*Defined in Class2/ILock.ts:30*
 
 
 Gets the {@link IEnumerable} with all locks for this item.
@@ -69,7 +73,7 @@ ___
 
 ▸ **lock**(level: * [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) &#124; `null`*, isDeep: * `boolean` &#124; `null`*, requestedTimeOut: * `number` &#124; `null`*, owner: * `string` &#124; `null`*): `Promise`<[LockResult](ITHit.WebDAV.Server.Class2.LockResult)>
 
-*Defined in Class2/ILock.ts:55*
+*Defined in Class2/ILock.ts:57*
 
 
 Locks this item.
@@ -132,7 +136,7 @@ ___
 
 ▸ **refreshLock**(token: *`string`*, requestedTimeOut: * `number` &#124; `null`*): `Promise`<[RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)>
 
-*Defined in Class2/ILock.ts:73*
+*Defined in Class2/ILock.ts:75*
 
 
 Updates lock timeout information on this item.
@@ -188,7 +192,7 @@ ___
 
 ▸ **unlock**(lockToken: *`string`*): `Promise`<`void`>
 
-*Defined in Class2/ILock.ts:86*
+*Defined in Class2/ILock.ts:88*
 
 
 Removes lock with the specified token from this item.
