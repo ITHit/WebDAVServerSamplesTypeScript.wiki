@@ -2,7 +2,7 @@
 
 # Class: LockResult
 
-Result of @see ILock.lock operation.
+Result of @link ILock.lock operation.
 
 ## Hierarchy
 
