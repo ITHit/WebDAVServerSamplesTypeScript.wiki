@@ -9,7 +9,7 @@ Represents one item (file, folder) in the WebDAV repository.
 
  *__remarks__*: 
 
-Defines the properties and methods common to all WebDAV folders and files. [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created) and [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified) properties must return Universal Coordinated Time (UTC). {@link IHierarchyItem.getProperties(IList, bool)} and {@link IHierarchyItem.updateProperties(IList,IList, MultistatusException)} are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See {@link IHierarchyItem.copyTo(IItemCollection, string, bool, MultistatusException)}, {@link IHierarchyItem.moveTo(IItemCollection, string, MultistatusException)} and {@link IHierarchyItem.delete(MultistatusException)} methods. Your file items must implement [IFile](ITHit.WebDAV.Server.Class1.IFile) interface, folder items - [IFolder](ITHit.WebDAV.Server.Class1.IFolder) interface.
+Defines the properties and methods common to all WebDAV folders and files. [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created) and [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified) properties must return Universal Coordinated Time (UTC). [IHierarchyItem.getProperties](ITHit.WebDAV.Server.IHierarchyItem#getproperties) and [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) are called when WebDAV client is reading, adding, updating or deleting properties. This interface also provides methods for managing hierarchy: moving, copying and deleting WebDAV items. See [IHierarchyItem.copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto), [IHierarchyItem.moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto) and [IHierarchyItem.delete](ITHit.WebDAV.Server.IHierarchyItem#delete) methods. Your file items must implement [IFile](ITHit.WebDAV.Server.Class1.IFile) interface, folder items - [IFolder](ITHit.WebDAV.Server.Class1.IFolder) interface.
  
 
 
@@ -172,7 +172,7 @@ If error occurred while copying file located in a subtree, the server should try
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string, DavException)} . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `void`
 
@@ -219,7 +219,7 @@ Deletes this item.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,DavException)} . |
+| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `Promise`<`void`>
 
@@ -333,7 +333,7 @@ If the item is locked the server must not move any locks with the item. However,
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,DavException)} . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `void`
 
@@ -383,13 +383,13 @@ Adds, modifies and removes properties for this item.
 
 In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*   {@link IAclHierarchyItem.setOwner(IPrincipal)}
-*   {@link IAclHierarchyItem.setGroup(IPrincipal)}
-*   {@link IVersionableItem.setAutoVersion(AutoVersion)}
-*   {@link IDeltaVItem.setComment(string)}
-*   {@link IDeltaVItem.setCreatorDisplayName(string)}
-*   {@link IPrincipal.setGroupMembers(IList{IPrincipal})}
-*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
+*   {@link IAclHierarchyItem.setOwner}
+*   {@link IAclHierarchyItem.setGroup}
+*   [IVersionableItem.setAutoVersion](ITHit.WebDAV.Server.DeltaV.IVersionableItem#setautoversion)
+*   [IDeltaVItem.setComment](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcomment)
+*   [IDeltaVItem.setCreatorDisplayName](ITHit.WebDAV.Server.DeltaV.IDeltaVItem#setcreatordisplayname)
+*   {@link IPrincipal.setGroupMembers}
+*   [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
  
 
 
@@ -400,7 +400,7 @@ In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#upd
 | ------ | ------ | ------ |
 | setProps | [PropertyValue](ITHit.WebDAV.Server.PropertyValue)[] |  List of properties to be set. |
 | delProps | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `void`
 

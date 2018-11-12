@@ -443,7 +443,7 @@ ___
 *Defined in PropertyName.ts:215*
 
 
-Refers to {@link IQuota.getAvailableBytes()} .
+Refers to {@link IQuota.getAvailableBytes} .
 
 
 ___
@@ -456,7 +456,7 @@ ___
 *Defined in PropertyName.ts:210*
 
 
-Refers to {@link IQuota.getUsedBytes()} .
+Refers to {@link IQuota.getUsedBytes} .
 
 
 ___
