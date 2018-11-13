@@ -216,7 +216,7 @@ Creates a copy of this item with a new name in the destination folder.
 
  *__remarks__*: 
 
-If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
+If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error <paramref name="multistatus" />  container.
 
 A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
  
@@ -230,7 +230,7 @@ A CopyTo method invocation must not copy any locks active on the source item. Ho
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into <paramref name="multistatus" /> using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `void`
 
