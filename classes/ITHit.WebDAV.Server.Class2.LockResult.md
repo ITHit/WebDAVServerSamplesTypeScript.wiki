@@ -2,7 +2,6 @@
 
 # Class: LockResult
 
-
 Result of [ILock.lock](ITHit.WebDAV.Server.Class2.ILock#lock) operation.
 
 ## Hierarchy
@@ -32,9 +31,7 @@ Result of [ILock.lock](ITHit.WebDAV.Server.Class2.ILock#lock) operation.
 
 *Defined in Class2/LockResult.ts:14*
 
-
 Initializes a new instance of the LockResult class.
-
 
 **Parameters:**
 
@@ -57,9 +54,7 @@ ___
 
 *Defined in Class2/LockResult.ts:14*
 
-
 Gets/Sets timeout value
-
 
 ___
 <a id="token"></a>
@@ -70,9 +65,7 @@ ___
 
 *Defined in Class2/LockResult.ts:9*
 
-
 Gets/sets lock token associated with the lock.
-
 
 ___
 

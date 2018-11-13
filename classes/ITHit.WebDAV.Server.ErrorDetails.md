@@ -2,7 +2,6 @@
 
 # Class: ErrorDetails
 
-
 Describes detail that can be passed to [DavException](ITHit.WebDAV.Server.DavException).
 
 ## Hierarchy
@@ -67,9 +66,7 @@ Describes detail that can be passed to [DavException](ITHit.WebDAV.Server.DavExc
 
 *Defined in ErrorDetails.ts:171*
 
-
 Initializes a new instance of the ErrorDetails struct.
-
 
 **Parameters:**
 
@@ -92,9 +89,7 @@ ___
 
 *Defined in ErrorDetails.ts:156*
 
-
 Gets element name.
-
 
 ___
 <a id="namespace"></a>
@@ -105,9 +100,7 @@ ___
 
 *Defined in ErrorDetails.ts:151*
 
-
 Gets element namespace.
-
 
 ___
 <a id="cannot_copy_history"></a>
@@ -118,9 +111,7 @@ ___
 
 *Defined in ErrorDetails.ts:28*
 
-
 If the request-URL identifies a version history, the request MUST fail. In order to create another version history whose versions have the same content and dead properties, the appropriate sequence of VERSION-CONTROL, CHECKOUT, PUT, PROPPATCH, and CHECKIN requests must be made
-
 
 ___
 <a id="cannot_modify_protected_property"></a>
@@ -131,9 +122,7 @@ ___
 
 *Defined in ErrorDetails.ts:92*
 
-
 The client attempted to set a protected property in a PROPPATCH (such as DAV:getetag).
-
 
 ___
 <a id="cannot_modify_version"></a>
@@ -144,9 +133,7 @@ ___
 
 *Defined in ErrorDetails.ts:71*
 
-
 If the request-URL identifies a version, the request MUST fail.
-
 
 ___
 <a id="cannot_modify_version_controlled_content"></a>
@@ -158,9 +145,7 @@ ___
 
 *Defined in ErrorDetails.ts:52*
 
-
 If the request-URL identifies a resource with a DAV:checked-in property, the request MUST fail unless DAV:auto-version semantics will automatically check out the resource.
-
 
 ___
 <a id="cannot_modify_version_controlled_property"></a>
@@ -172,9 +157,7 @@ ___
 
 *Defined in ErrorDetails.ts:58*
 
-
 If the request attempts to modify a dead property, same semantics as PUT
-
 
 ___
 <a id="cannot_rename_history"></a>
@@ -185,9 +168,7 @@ ___
 
 *Defined in ErrorDetails.ts:19*
 
-
 If the request-URL identifies a version history, the request MUST fail.
-
 
 ___
 <a id="cannot_rename_version"></a>
@@ -198,9 +179,7 @@ ___
 
 *Defined in ErrorDetails.ts:76*
 
-
 If the request-URL identifies a version, the request MUST fail.
-
 
 ___
 <a id="lock_token_matches_request_uri"></a>
@@ -211,9 +190,7 @@ ___
 
 *Defined in ErrorDetails.ts:133*
 
-
 A request may include a Lock-Token header to identify a lock for the UNLOCK method. However, if the Request-URI does not fall within the scope of the lock identified by the token, the server SHOULD use this error. The lock may have a scope that does not include the Request-URI, or the lock could have disappeared, or the token may be invalid.
-
 
 ___
 <a id="lock_token_submitted"></a>
@@ -224,9 +201,7 @@ ___
 
 *Defined in ErrorDetails.ts:124*
 
-
 The request could not succeed because a lock token should have been submitted. This element, if present, MUST contain at least one URL of a locked resource that prevented the request. In cases of MOVE, COPY, and DELETE where collection locks are involved, it can be difficult for the client to find out which locked resource made the request fail -- but the server is only responsible for returning one such locked resource. The server MAY return every locked resource that prevented the request from succeeding if it knows them all.
-
 
 ___
 <a id="must_be_checked_in"></a>
@@ -237,9 +212,7 @@ ___
 
 *Defined in ErrorDetails.ts:9*
 
-
 If a version-controlled resource is being checked out, it MUST have a DAV:checked-in property
-
 
 ___
 <a id="must_be_checked_out"></a>
@@ -250,9 +223,7 @@ ___
 
 *Defined in ErrorDetails.ts:14*
 
-
 If a version-controlled resource is being checked out, it MUST have a DAV:checked-out property
-
 
 ___
 <a id="must_be_checked_out_version_controlled_resource"></a>
@@ -264,9 +235,7 @@ ___
 
 *Defined in ErrorDetails.ts:33*
 
-
 The request-URL MUST identify a version-controlled resource with a DAV:checked-out property.
-
 
 ___
 <a id="no_conflicting_lock"></a>
@@ -277,9 +246,7 @@ ___
 
 *Defined in ErrorDetails.ts:114*
 
-
 A LOCK request failed due the presence of an already existing conflicting lock. Note that a lock can be in conflict although the resource to which the request was directed is only indirectly locked. In this case, the precondition code can be used to inform the client about the resource that is the root of the conflicting lock, avoiding a separate lookup of the "lockdiscovery" property.
-
 
 ___
 <a id="no_external_entities"></a>
@@ -290,9 +257,7 @@ ___
 
 *Defined in ErrorDetails.ts:139*
 
-
 If the server rejects a client request because the request body contains an external entity, the server SHOULD use this error.
-
 
 ___
 <a id="no_version_delete"></a>
@@ -303,9 +268,7 @@ ___
 
 *Defined in ErrorDetails.ts:81*
 
-
 A server MAY fail an attempt to DELETE a version.
-
 
 ___
 <a id="number_of_matches_within_limits"></a>
@@ -316,9 +279,7 @@ ___
 
 *Defined in ErrorDetails.ts:146*
 
-
 The number of matching principals must fall within server-specific, predefined limits. For example, this condition might be triggered if a search specification would cause the return of an extremely large number of responses.
-
 
 ___
 <a id="preserved_live_properties"></a>
@@ -329,9 +290,7 @@ ___
 
 *Defined in ErrorDetails.ts:105*
 
-
 The server received an otherwise-valid MOVE or COPY request, but cannot maintain the live properties with the same behavior at the destination. It may be that the server only supports some live properties in some parts of the repository, or simply has an internal error.
-
 
 ___
 <a id="propfind_finite_depth"></a>
@@ -342,9 +301,7 @@ ___
 
 *Defined in ErrorDetails.ts:97*
 
-
 This server does not allow infinite-depth PROPFIND requests on collections.
-
 
 ___
 <a id="supported_live_property"></a>
@@ -355,9 +312,7 @@ ___
 
 *Defined in ErrorDetails.ts:66*
 
-
 If the request attempts to access a property defined by this document, the semantics of that property MUST be supported by the server.
-
 
 ___
 <a id="supported_report"></a>
@@ -368,9 +323,7 @@ ___
 
 *Defined in ErrorDetails.ts:87*
 
-
 The specified report MUST be supported by the resource identified by the request-URL.
-
 
 ___
 <a id="version_history_is_tree"></a>
@@ -381,9 +334,7 @@ ___
 
 *Defined in ErrorDetails.ts:44*
 
-
 If the request-URL identifies a checked-out version-controlled resource that will be automatically checked in when the lock is removed, then the versions identified by the DAV:predecessor-set of the checked-out resource MUST be descendants of the root version of the version history for the DAV:checked-out version.
-
 
 ___
 
@@ -397,9 +348,7 @@ ___
 
 *Defined in ErrorDetails.ts:188*
 
-
 Indicates whether the current object is equal to another object of the same type.
-
 
 **Parameters:**
 
@@ -419,15 +368,11 @@ ___
 
 *Defined in ErrorDetails.ts:198*
 
-
 Returns the hash code for this instance.
-
 
  
  *__filterpriority__*: 2
  
-
-
 
 **Returns:** `number`
 

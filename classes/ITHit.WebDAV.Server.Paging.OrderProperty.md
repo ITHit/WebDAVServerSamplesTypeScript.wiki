@@ -2,7 +2,6 @@
 
 # Class: OrderProperty
 
-
 Represents property used for sorting in ascending or descending order.
 
 ## Hierarchy
@@ -32,9 +31,7 @@ Represents property used for sorting in ascending or descending order.
 
 *Defined in Paging/OrderProperty.ts:14*
 
-
 Initializes new instance.
-
 
 **Parameters:**
 
@@ -57,9 +54,7 @@ ___
 
 *Defined in Paging/OrderProperty.ts:14*
 
-
 Order direction.
-
 
 ___
 <a id="property"></a>
@@ -70,9 +65,7 @@ ___
 
 *Defined in Paging/OrderProperty.ts:11*
 
-
 Property name.
-
 
 ___
 

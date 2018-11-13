@@ -6,7 +6,6 @@
 
 * [Class1](ITHit.WebDAV.Server.Class1)
 * [Class2](ITHit.WebDAV.Server.Class2)
-* [DeltaV](ITHit.WebDAV.Server.DeltaV)
 * [Extensibility](ITHit.WebDAV.Server.Extensibility)
 * [Logger](ITHit.WebDAV.Server.Logger)
 * [Paging](ITHit.WebDAV.Server.Paging)
