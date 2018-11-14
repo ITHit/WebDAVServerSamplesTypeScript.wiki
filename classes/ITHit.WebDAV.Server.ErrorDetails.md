@@ -357,7 +357,7 @@ Indicates whether the current object is equal to another object of the same type
 | other | [ErrorDetails](ITHit.WebDAV.Server.ErrorDetails) |  An object to compare with this object. |
 
 **Returns:** `boolean`
-true if the current object is equal to the @paramref other  parameter; otherwise, false.
+true if the current object is equal to the other  parameter; otherwise, false.
 
 ___
 <a id="gethashcode"></a>

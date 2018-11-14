@@ -125,7 +125,7 @@ Saves the content of the file from the specified stream to the WebDAV repository
 | content | `IncomingMessage` |  Stream to read the content of the file from. |
 | contentType | `string` |  Indicates the media type of the file. |
 | startIndex | `number` |  Start offset to which content shall be saved. |
-| totalFileSize | `number` |  Entire length of the file. Is is not less then length of @paramref content stream. |
+| totalFileSize | `number` |  Entire length of the file. Is is not less then length of content stream. |
 
 **Returns:** `Promise`<`boolean`>
 Boolean value indicating whether entire stream was written. This value is used by engine to take decision whether
