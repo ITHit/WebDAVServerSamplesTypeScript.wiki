@@ -123,7 +123,7 @@ Determines if placing file under version control is automatic.
 
 Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
 
-If this property is true the {@link IVersionableItem.putUnderVersionControl} will be called after item is created and prior item content or properties update.
+If this property is true the [IVersionableItem.putUnderVersionControl](ITHit.WebDAV.Server.IVersionableItem.putUnderVersionControl) will be called after item is created and prior item content or properties update.
  
 
 
