@@ -216,7 +216,7 @@ Creates a copy of this item with a new name in the destination folder.
 
  *__remarks__*: 
 
-If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error @paramref multistatus container.
+If error occurred while copying file located in a subtree, the server should try to continue copy operation and copy all other items. In this case you must add that error multistatus container.
 
 A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
  
@@ -230,7 +230,7 @@ A CopyTo method invocation must not copy any locks active on the source item. Ho
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string, DavException)} . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `void`
 
@@ -279,7 +279,7 @@ Deletes this item.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,DavException)} . |
+| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `Promise`<`void`>
 
@@ -314,7 +314,7 @@ Gets values of all properties or selected properties for this item. If a propert
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | props | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |
-| allprop | `boolean` |  If it is true it means that besides properties listed in @paramref props you need to return all properties you think may be useful to client. |
+| allprop | `boolean` |  If it is true it means that besides properties listed in props you need to return all properties you think may be useful to client. |
 
 **Returns:** `Promise`<[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]>
 Enumerable with property values.
@@ -399,7 +399,7 @@ If the item is locked the server must not move any locks with the item. However,
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,DavException)} . |
+| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . |
 
 **Returns:** `void`
 
@@ -487,13 +487,13 @@ Adds, modifies and removes properties for this item.
 
 In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*   {@link IAclHierarchyItem.setOwner(IPrincipal)}
-*   {@link IAclHierarchyItem.setGroup(IPrincipal)}
-*   {@link IVersionableItem.setAutoVersion(AutoVersion)}
-*   {@link IDeltaVItem.setComment(string)}
-*   {@link IDeltaVItem.setCreatorDisplayName(string)}
-*   {@link IPrincipal.setGroupMembers(IList{IPrincipal})}
-*   {@link IHierarchyItem.updateProperties(IList, IList, MultistatusException)} Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
+*   {@link IAclHierarchyItem.setOwner}
+*   {@link IAclHierarchyItem.setGroup}
+*   {@link IVersionableItem.setAutoVersion}
+*   {@link IDeltaVItem.setComment}
+*   {@link IDeltaVItem.setCreatorDisplayName}
+*   {@link IPrincipal.setGroupMembers}
+*   [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
 
 The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .
  
@@ -506,7 +506,7 @@ The standard requires that request which updates properties is atomic (PROPPATCH
 | ------ | ------ | ------ |
 | setProps | [PropertyValue](ITHit.WebDAV.Server.PropertyValue)[] |  List of properties to be set. |
 | delProps | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into @paramref multistatus using {@link MultistatusException.addInnerException(string,PropertyName,DavException)} . In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception) . In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `void`
 
@@ -553,7 +553,7 @@ Saves the content of the file from the specified stream to the WebDAV repository
 | content | `IncomingMessage` |  Stream to read the content of the file from. |
 | contentType | `string` |  Indicates the media type of the file. |
 | startIndex | `number` |  Start offset to which content shall be saved. |
-| totalFileSize | `number` |  Entire length of the file. Is is not less then length of @paramref content stream. |
+| totalFileSize | `number` |  Entire length of the file. Is is not less then length of content stream. |
 
 **Returns:** `Promise`<`boolean`>
 Boolean value indicating whether entire stream was written. This value is used by engine to take decision whether

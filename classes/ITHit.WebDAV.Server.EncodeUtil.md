@@ -9,7 +9,7 @@ Encodes/Decodes url parts.
 
  *__remarks__*: 
 
-This class shall be used to encode/decode parts of urls. Unlike {@link HttpUtility} class provided with .Net, this class encodes ' '(space) as %2b.
+This class shall be used to encode/decode parts of urls.
  
 
 
@@ -34,7 +34,7 @@ This class shall be used to encode/decode parts of urls. Unlike {@link HttpUtili
 
 ▸ **decodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.ts:27*
+*Defined in EncodeUtil.ts:26*
 
 
 Decodes url part.
@@ -56,7 +56,7 @@ ___
 
 ▸ **encodeUrlPart**(part: *`string`*): `string`
 
-*Defined in EncodeUtil.ts:14*
+*Defined in EncodeUtil.ts:13*
 
 
 Encodes url part.

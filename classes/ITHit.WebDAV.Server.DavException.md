@@ -9,7 +9,7 @@ Exception which can be thrown by WebDAV interface implementations.
 
  *__remarks__*: 
 
-There are some other exceptions derived from this one which contain specific fields, like {@link NeedPrivilegesException}.
+There are some other exceptions derived from this one which contain specific fields, like NeedPrivilegesException.
  
 
 
