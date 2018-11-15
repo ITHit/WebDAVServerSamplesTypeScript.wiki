@@ -17,7 +17,7 @@ The DavEngine class provides the core implementation for WebDAV engine.
 
 
  
- *__desc__*: You must set {@link License} property before you can use the engine.
+ *__desc__*: You must set [license](ITHit.WebDAV.Server.DavEngine#license) property before you can use the engine.
  
 
 
@@ -80,7 +80,7 @@ The DavEngine class provides the core implementation for WebDAV engine.
 
 ⊕ **new DavEngine**(): [DavEngine](ITHit.WebDAV.Server.DavEngine)
 
-*Defined in DavEngine.ts:160*
+*Defined in DavEngine.ts:158*
 
 
 Initializes a new instance of the DavEngine class.
@@ -320,7 +320,7 @@ ___
 
 ▸ **getAllProp**(): [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
-*Defined in DavEngine.ts:353*
+*Defined in DavEngine.ts:351*
 
 **Returns:** [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
@@ -331,7 +331,7 @@ ___
 
 ▸ **getMethodsThatApplyTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `string`[]
 
-*Defined in DavEngine.ts:178*
+*Defined in DavEngine.ts:176*
 
 **Parameters:**
 
@@ -348,7 +348,7 @@ ___
 
 ▸ **getOptionsForItem**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `string`[]
 
-*Defined in DavEngine.ts:199*
+*Defined in DavEngine.ts:197*
 
 **Parameters:**
 
@@ -365,7 +365,7 @@ ___
 
 ▸ **getPropertiesForItem**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
-*Defined in DavEngine.ts:368*
+*Defined in DavEngine.ts:366*
 
 **Parameters:**
 
@@ -382,7 +382,7 @@ ___
 
 ▸ **getReportHandler**(name: *`string`*, namespace: *`string`*):  [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler) &#124; `null`
 
-*Defined in DavEngine.ts:380*
+*Defined in DavEngine.ts:378*
 
 **Parameters:**
 
@@ -400,7 +400,7 @@ ___
 
 ▸ **registerMethodHandler**(method: *`string`*, handler: *[IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)*): [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
 
-*Defined in DavEngine.ts:213*
+*Defined in DavEngine.ts:211*
 
 
 Registers custom method handler.
@@ -431,7 +431,7 @@ ___
 
 ▸ **registerOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)*): [IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)
 
-*Defined in DavEngine.ts:259*
+*Defined in DavEngine.ts:257*
 
 
 Registers custom options handler.
@@ -462,7 +462,7 @@ ___
 
 ▸ **registerPropertyHandler**(propName: *`string`*, handler: *[IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)*): [IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)
 
-*Defined in DavEngine.ts:236*
+*Defined in DavEngine.ts:234*
 
 
 Registers custom property handler.
@@ -493,7 +493,7 @@ ___
 
 ▸ **registerReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)*): [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
 
-*Defined in DavEngine.ts:275*
+*Defined in DavEngine.ts:273*
 
 
 Registers custom report handler.
@@ -525,7 +525,7 @@ ___
 
 ▸ **run**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in DavEngine.ts:298*
+*Defined in DavEngine.ts:296*
 
 
 Processes WebDAV request and generates WebDAV response.
@@ -552,17 +552,15 @@ ___
 
 ▸ **DisposeSafe**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `void`
 
-*Defined in DavEngine.ts:160*
+*Defined in DavEngine.ts:158*
 
-
-If item is not null and item implements {@link IDisposable} calls {@link IDisposable.dispose} wrapped in try-catch block.
 
 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item that can optionally implement {@link IDisposable}. |
+| item | [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) |  Item that implement [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem). |
 
 **Returns:** `void`
 
