@@ -6,23 +6,16 @@
 The DavEngine class provides the core implementation for WebDAV engine.
 
 
- 
- *__desc__*: Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) , [IFolder](ITHit.WebDAV.Server.Class1.IFolder), [IFile](ITHit.WebDAV.Server.Class1.IFile) and other) and finally generates XML response.
- 
 
+ *__remarks__*: 
 
- 
- *__desc__*: In each HTTP request you will create separate instance of your class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) class and pass it to the [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) method. Via the context, engine receives all necessary information about hosting environment.
- 
+Engine parses XML send by WebDAV client, processes requests making calls to your implementations of WebDAV interfaces ([IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) , [IFolder](ITHit.WebDAV.Server.Class1.IFolder), [IFile](ITHit.WebDAV.Server.Class1.IFile) and other) and finally generates XML response.
 
+In each HTTP request you will create separate instance of your class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) class and pass it to the [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) method. Via the context, engine receives all necessary information about hosting environment.
 
- 
- *__desc__*: You must set [license](ITHit.WebDAV.Server.DavEngine#license) property before you can use the engine.
- 
+You must set [license](ITHit.WebDAV.Server.DavEngine#license) property before you can use the engine.
 
-
- 
- *__desc__*: All updates invoked within one request execution shall be inside one transactions. Transaction can be committed or rollbacked in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) method, which is called right before starting sending response to client. After this method is called, no methods of interfaces which update state will be called. However methods which read state can be called.
+All updates invoked within one request execution shall be inside one transactions. Transaction can be committed or rollbacked in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) method, which is called right before starting sending response to client. After this method is called, no methods of interfaces which update state will be called. However methods which read state can be called.
  
 
 
@@ -43,13 +36,10 @@ The DavEngine class provides the core implementation for WebDAV engine.
 
 ### Properties
 
-* [allowOffice12Versioning](ITHit.WebDAV.Server.DavEngine#allowoffice12versioning)
-* [autoPutUnderVersionControl](ITHit.WebDAV.Server.DavEngine#autoputunderversioncontrol)
 * [calculateContentLength](ITHit.WebDAV.Server.DavEngine#calculatecontentlength)
 * [contentEncoding](ITHit.WebDAV.Server.DavEngine#contentencoding)
 * [corsAllowedFor](ITHit.WebDAV.Server.DavEngine#corsallowedfor)
 * [license](ITHit.WebDAV.Server.DavEngine#license)
-* [logger](ITHit.WebDAV.Server.DavEngine#logger)
 * [methodHandlers](ITHit.WebDAV.Server.DavEngine#methodhandlers)
 * [outputXmlFormatting](ITHit.WebDAV.Server.DavEngine#outputxmlformatting)
 * [propertyHandlers](ITHit.WebDAV.Server.DavEngine#propertyhandlers)
@@ -80,7 +70,7 @@ The DavEngine class provides the core implementation for WebDAV engine.
 
 ⊕ **new DavEngine**(): [DavEngine](ITHit.WebDAV.Server.DavEngine)
 
-*Defined in DavEngine.ts:158*
+*Defined in DavEngine.ts:163*
 
 
 Initializes a new instance of the DavEngine class.
@@ -92,43 +82,6 @@ ___
 
 ## Properties
 
-<a id="allowoffice12versioning"></a>
-
-###  allowOffice12Versioning
-
-**● allowOffice12Versioning**: *`boolean`*
-
-*Defined in DavEngine.ts:152*
-
-___
-<a id="autoputunderversioncontrol"></a>
-
-###  autoPutUnderVersionControl
-
-**● autoPutUnderVersionControl**: *`boolean`*
-
-*Defined in DavEngine.ts:126*
-
-
-Determines if placing file under version control is automatic.
-
-
- 
- *__value__*: Boolean value indicating if items must be put under version control before content or properties update. Default is true.
- 
-
-
-
- *__remarks__*: 
-
-Determines whether items will be placed under version control automatically or explicit request from client shall be made to put an item under version control.
-
-If this property is true the IVersionableItem.putUnderVersionControl will be called after item is created and prior item content or properties update.
- 
-
-
-
-___
 <a id="calculatecontentlength"></a>
 
 ###  calculateContentLength
@@ -167,7 +120,7 @@ ___
 
 **● contentEncoding**: *`string`* = "utf-8"
 
-*Defined in DavEngine.ts:133*
+*Defined in DavEngine.ts:134*
 
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
@@ -229,27 +182,6 @@ Gets or sets the license text.
 
 
 ___
-<a id="logger"></a>
-
-###  logger
-
-**● logger**: *[ILogger](ITHit.WebDAV.Server.ILogger)*
-
-*Defined in DavEngine.ts:145*
-
-
-ILogger instance which engine will use for logging.
-
-
-
- *__remarks__*: 
-
-By default this is [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl) .
- 
-
-
-
-___
 <a id="methodhandlers"></a>
 
 ###  methodHandlers
@@ -265,7 +197,7 @@ ___
 
 **● outputXmlFormatting**: *`boolean`*
 
-*Defined in DavEngine.ts:150*
+*Defined in DavEngine.ts:152*
 
 
 Specifies whether XML written to the output will be formatted. Default is false.
@@ -296,7 +228,7 @@ ___
 
 **● useFullUris**: *`boolean`*
 
-*Defined in DavEngine.ts:139*
+*Defined in DavEngine.ts:140*
 
 
 Specifies whether engine shall use full or relative urls. Default is true.
@@ -320,7 +252,7 @@ ___
 
 ▸ **getAllProp**(): [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
-*Defined in DavEngine.ts:351*
+*Defined in DavEngine.ts:356*
 
 **Returns:** [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
@@ -331,7 +263,7 @@ ___
 
 ▸ **getMethodsThatApplyTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `string`[]
 
-*Defined in DavEngine.ts:176*
+*Defined in DavEngine.ts:181*
 
 **Parameters:**
 
@@ -348,7 +280,7 @@ ___
 
 ▸ **getOptionsForItem**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `string`[]
 
-*Defined in DavEngine.ts:197*
+*Defined in DavEngine.ts:202*
 
 **Parameters:**
 
@@ -365,7 +297,7 @@ ___
 
 ▸ **getPropertiesForItem**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
-*Defined in DavEngine.ts:366*
+*Defined in DavEngine.ts:371*
 
 **Parameters:**
 
@@ -382,7 +314,7 @@ ___
 
 ▸ **getReportHandler**(name: *`string`*, namespace: *`string`*):  [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler) &#124; `null`
 
-*Defined in DavEngine.ts:378*
+*Defined in DavEngine.ts:383*
 
 **Parameters:**
 
@@ -400,7 +332,7 @@ ___
 
 ▸ **registerMethodHandler**(method: *`string`*, handler: *[IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)*): [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
 
-*Defined in DavEngine.ts:211*
+*Defined in DavEngine.ts:216*
 
 
 Registers custom method handler.
@@ -431,7 +363,7 @@ ___
 
 ▸ **registerOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)*): [IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)
 
-*Defined in DavEngine.ts:257*
+*Defined in DavEngine.ts:262*
 
 
 Registers custom options handler.
@@ -462,7 +394,7 @@ ___
 
 ▸ **registerPropertyHandler**(propName: *`string`*, handler: *[IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)*): [IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)
 
-*Defined in DavEngine.ts:234*
+*Defined in DavEngine.ts:239*
 
 
 Registers custom property handler.
@@ -493,7 +425,7 @@ ___
 
 ▸ **registerReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)*): [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
 
-*Defined in DavEngine.ts:273*
+*Defined in DavEngine.ts:278*
 
 
 Registers custom report handler.
@@ -525,14 +457,16 @@ ___
 
 ▸ **run**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in DavEngine.ts:296*
+*Defined in DavEngine.ts:301*
 
 
 Processes WebDAV request and generates WebDAV response.
 
 
- 
- *__desc__*: You must call Run method in each request to your WebDAV server passing your context class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) as input parameter.
+
+ *__remarks__*: 
+
+You must call Run method in each request to your WebDAV server passing your context class derived from [DavContextBase](ITHit.WebDAV.Server.DavContextBase) as input parameter.
  
 
 
@@ -552,7 +486,7 @@ ___
 
 ▸ **DisposeSafe**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `void`
 
-*Defined in DavEngine.ts:158*
+*Defined in DavEngine.ts:163*
 
 
 

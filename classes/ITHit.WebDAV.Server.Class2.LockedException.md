@@ -215,7 +215,7 @@ Only body shall be written. Text in Exception.message shall be omitted because i
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | writer | `any` |
-| context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) . |
+| context | [DavContextBase](ITHit.WebDAV.Server.DavContextBase) |  Instance of [DavContextBase](ITHit.WebDAV.Server.DavContextBase). |
 
 **Returns:** `void`
 

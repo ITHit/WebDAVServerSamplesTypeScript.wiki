@@ -135,7 +135,7 @@ ___
 *Defined in PropertyName.ts:28*
 
 
-Refers to IAclHierarchyItem.GetAcl IAclHierarchyItem.setAcl .
+Refers to IAclHierarchyItem.GetAcl IAclHierarchyItem.setAcl.
 
 
 ___
@@ -148,7 +148,7 @@ ___
 *Defined in PropertyName.ts:33*
 
 
-Refers to IAclHierarchyItem.getAclRestrictions .
+Refers to IAclHierarchyItem.getAclRestrictions.
 
 
 ___
@@ -187,7 +187,7 @@ ___
 *Defined in PropertyName.ts:48*
 
 
-Refers to IDeltaVItem.getComment .
+Refers to IDeltaVItem.getComment.
 
 
 ___
@@ -200,7 +200,7 @@ ___
 *Defined in PropertyName.ts:53*
 
 
-Refers to [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created) .
+Refers to [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created).
 
 
 ___
@@ -213,7 +213,7 @@ ___
 *Defined in PropertyName.ts:58*
 
 
-Refers to IDeltaVItem.getCreatorDisplayName .
+Refers to IDeltaVItem.getCreatorDisplayName.
 
 
 ___
@@ -226,7 +226,7 @@ ___
 *Defined in PropertyName.ts:205*
 
 
-Refers to IAclHierarchyItem.getCurrentUserPrincipal .
+Refers to IAclHierarchyItem.getCurrentUserPrincipal.
 
 
 ___
@@ -239,7 +239,7 @@ ___
 *Defined in PropertyName.ts:63*
 
 
-Refers to IAclHierarchyItem.getCurrentUserPrivilegeSet .
+Refers to IAclHierarchyItem.getCurrentUserPrivilegeSet.
 
 
 ___
@@ -278,7 +278,7 @@ ___
 *Defined in PropertyName.ts:78*
 
 
-Refers to [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength) .
+Refers to [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength).
 
 
 ___
@@ -291,7 +291,7 @@ ___
 *Defined in PropertyName.ts:83*
 
 
-Refers to [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype) .
+Refers to [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype).
 
 
 ___
@@ -313,7 +313,7 @@ ___
 *Defined in PropertyName.ts:43*
 
 
-Refers to [IContent.etag](ITHit.WebDAV.Server.IContent#etag) .
+Refers to [IContent.etag](ITHit.WebDAV.Server.IContent#etag).
 
 
 ___
@@ -326,7 +326,7 @@ ___
 *Defined in PropertyName.ts:88*
 
 
-Refers to [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified) .
+Refers to [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified).
 
 
 ___
@@ -339,7 +339,7 @@ ___
 *Defined in PropertyName.ts:93*
 
 
-Refers to IAclHierarchyItem.getGroup .
+Refers to IAclHierarchyItem.getGroup.
 
 
 ___
@@ -352,7 +352,7 @@ ___
 *Defined in PropertyName.ts:103*
 
 
-Refers to IPrincipal.getGroupMembership .
+Refers to IPrincipal.getGroupMembership.
 
 
 ___
@@ -365,7 +365,7 @@ ___
 *Defined in PropertyName.ts:98*
 
 
-Refers to IPrincipal.getGroupMembers .
+Refers to IPrincipal.getGroupMembers.
 
 
 ___
@@ -378,7 +378,7 @@ ___
 *Defined in PropertyName.ts:108*
 
 
-Refers to IAclHierarchyItem.getInheritedAclSet .
+Refers to IAclHierarchyItem.getInheritedAclSet.
 
 
 ___
@@ -391,7 +391,7 @@ ___
 *Defined in PropertyName.ts:113*
 
 
-Refers to [ILock.getActiveLocks](ITHit.WebDAV.Server.Class2.ILock#getactivelocks) .
+Refers to [ILock.getActiveLocks](ITHit.WebDAV.Server.Class2.ILock#getactivelocks).
 
 
 ___
@@ -404,7 +404,7 @@ ___
 *Defined in PropertyName.ts:118*
 
 
-Refers to IAclHierarchyItem.getOwner .
+Refers to IAclHierarchyItem.getOwner.
 
 
 ___
@@ -417,7 +417,7 @@ ___
 *Defined in PropertyName.ts:123*
 
 
-Refers to IAclHierarchyItem.getPrincipalCollectionSet .
+Refers to IAclHierarchyItem.getPrincipalCollectionSet.
 
 
 ___
@@ -430,7 +430,7 @@ ___
 *Defined in PropertyName.ts:128*
 
 
-Is not directly supported. Is the same as [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) .
+Is not directly supported. Is the same as [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path).
 
 
 ___
@@ -443,7 +443,7 @@ ___
 *Defined in PropertyName.ts:215*
 
 
-Refers to IQuota.getAvailableBytes .
+Refers to IQuota.getAvailableBytes.
 
 
 ___
@@ -456,7 +456,7 @@ ___
 *Defined in PropertyName.ts:210*
 
 
-Refers to IQuota.getUsedBytes .
+Refers to IQuota.getUsedBytes.
 
 
 ___
@@ -487,7 +487,7 @@ ___
 *Defined in PropertyName.ts:133*
 
 
-Refers to IAclHierarchyItem.getSupportedPrivilegeSet .
+Refers to IAclHierarchyItem.getSupportedPrivilegeSet.
 
 
 ___
@@ -526,7 +526,7 @@ ___
 *Defined in PropertyName.ts:23*
 
 
-Refers to IVersion.versionName .
+Refers to IVersion.versionName.
 
 
 ___

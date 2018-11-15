@@ -9,7 +9,7 @@ Serves as the abstract base class for WebDAV context.
 
  *__remarks__*: 
 
-Context holds request, response and provides item factory method [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) .
+Context holds request, response and provides item factory method [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem).
 
 When you inherit from WebDAV Context class, you must override [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) method. In this method you will search for file, folder, version or history item in your storage by path provided and return it to WebDAV engine.
 

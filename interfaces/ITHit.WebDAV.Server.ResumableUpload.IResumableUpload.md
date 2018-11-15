@@ -84,7 +84,7 @@ Amount of bytes successfully saved to your storage.
 
 Client will use value returned by this property to restore broken upload. This value shall always reflect number of bytes already stored to persistent medium.
 
-Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress) .
+Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress).
  
 
 
@@ -108,7 +108,7 @@ The date and time when the last chunk of file was saved in your storage.
  *__remarks__*: 
 
   
-Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress) .
+Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress).
  
 
 
