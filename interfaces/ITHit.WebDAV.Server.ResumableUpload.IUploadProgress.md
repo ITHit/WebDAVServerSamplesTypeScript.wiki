@@ -2,9 +2,12 @@
 
 # Interface: IUploadProgress
 
+
 Implemented on files and folders to report upload progress.
 
 #####
+
+
 
  *__remarks__*: 
 
@@ -31,6 +34,7 @@ The client application can also submit upload-progress REPORT request to a folde
 If item does not support upload-progress report and server is based on IT Hit WebDAV Server Engine the server will respond with '403 Forbidden' to REPORT request. The body will contain <A:supported-report xmlns="DAV:"/> element. If server does not support REPORT verb you will get 405 Method Not Allowed response.
  
 
+
 ## Hierarchy
 
  [IResumableUploadBase](ITHit.WebDAV.Server.ResumableUpload.IResumableUploadBase)
@@ -55,7 +59,10 @@ If item does not support upload-progress report and server is based on IT Hit We
 
 *Defined in ResumableUpload/IUploadProgress.ts:73*
 
+
 Gets IEnumerable with items that are being uploaded to this item subtree.
+
+
 
  *__remarks__*: 
 
@@ -66,9 +73,12 @@ Returns [IEnumerable\`1](System.Collections.Generic.IEnumerable%601) with a sing
 Engine calls [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path) , [IResumableUpload.lastChunkSaved](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload#lastchunksaved) , [IResumableUpload.bytesUploaded](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload#bytesuploaded) , [IResumableUpload.totalContentLength](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload#totalcontentlength) and returns this information to client.
  
 
+
  
  *__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
  
+
+
 
 **Returns:** [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]
 Information about upload progress.

@@ -2,12 +2,16 @@
 
 # Enumeration: LockLevel
 
+
 Level of lock.
+
+
 
  *__remarks__*: 
 
 If a user sets an exclusive lock, other users will not be able to set any locks. If a user sets shared lock other users will be able to set only shared lock on the item. There could be only 1 exclusive lock set on an item or it can have 1 or more shared locks.
  
+
 
 ## Index
 
@@ -28,7 +32,9 @@ If a user sets an exclusive lock, other users will not be able to set any locks.
 
 *Defined in Class2/LockLevel.ts:17*
 
+
 Exclusive lock.
+
 
 ___
 <a id="shared"></a>
@@ -39,7 +45,9 @@ ___
 
 *Defined in Class2/LockLevel.ts:12*
 
+
 Shared lock.
+
 
 ___
 
