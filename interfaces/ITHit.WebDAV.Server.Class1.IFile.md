@@ -448,7 +448,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)*
 
-*Defined in IHierarchyItem.ts:173*
+*Defined in IHierarchyItem.ts:167*
 
 
 Adds, modifies and removes properties for this item.
@@ -487,12 +487,6 @@ Adds, modifies and removes properties for this item.
 
 In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) implementation you will create, modify and delete item properties. Single property update request may invoke following methods of single item which update properties:
 
-*   {@link IAclHierarchyItem.setOwner}
-*   {@link IAclHierarchyItem.setGroup}
-*   {@link IVersionableItem.setAutoVersion}
-*   {@link IDeltaVItem.setComment}
-*   {@link IDeltaVItem.setCreatorDisplayName}
-*   {@link IPrincipal.setGroupMembers}
 *   [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties) Engine will update properties (call these methods) one by one unless exception is thrown. If an exception is thrown during a property update engine will report all remaining properties as failed with status [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency)
 
 The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) .

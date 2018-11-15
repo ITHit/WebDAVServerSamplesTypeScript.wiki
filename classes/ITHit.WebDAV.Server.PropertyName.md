@@ -135,7 +135,7 @@ ___
 *Defined in PropertyName.ts:28*
 
 
-Refers to {@link IAclHierarchyItem.GetAcl} {@link IAclHierarchyItem.setAcl} .
+Refers to IAclHierarchyItem.GetAcl IAclHierarchyItem.setAcl .
 
 
 ___
@@ -148,7 +148,7 @@ ___
 *Defined in PropertyName.ts:33*
 
 
-Refers to {@link IAclHierarchyItem.getAclRestrictions} .
+Refers to IAclHierarchyItem.getAclRestrictions .
 
 
 ___
@@ -174,7 +174,7 @@ ___
 *Defined in PropertyName.ts:172*
 
 
-Refers to {@link IVersionableItem.getAutoVersion}
+Refers to IVersionableItem.getAutoVersion
 
 
 ___
@@ -187,7 +187,7 @@ ___
 *Defined in PropertyName.ts:48*
 
 
-Refers to {@link IDeltaVItem.getComment} .
+Refers to IDeltaVItem.getComment .
 
 
 ___
@@ -213,7 +213,7 @@ ___
 *Defined in PropertyName.ts:58*
 
 
-Refers to {@link IDeltaVItem.getCreatorDisplayName} .
+Refers to IDeltaVItem.getCreatorDisplayName .
 
 
 ___
@@ -226,7 +226,7 @@ ___
 *Defined in PropertyName.ts:205*
 
 
-Refers to {@link IAclHierarchyItem.getCurrentUserPrincipal} .
+Refers to IAclHierarchyItem.getCurrentUserPrincipal .
 
 
 ___
@@ -239,7 +239,7 @@ ___
 *Defined in PropertyName.ts:63*
 
 
-Refers to {@link IAclHierarchyItem.getCurrentUserPrivilegeSet} .
+Refers to IAclHierarchyItem.getCurrentUserPrivilegeSet .
 
 
 ___
@@ -339,7 +339,7 @@ ___
 *Defined in PropertyName.ts:93*
 
 
-Refers to {@link IAclHierarchyItem.getGroup} .
+Refers to IAclHierarchyItem.getGroup .
 
 
 ___
@@ -352,7 +352,7 @@ ___
 *Defined in PropertyName.ts:103*
 
 
-Refers to {@link IPrincipal.getGroupMembership} .
+Refers to IPrincipal.getGroupMembership .
 
 
 ___
@@ -365,7 +365,7 @@ ___
 *Defined in PropertyName.ts:98*
 
 
-Refers to {@link IPrincipal.getGroupMembers} .
+Refers to IPrincipal.getGroupMembers .
 
 
 ___
@@ -378,7 +378,7 @@ ___
 *Defined in PropertyName.ts:108*
 
 
-Refers to {@link IAclHierarchyItem.getInheritedAclSet} .
+Refers to IAclHierarchyItem.getInheritedAclSet .
 
 
 ___
@@ -404,7 +404,7 @@ ___
 *Defined in PropertyName.ts:118*
 
 
-Refers to {@link IAclHierarchyItem.getOwner} .
+Refers to IAclHierarchyItem.getOwner .
 
 
 ___
@@ -417,7 +417,7 @@ ___
 *Defined in PropertyName.ts:123*
 
 
-Refers to {@link IAclHierarchyItem.getPrincipalCollectionSet} .
+Refers to IAclHierarchyItem.getPrincipalCollectionSet .
 
 
 ___
@@ -443,7 +443,7 @@ ___
 *Defined in PropertyName.ts:215*
 
 
-Refers to {@link IQuota.getAvailableBytes} .
+Refers to IQuota.getAvailableBytes .
 
 
 ___
@@ -456,7 +456,7 @@ ___
 *Defined in PropertyName.ts:210*
 
 
-Refers to {@link IQuota.getUsedBytes} .
+Refers to IQuota.getUsedBytes .
 
 
 ___
@@ -487,7 +487,7 @@ ___
 *Defined in PropertyName.ts:133*
 
 
-Refers to {@link IAclHierarchyItem.getSupportedPrivilegeSet} .
+Refers to IAclHierarchyItem.getSupportedPrivilegeSet .
 
 
 ___
@@ -500,7 +500,7 @@ ___
 *Defined in PropertyName.ts:200*
 
 
-Refers to {@link IAclHierarchyItem.getSupportedPrivilegeSet}
+Refers to IAclHierarchyItem.getSupportedPrivilegeSet
 
 
 ___
@@ -513,7 +513,7 @@ ___
 *Defined in PropertyName.ts:195*
 
 
-Refers to {@link IVersionableItem.versionHistory}
+Refers to IVersionableItem.versionHistory
 
 
 ___
@@ -526,7 +526,7 @@ ___
 *Defined in PropertyName.ts:23*
 
 
-Refers to {@link IVersion.versionName} .
+Refers to IVersion.versionName .
 
 
 ___

@@ -173,22 +173,22 @@ If the item was automatically checked-out by the Engine when upload started it w
 
 
  
- *__throws__*: \[LockedException\]{@link ITHit.WebDAV.Server.Class2.lockedException} This folder was locked. Client did not provide the lock token.
+ *__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.lockedException) This folder was locked. Client did not provide the lock token.
  
 
 
  
- *__throws__*: \[NeedPrivilegesException\]{@link ITHit.WebDAV.Server.Acl.needPrivilegesException} The user doesn't have enough privileges.
+ *__throws__*: [NeedPrivilegesException](ITHit.WebDAV.Server.Acl.NeedPrivilegesException) The user doesn't have enough privileges.
  
 
 
  
- *__throws__*: \[InsufficientStorageException\]{@link ITHit.WebDAV.Server.Quota.insufficientStorageException} Quota limit is reached.
+ *__throws__*: [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException) Quota limit is reached.
  
 
 
  
- *__throws__*: \[DavException\]{@link ITHit.WebDAV.Server.davException} In other cases.
+ *__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
  
 
 
