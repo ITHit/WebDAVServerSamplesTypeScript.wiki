@@ -9,7 +9,7 @@ Base interface for folders.
 
  *__remarks__*: 
 
-Base interface for all kinds of folders ([IFolder](ITHit.WebDAV.Server.Class1.IFolder) , {@link IPrincipalFolder} etc.). In addition to methods and properties provided by [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) interface this interface also provides [IItemCollection.getChildren](ITHit.WebDAV.Server.IItemCollection#getchildren) method to list all children of this folder.
+Base interface for all kinds of folders ([IFolder](ITHit.WebDAV.Server.Class1.IFolder) , IPrincipalFolder etc.). In addition to methods and properties provided by [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) interface this interface also provides [IItemCollection.getChildren](ITHit.WebDAV.Server.IItemCollection#getchildren) method to list all children of this folder.
  
 
 
