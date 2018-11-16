@@ -34,7 +34,7 @@ Serves for exchanging locking information with WebDAV engine.
 
 ⊕ **new LockInfo**(level?: * [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) &#124; `null`*, isDeep?: * `boolean` &#124; `null`*, token?: * `string` &#124; `null`*, timeOut?: * `number` &#124; `null`*, owner?: * `string` &#124; `null`*, lockRoot?: * `string` &#124; `null`*): [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
 
-*Defined in Class2/LockInfo.ts:38*
+*Defined in Class2/LockInfo.ts:37*
 
 
 Initializes a new instance of the LockInfo class.
@@ -92,10 +92,10 @@ ___
 **● lockRoot**: * `string` &#124; `null`
 *
 
-*Defined in Class2/LockInfo.ts:38*
+*Defined in Class2/LockInfo.ts:37*
 
 
-Parent item on which this lock is specified explicitely
+Parent item on which this lock is specified explicitely.
 
 
 ___
@@ -106,7 +106,7 @@ ___
 **● owner**: * `string` &#124; `null`
 *
 
-*Defined in Class2/LockInfo.ts:33*
+*Defined in Class2/LockInfo.ts:32*
 
 
 Provides information about the principal taking out a lock.
@@ -120,7 +120,7 @@ ___
 **● timeOut**: * `number` &#124; `null`
 *
 
-*Defined in Class2/LockInfo.ts:28*
+*Defined in Class2/LockInfo.ts:27*
 
 
 Lock expiration time.
@@ -129,7 +129,7 @@ Lock expiration time.
 
  *__remarks__*: 
 
-Lock timeout which was requested by client. TimeSpan.maxValue means infinity lock that never expires. The null value means that timeout was not provided by a client.
+Lock timeout which was requested by client. The null value means that timeout was not provided by a client.
  
 
 

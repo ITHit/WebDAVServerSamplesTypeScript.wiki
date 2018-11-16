@@ -73,7 +73,7 @@ ___
 
 ▸ **lock**(level: * [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) &#124; `null`*, isDeep: * `boolean` &#124; `null`*, requestedTimeOut: * `number` &#124; `null`*, owner: * `string` &#124; `null`*): `Promise`<[LockResult](ITHit.WebDAV.Server.Class2.LockResult)>
 
-*Defined in Class2/ILock.ts:58*
+*Defined in Class2/ILock.ts:57*
 
 
 Locks this item.
@@ -125,7 +125,7 @@ Optionally in in this method you can modify the lock timeout requested by client
 | ------ | ------ | ------ |
 | level |  [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) &#124; `null`|  Whether lock is shared or exclusive. If an exclusive lock is set other users are not be able to set any locks. If a shared lock is set other users are able to set shared lock on the item. |
 | isDeep |  `boolean` &#124; `null`|  Specifies if the lock applied only to this item or to the entire subtree. |
-| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. TimeSpan.maxValue means infinity lock that never expires. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. Some clients may not provide any timeout. The null is passed in this case. |
+| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. Some clients may not provide any timeout. The null is passed in this case. |
 | owner |  `string` &#124; `null`|  Owner of the lock as specified by client. |
 
 **Returns:** `Promise`<[LockResult](ITHit.WebDAV.Server.Class2.LockResult)>
@@ -138,7 +138,7 @@ ___
 
 ▸ **refreshLock**(token: *`string`*, requestedTimeOut: * `number` &#124; `null`*): `Promise`<[RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)>
 
-*Defined in Class2/ILock.ts:76*
+*Defined in Class2/ILock.ts:74*
 
 
 Updates lock timeout information on this item.
@@ -182,7 +182,7 @@ This method is called when WebDAV client wants to modify (usually prolong) timeo
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | token | `string` |  Lock token. |
-| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. TimeSpan.maxValue means infinity lock that never expires. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. |
+| requestedTimeOut |  `number` &#124; `null`|  Lock timeout which was requested by client. Note that your server can ignore this parameter and set timeout that is different from the one requested by client. |
 
 **Returns:** `Promise`<[RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)>
 that contains information about the lock including timeout that was actually set.
@@ -194,7 +194,7 @@ ___
 
 ▸ **unlock**(lockToken: *`string`*): `Promise`<`void`>
 
-*Defined in Class2/ILock.ts:89*
+*Defined in Class2/ILock.ts:87*
 
 
 Removes lock with the specified token from this item.

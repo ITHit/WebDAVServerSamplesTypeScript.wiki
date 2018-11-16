@@ -44,7 +44,7 @@ Initializes a new instance of the RefreshLockResult class.
 | ------ | ------ | ------ |
 | level | [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) |  Determines whether lock is shared. |
 | isDeep | `boolean` |  Indicates whether a lock is enforceable on the subtree. |
-| timeOut | `number` |  Timeout value. TimeSpan.MaxValue means 'never'. |
+| timeOut | `number` |  Timeout value. |
 | owner | `string` |  Principal taking out a lock. |
 
 **Returns:** [RefreshLockResult](ITHit.WebDAV.Server.Class2.RefreshLockResult)

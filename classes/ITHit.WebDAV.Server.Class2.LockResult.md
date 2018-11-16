@@ -41,7 +41,7 @@ Initializes a new instance of the LockResult class.
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | token | `string` |  Lock token associated with a lock. |
-| timeOut | `number` |  Timeout value. TimeSpan.MaxValue means 'never'. |
+| timeOut | `number` |  Timeout value. |
 
 **Returns:** [LockResult](ITHit.WebDAV.Server.Class2.LockResult)
 
