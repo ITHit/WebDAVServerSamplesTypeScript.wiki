@@ -15,8 +15,10 @@ Implemented on files and folders to report upload progress.
 
 This interface should be implemented on files that can provide upload progress information to client application. Optionally it can be implemented on folder items.
 
-This interface should be implemented on files that can provide upload progress information to client application. Optionally it can be implemented on folder items.  
-The client application requests upload progress If connection was broken (paused) and client would like to restore upload. Client will submit upload-progress request to get number of bytes successfully saved on server side and will start the upload from the next byte.  
+This interface should be implemented on files that can provide upload progress information to client application. Optionally it can be implemented on folder items.
+
+The client application requests upload progress If connection was broken (paused) and client would like to restore upload. Client will submit upload-progress request to get number of bytes successfully saved on server side and will start the upload from the next byte.
+
 To check if folder or file supports upload-progress report and resumable upload feature the client application will submit OPTIONS request to that item. If the item implements IUploadProgress interface Engine will add 'resumable-upload' token to DAV response header. See example below.
 
 To get information about file upload progress client will submit REPORT request to that file with upload progress type. The Engine will call [getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress) method in this case. You will return an [IEnumerable\`1](System.Collections.Generic.IEnumerable%601) that contains single item (this file implementing [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload) ) from [getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress) method implementation. The engine will extract necessary info from the returned [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload) interface and return it to client. The response will contain XML with information about upload progress for the requested file: url of the file, number or bytes uploaded, total size of the file and time when last save operation occurred.
@@ -55,7 +57,7 @@ If item does not support upload-progress report and server is based on IT Hit We
 
 ▸ **getUploadProgress**(): [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]
 
-*Defined in ResumableUpload/IUploadProgress.ts:58*
+*Defined in ResumableUpload/IUploadProgress.ts:60*
 
 
 Gets IEnumerable with items that are being uploaded to this item subtree.
