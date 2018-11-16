@@ -26,9 +26,7 @@
       - [IContent](ITHit.WebDAV.Server.IContent)
       - [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)
       - [IItemCollection](ITHit.WebDAV.Server.IItemCollection)
-      - **[Logger](ITHit.WebDAV.Server.Logger)**
       - [MultistatusException](ITHit.WebDAV.Server.MultistatusException)
-      - **[Paging](ITHit.WebDAV.Server.Paging)**
       - [PropertyName](ITHit.WebDAV.Server.PropertyName)
       - [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
       - **[ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)**
