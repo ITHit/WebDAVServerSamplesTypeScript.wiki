@@ -9,7 +9,7 @@ Represents HTTP response.
 
  *__remarks__*: 
 
-Usually you do not have to implement this interfaces if you host your server in ASP.NET/IIS or in HttpListener as [DavContextBase](ITHit.WebDAV.Server.DavContextBase) provides overloaded constructors optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can implement this interface if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+You can implement this interface if you host your server in any environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
  
 
 
@@ -56,7 +56,7 @@ Usually you do not have to implement this interfaces if you host your server in 
 
 ⊕ **new DavResponse**(res: *`ServerResponse`*): [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
 
-*Defined in Extensibility/DavResponse.ts:89*
+*Defined in Extensibility/DavResponse.ts:86*
 
 **Parameters:**
 
@@ -76,7 +76,7 @@ ___
 
 **● nativeResponce**: *`ServerResponse`*
 
-*Defined in Extensibility/DavResponse.ts:67*
+*Defined in Extensibility/DavResponse.ts:64*
 
 ___
 <a id="outputbuffer"></a>
@@ -85,7 +85,7 @@ ___
 
 **● outputBuffer**: *`string`* = ""
 
-*Defined in Extensibility/DavResponse.ts:65*
+*Defined in Extensibility/DavResponse.ts:62*
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 setcontentLength(value: *`number`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:54*
+*Defined in Extensibility/DavResponse.ts:51*
 
 
 Sets the content length of the output stream.
@@ -124,7 +124,7 @@ ___
 
 setcontentType(value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:22*
+*Defined in Extensibility/DavResponse.ts:19*
 
 
 Sets the HTTP MIME type of the output stream.
@@ -151,7 +151,7 @@ ___
 
 getisClientConnected(): `boolean`
 
-*Defined in Extensibility/DavResponse.ts:62*
+*Defined in Extensibility/DavResponse.ts:59*
 
 
 Gets a valus indicating whether client is still connected.
@@ -174,11 +174,11 @@ ___
 
 getstatusCode(): `number`setstatusCode(value: *`number`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:26*
+*Defined in Extensibility/DavResponse.ts:23*
 
 **Returns:** `number`
 
-*Defined in Extensibility/DavResponse.ts:30*
+*Defined in Extensibility/DavResponse.ts:27*
 
 **Parameters:**
 
@@ -195,11 +195,11 @@ ___
 
 getstatusMessage(): `string`setstatusMessage(value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:42*
+*Defined in Extensibility/DavResponse.ts:39*
 
 **Returns:** `string`
 
-*Defined in Extensibility/DavResponse.ts:46*
+*Defined in Extensibility/DavResponse.ts:43*
 
 **Parameters:**
 
@@ -216,11 +216,11 @@ ___
 
 getwritable(): `boolean`setwritable(value: *`boolean`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:34*
+*Defined in Extensibility/DavResponse.ts:31*
 
 **Returns:** `boolean`
 
-*Defined in Extensibility/DavResponse.ts:38*
+*Defined in Extensibility/DavResponse.ts:35*
 
 **Parameters:**
 
@@ -240,7 +240,7 @@ ___
 
 ▸ **addHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:103*
+*Defined in Extensibility/DavResponse.ts:100*
 
 
 Adds the specified header and value to the HTTP headers for this response.
@@ -262,7 +262,7 @@ ___
 
 ▸ **addToOutputBuffer**(chunk: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:69*
+*Defined in Extensibility/DavResponse.ts:66*
 
 **Parameters:**
 
@@ -279,7 +279,7 @@ ___
 
 ▸ **end**(cb?: * `undefined` &#124; `function`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:77*
+*Defined in Extensibility/DavResponse.ts:74*
 
 **Parameters:**
 
@@ -296,7 +296,7 @@ ___
 
 ▸ **setHeader**(name: *`string`*, value: * `number` &#124; `string` &#124; `string`[]*): `void`
 
-*Defined in Extensibility/DavResponse.ts:94*
+*Defined in Extensibility/DavResponse.ts:91*
 
 **Parameters:**
 
@@ -314,7 +314,7 @@ ___
 
 ▸ **write**(chunk: *`any`*, encoding?: * `undefined` &#124; `string`*, cb?: * `undefined` &#124; `function`*): `boolean`
 
-*Defined in Extensibility/DavResponse.ts:87*
+*Defined in Extensibility/DavResponse.ts:84*
 
 **Parameters:**
 
@@ -333,7 +333,7 @@ ___
 
 ▸ **writeHead**(statusCode: *`number`*, reasonPhrase?: * `undefined` &#124; `string`*, headers?: *`OutgoingHttpHeaders`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:73*
+*Defined in Extensibility/DavResponse.ts:70*
 
 **Parameters:**
 

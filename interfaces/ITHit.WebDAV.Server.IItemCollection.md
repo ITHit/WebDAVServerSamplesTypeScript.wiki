@@ -21,8 +21,6 @@ Base interface for all kinds of folders ([IFolder](ITHit.WebDAV.Server.Class1.IF
 
 ↳  [IFolder](ITHit.WebDAV.Server.Class1.IFolder)
 
-↳  [IPaging](ITHit.WebDAV.Server.Paging.IPaging)
-
 ## Index
 
 ### Properties
@@ -54,7 +52,7 @@ Base interface for all kinds of folders ([IFolder](ITHit.WebDAV.Server.Class1.IF
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[created](ITHit.WebDAV.Server.IHierarchyItem#created)*
 
-*Defined in IHierarchyItem.ts:32*
+*Defined in IHierarchyItem.ts:33*
 
 
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
@@ -69,7 +67,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[modified](ITHit.WebDAV.Server.IHierarchyItem#modified)*
 
-*Defined in IHierarchyItem.ts:39*
+*Defined in IHierarchyItem.ts:40*
 
 
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
@@ -92,7 +90,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[name](ITHit.WebDAV.Server.IHierarchyItem#name)*
 
-*Defined in IHierarchyItem.ts:27*
+*Defined in IHierarchyItem.ts:28*
 
 
 Gets the name of the item in repository.
@@ -107,7 +105,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[path](ITHit.WebDAV.Server.IHierarchyItem#path)*
 
-*Defined in IHierarchyItem.ts:51*
+*Defined in IHierarchyItem.ts:52*
 
 
 Unique item path in the repository relative to storage root.
@@ -131,11 +129,11 @@ ___
 
 ###  copyTo
 
-▸ **copyTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *`Error`*): `void`
+▸ **copyTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, deep: *`boolean`*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `void`
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[copyTo](ITHit.WebDAV.Server.IHierarchyItem#copyto)*
 
-*Defined in IHierarchyItem.ts:77*
+*Defined in IHierarchyItem.ts:78*
 
 
 Creates a copy of this item with a new name in the destination folder.
@@ -183,7 +181,7 @@ A CopyTo method invocation must not copy any locks active on the source item. Ho
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
 | deep | `boolean` |  Indicates whether to copy entire subtree. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). |
+| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  If some items fail to copy but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). |
 
 **Returns:** `void`
 
@@ -192,11 +190,11 @@ ___
 
 ###  delete
 
-▸ **delete**(multistatus: *`Error`*): `Promise`<`void`>
+▸ **delete**(multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `Promise`<`void`>
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[delete](ITHit.WebDAV.Server.IHierarchyItem#delete)*
 
-*Defined in IHierarchyItem.ts:113*
+*Defined in IHierarchyItem.ts:114*
 
 
 Deletes this item.
@@ -232,7 +230,7 @@ Deletes this item.
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| multistatus | `Error` |  If some items fail to delete but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). |
+| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  If some items fail to delete but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). |
 
 **Returns:** `Promise`<`void`>
 
@@ -274,7 +272,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getProperties](ITHit.WebDAV.Server.IHierarchyItem#getproperties)*
 
-*Defined in IHierarchyItem.ts:124*
+*Defined in IHierarchyItem.ts:125*
 
 
 Gets values of all properties or selected properties for this item. If a property does not exist for this hierarchy item then the property value shall not be returned.
@@ -310,7 +308,7 @@ ___
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[getPropertyNames](ITHit.WebDAV.Server.IHierarchyItem#getpropertynames)*
 
-*Defined in IHierarchyItem.ts:132*
+*Defined in IHierarchyItem.ts:133*
 
 
 Gets names of all properties for this item.
@@ -332,11 +330,11 @@ ___
 
 ###  moveTo
 
-▸ **moveTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, multistatus: *`Error`*): `void`
+▸ **moveTo**(destFolder: *[IItemCollection](ITHit.WebDAV.Server.IItemCollection)*, destName: *`string`*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `void`
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[moveTo](ITHit.WebDAV.Server.IHierarchyItem#moveto)*
 
-*Defined in IHierarchyItem.ts:97*
+*Defined in IHierarchyItem.ts:98*
 
 
 Moves this item to the destination folder under a new name.
@@ -381,7 +379,7 @@ If the item is locked the server must not move any locks with the item. However,
 | ------ | ------ | ------ |
 | destFolder | [IItemCollection](ITHit.WebDAV.Server.IItemCollection) |  Destination folder. |
 | destName | `string` |  Name of the destination item. |
-| multistatus | `Error` |  If some items fail to copy but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). |
+| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  If some items fail to copy but operation in whole shall be continued, add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). |
 
 **Returns:** `void`
 
@@ -390,11 +388,11 @@ ___
 
 ###  updateProperties
 
-▸ **updateProperties**(setProps: *[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]*, delProps: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*, multistatus: *`Error`*): `void`
+▸ **updateProperties**(setProps: *[PropertyValue](ITHit.WebDAV.Server.PropertyValue)[]*, delProps: *[PropertyName](ITHit.WebDAV.Server.PropertyName)[]*, multistatus: *[MultistatusException](ITHit.WebDAV.Server.MultistatusException)*): `void`
 
 *Inherited from [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem).[updateProperties](ITHit.WebDAV.Server.IHierarchyItem#updateproperties)*
 
-*Defined in IHierarchyItem.ts:167*
+*Defined in IHierarchyItem.ts:168*
 
 
 Adds, modifies and removes properties for this item.
@@ -446,7 +444,7 @@ The standard requires that request which updates properties is atomic (PROPPATCH
 | ------ | ------ | ------ |
 | setProps | [PropertyValue](ITHit.WebDAV.Server.PropertyValue)[] |  List of properties to be set. |
 | delProps | [PropertyName](ITHit.WebDAV.Server.PropertyName)[] |  List of property names to be removed. Properties that don't exist shall be skipped. |
-| multistatus | `Error` |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). In this case engine will report correct statuses for all properties at least (although this is against standard). |
+| multistatus | [MultistatusException](ITHit.WebDAV.Server.MultistatusException) |  The standard requires this operation to be transactional. If some properties fail to update but there is no possibility to rollback the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) , add information about the error into multistatus using [MultistatusException.addInnerException](ITHit.WebDAV.Server.MultistatusException#addinnerexception). In this case engine will report correct statuses for all properties at least (although this is against standard). |
 
 **Returns:** `void`
 

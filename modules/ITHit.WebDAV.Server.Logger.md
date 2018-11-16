@@ -11,9 +11,5 @@
 
 ## Index
 
-### Classes
-
-* [DefaultLoggerImpl](ITHit.WebDAV.Server.Logger.DefaultLoggerImpl)
-
 ---
 

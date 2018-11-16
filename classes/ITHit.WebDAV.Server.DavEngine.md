@@ -70,7 +70,7 @@ All updates invoked within one request execution shall be inside one transaction
 
 ⊕ **new DavEngine**(): [DavEngine](ITHit.WebDAV.Server.DavEngine)
 
-*Defined in DavEngine.ts:163*
+*Defined in DavEngine.ts:159*
 
 
 Initializes a new instance of the DavEngine class.
@@ -88,7 +88,7 @@ ___
 
 **● calculateContentLength**: *`boolean`*
 
-*Defined in DavEngine.ts:99*
+*Defined in DavEngine.ts:95*
 
 
 Indicates if response content length is calculated. Default is true.
@@ -104,8 +104,6 @@ Indicates if response content length is calculated. Default is true.
 
 If this property is set to true engine will calculate output content length and set [DavResponse.contentLength](ITHit.WebDAV.Server.Extensibility.DavResponse#contentlength) property before returning from [run](ITHit.WebDAV.Server.DavEngine#run) method. If you would like to send chunked responses you must set this property to false.
 
-ASP.NET will send chunked responses only to GET verb if HttpContext.Current.Response.BufferOutput = false and request is HTTP 1.1. Responses to all other verbs will not be chunked.
-
 To send chunked responses from HttpListener you must set this property to false and set HttpListenerContext.Response.SendChunked = true. If SendChunked=false and CalculateContentLength=false than HttpListener will not send any response because the content length will be unknown.
 
 Responses must not include both Content-Length header and Transfer-Encoding: chunked header. If server is sending chunked response client application will not be able to detect content length. Downloading a large file using download manager client will not be able to see the entire content length and evaluate time required for download.
@@ -120,7 +118,7 @@ ___
 
 **● contentEncoding**: *`string`* = "utf-8"
 
-*Defined in DavEngine.ts:134*
+*Defined in DavEngine.ts:130*
 
 
 Gets or sets the HTTP character set of the output stream. Default is UTF-8.
@@ -139,7 +137,7 @@ ___
 
 **● corsAllowedFor**: *`string`*
 
-*Defined in DavEngine.ts:114*
+*Defined in DavEngine.ts:110*
 
 
 Enables or disables CORS.
@@ -197,7 +195,7 @@ ___
 
 **● outputXmlFormatting**: *`boolean`*
 
-*Defined in DavEngine.ts:152*
+*Defined in DavEngine.ts:148*
 
 
 Specifies whether XML written to the output will be formatted. Default is false.
@@ -228,7 +226,7 @@ ___
 
 **● useFullUris**: *`boolean`*
 
-*Defined in DavEngine.ts:140*
+*Defined in DavEngine.ts:136*
 
 
 Specifies whether engine shall use full or relative urls. Default is true.
@@ -252,7 +250,7 @@ ___
 
 ▸ **getAllProp**(): [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
-*Defined in DavEngine.ts:356*
+*Defined in DavEngine.ts:352*
 
 **Returns:** [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
@@ -263,7 +261,7 @@ ___
 
 ▸ **getMethodsThatApplyTo**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `string`[]
 
-*Defined in DavEngine.ts:181*
+*Defined in DavEngine.ts:177*
 
 **Parameters:**
 
@@ -280,7 +278,7 @@ ___
 
 ▸ **getOptionsForItem**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `string`[]
 
-*Defined in DavEngine.ts:202*
+*Defined in DavEngine.ts:198*
 
 **Parameters:**
 
@@ -297,7 +295,7 @@ ___
 
 ▸ **getPropertiesForItem**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): [PropertyName](ITHit.WebDAV.Server.PropertyName)[]
 
-*Defined in DavEngine.ts:371*
+*Defined in DavEngine.ts:367*
 
 **Parameters:**
 
@@ -314,7 +312,7 @@ ___
 
 ▸ **getReportHandler**(name: *`string`*, namespace: *`string`*):  [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler) &#124; `null`
 
-*Defined in DavEngine.ts:383*
+*Defined in DavEngine.ts:379*
 
 **Parameters:**
 
@@ -332,7 +330,7 @@ ___
 
 ▸ **registerMethodHandler**(method: *`string`*, handler: *[IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)*): [IMethodHandler](ITHit.WebDAV.Server.Extensibility.IMethodHandler)
 
-*Defined in DavEngine.ts:216*
+*Defined in DavEngine.ts:212*
 
 
 Registers custom method handler.
@@ -363,7 +361,7 @@ ___
 
 ▸ **registerOptionsHandler**(name: *`string`*, handler: *[IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)*): [IOptionsHandler](ITHit.WebDAV.Server.Extensibility.IOptionsHandler)
 
-*Defined in DavEngine.ts:262*
+*Defined in DavEngine.ts:258*
 
 
 Registers custom options handler.
@@ -394,7 +392,7 @@ ___
 
 ▸ **registerPropertyHandler**(propName: *`string`*, handler: *[IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)*): [IPropertyHandler](ITHit.WebDAV.Server.Extensibility.IPropertyHandler)
 
-*Defined in DavEngine.ts:239*
+*Defined in DavEngine.ts:235*
 
 
 Registers custom property handler.
@@ -425,7 +423,7 @@ ___
 
 ▸ **registerReportHandler**(name: *`string`*, namespace: *`string`*, handler: *[IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)*): [IReportHandler](ITHit.WebDAV.Server.Extensibility.IReportHandler)
 
-*Defined in DavEngine.ts:278*
+*Defined in DavEngine.ts:274*
 
 
 Registers custom report handler.
@@ -457,7 +455,7 @@ ___
 
 ▸ **run**(context: *[DavContextBase](ITHit.WebDAV.Server.DavContextBase)*): `Promise`<`void`>
 
-*Defined in DavEngine.ts:301*
+*Defined in DavEngine.ts:297*
 
 
 Processes WebDAV request and generates WebDAV response.
@@ -486,7 +484,7 @@ ___
 
 ▸ **DisposeSafe**(item: *[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)*): `void`
 
-*Defined in DavEngine.ts:163*
+*Defined in DavEngine.ts:159*
 
 
 

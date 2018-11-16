@@ -19,25 +19,8 @@ You will implement this interface together with [IUploadProgress](ITHit.WebDAV.S
   
 *   Restore broken uploads.
   
-*   Upload from AJAX using POST verb and create upload progress bars. Required in IE 9 and earlier only.
-  
-*   Upload to ASP.NET/IIS-based server files over 2Gb.
-  
-
-The WebDAV Server Engine can process two types of upload requests:
-
-*   Pause/resume uploads.
-  
-*   Restore broken uploads.
-  
-*   Upload from AJAX using POST verb and create upload progress bars. Required in IE 9 and earlier only.
-  
-*   Upload to ASP.NET/IIS-based server files over 2Gb.
-  
 
 To provide information about what segment of a file is being uploaded, the client application will attach optional Content-Range: bytes XXX-XXX/XXX header to PUT request.
-
-Internet Explorer 9 and earlier limitations is unable to randomly read file content and upload content using PUT verb. To overcome this limitation the Engine can process files uploaded using POST verb. Internet Explorer 9 and earlier still can display upload progress submitting upload-progress REPORT request (see [IUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress) interface description for more info).
  
 
 
@@ -69,7 +52,7 @@ Internet Explorer 9 and earlier limitations is unable to randomly read file cont
 
 **● bytesUploaded**: *`number`*
 
-*Defined in ResumableUpload/IResumableUpload.ts:39*
+*Defined in ResumableUpload/IResumableUpload.ts:32*
 
 
 Amount of bytes successfully saved to your storage.
@@ -96,7 +79,7 @@ ___
 
 **● lastChunkSaved**: *`Date`*
 
-*Defined in ResumableUpload/IResumableUpload.ts:29*
+*Defined in ResumableUpload/IResumableUpload.ts:22*
 
 
 The date and time when the last chunk of file was saved in your storage.
@@ -120,7 +103,7 @@ ___
 
 **● totalContentLength**: *`number`*
 
-*Defined in ResumableUpload/IResumableUpload.ts:51*
+*Defined in ResumableUpload/IResumableUpload.ts:44*
 
 
 Total file size that is being uploaded.
@@ -153,7 +136,7 @@ ___
 
 ▸ **cancelUpload**(): `Promise`<`void`>
 
-*Defined in ResumableUpload/IResumableUpload.ts:71*
+*Defined in ResumableUpload/IResumableUpload.ts:64*
 
 
 In this method implementation you can delete partially uploaded file.

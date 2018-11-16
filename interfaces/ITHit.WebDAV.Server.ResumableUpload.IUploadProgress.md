@@ -15,9 +15,9 @@ Implemented on files and folders to report upload progress.
 
 This interface should be implemented on files that can provide upload progress information to client application. Optionally it can be implemented on folder items.
 
-When implementing this interface you may need to configure and module in your web.config file if your WebDAV server is hosted in IIS/ASP.NET.
+When implementing this interface you may need to configure
 
-Usually client application requests upload progress in following cases: If connection was broken (paused) and client would like to restore upload. Client will submit upload-progress request to get number of bytes successfully saved on server side and will start the upload from the next byte. You must add in your web.config to support this scenario if your application is running ASP.NET 2.0 pool. The is not required if you are using ASP.NET 4.0 pool and is ignored if you include it in web.configWhen client application requires information about how much of the uploaded file was processed on server side. Usually this is required by Microsoft Internet Explorer 9 and earlier only. IE 9 and earlier does not have any information about how much of the file was submitted to server. It will submit upload-progress request to update its upload progress bar from time to time. You must add in your web.config to support this scenario.
+Usually client application requests upload progress in following cases: If connection was broken (paused) and client would like to restore upload. Client will submit upload-progress request to get number of bytes successfully saved on server side and will start the upload from the next byte.
 
 To check if folder or file supports upload-progress report and resumable upload feature the client application will submit OPTIONS request to that item. If the item implements IUploadProgress interface Engine will add 'resumable-upload' token to DAV response header. See example below.
 
@@ -57,7 +57,7 @@ If item does not support upload-progress report and server is based on IT Hit We
 
 ▸ **getUploadProgress**(): [IResumableUpload](ITHit.WebDAV.Server.ResumableUpload.IResumableUpload)[]
 
-*Defined in ResumableUpload/IUploadProgress.ts:73*
+*Defined in ResumableUpload/IUploadProgress.ts:66*
 
 
 Gets IEnumerable with items that are being uploaded to this item subtree.

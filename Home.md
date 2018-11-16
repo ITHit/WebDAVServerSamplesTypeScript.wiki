@@ -7,13 +7,7 @@
 * [Class1](ITHit.WebDAV.Server.Class1)
 * [Class2](ITHit.WebDAV.Server.Class2)
 * [Extensibility](ITHit.WebDAV.Server.Extensibility)
-* [Logger](ITHit.WebDAV.Server.Logger)
-* [Paging](ITHit.WebDAV.Server.Paging)
 * [ResumableUpload](ITHit.WebDAV.Server.ResumableUpload)
-
-### Enumerations
-
-* [LogFlagsEnum](ITHit.WebDAV.Server.LogFlagsEnum)
 
 ### Classes
 
@@ -32,7 +26,6 @@
 * [IContent](ITHit.WebDAV.Server.IContent)
 * [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem)
 * [IItemCollection](ITHit.WebDAV.Server.IItemCollection)
-* [ILogger](ITHit.WebDAV.Server.ILogger)
 
 ### Variables
 

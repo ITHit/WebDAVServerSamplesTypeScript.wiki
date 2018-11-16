@@ -19,7 +19,7 @@ Represents an incoming HTTP request.
 
 
  
- *__param__*: Usually you do not have to implement this class if you host your server in ASP.NET/IIS or in HttpListener as there are overloaded constructors of [DavContextBase](ITHit.WebDAV.Server.DavContextBase) optimized for OWIN, for ASP.NET/IIS and for HttpListener. You can derive your class from this class if you host your server in any other environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
+ *__param__*: You can derive your class from this class if you host your server in any environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
  
 
 
@@ -147,7 +147,7 @@ ___
 
 **● body**: *`Buffer`*
 
-*Defined in Extensibility/DavRequest.ts:123*
+*Defined in Extensibility/DavRequest.ts:120*
 
 ___
 <a id="connection"></a>
@@ -228,7 +228,7 @@ ___
 **● protocol**: * `undefined` &#124; `string`
 *
 
-*Defined in Extensibility/DavRequest.ts:125*
+*Defined in Extensibility/DavRequest.ts:122*
 
 ___
 <a id="rawheaders"></a>
@@ -352,7 +352,7 @@ ___
 
 *Overrides IncomingMessage.url*
 
-*Defined in Extensibility/DavRequest.ts:116*
+*Defined in Extensibility/DavRequest.ts:113*
 
 ___
 <a id="defaultmaxlisteners"></a>
@@ -375,7 +375,7 @@ ___
 
 getapplicationPath(): `string`
 
-*Defined in Extensibility/DavRequest.ts:50*
+*Defined in Extensibility/DavRequest.ts:47*
 
 
 Gets virtual application root path on the server.
@@ -396,7 +396,7 @@ ___
 
 getclientLockTokens(): `string`[]
 
-*Defined in Extensibility/DavRequest.ts:81*
+*Defined in Extensibility/DavRequest.ts:78*
 
 
 Gets a list of lock tokens submitted by client.
@@ -424,7 +424,7 @@ ___
 
 gethttpMethod(): `string`
 
-*Defined in Extensibility/DavRequest.ts:58*
+*Defined in Extensibility/DavRequest.ts:55*
 
 
 Gets the HTTP method specified by the client.
@@ -445,7 +445,7 @@ ___
 
 getparsedUrl(): `string`
 
-*Defined in Extensibility/DavRequest.ts:118*
+*Defined in Extensibility/DavRequest.ts:115*
 
 **Returns:** `string`
 
@@ -456,7 +456,7 @@ ___
 
 getrawUrl(): `string`
 
-*Defined in Extensibility/DavRequest.ts:34*
+*Defined in Extensibility/DavRequest.ts:31*
 
 
 Gets information about the URL of the current request.
@@ -477,7 +477,7 @@ ___
 
 geturlPrefix(): `string`
 
-*Defined in Extensibility/DavRequest.ts:42*
+*Defined in Extensibility/DavRequest.ts:39*
 
 
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
@@ -498,7 +498,7 @@ ___
 
 getuserAgent(): `string`
 
-*Defined in Extensibility/DavRequest.ts:66*
+*Defined in Extensibility/DavRequest.ts:63*
 
 
 Gets the User-Agent header.
@@ -831,7 +831,7 @@ ___
 
 ▸ **getContentRange**():  `object` &#124; `null`
 
-*Defined in Extensibility/DavRequest.ts:218*
+*Defined in Extensibility/DavRequest.ts:215*
 
 **Returns:**  `object` &#124; `null`
 
@@ -842,7 +842,7 @@ ___
 
 ▸ **getDepth**(defaultDepth?: *`Depth`*): `Depth`
 
-*Defined in Extensibility/DavRequest.ts:168*
+*Defined in Extensibility/DavRequest.ts:165*
 
 **Parameters:**
 
@@ -859,7 +859,7 @@ ___
 
 ▸ **getDestination**(): `string`
 
-*Defined in Extensibility/DavRequest.ts:207*
+*Defined in Extensibility/DavRequest.ts:204*
 
 **Returns:** `string`
 
@@ -870,7 +870,7 @@ ___
 
 ▸ **getHeaderValue**(name: *`string`*): `string`
 
-*Defined in Extensibility/DavRequest.ts:128*
+*Defined in Extensibility/DavRequest.ts:125*
 
 **Parameters:**
 
@@ -902,7 +902,7 @@ ___
 
 ▸ **getOverwrite**(): `boolean`
 
-*Defined in Extensibility/DavRequest.ts:139*
+*Defined in Extensibility/DavRequest.ts:136*
 
 **Returns:** `boolean`
 
@@ -913,7 +913,7 @@ ___
 
 ▸ **getRange**():  `Range` &#124; `null`
 
-*Defined in Extensibility/DavRequest.ts:189*
+*Defined in Extensibility/DavRequest.ts:186*
 
 **Returns:**  `Range` &#124; `null`
 
@@ -924,7 +924,7 @@ ___
 
 ▸ **getXmlContent**(engine: *[DavEngine](ITHit.WebDAV.Server.DavEngine)*):  `Document` &#124; `null`
 
-*Defined in Extensibility/DavRequest.ts:145*
+*Defined in Extensibility/DavRequest.ts:142*
 
 **Parameters:**
 
@@ -1743,7 +1743,7 @@ ___
 
 ▸ **trimToken**(s: *`string`*): `string`
 
-*Defined in Extensibility/DavRequest.ts:232*
+*Defined in Extensibility/DavRequest.ts:229*
 
 **Parameters:**
 
