@@ -2,12 +2,9 @@
 
 # Interface: IResumableUpload
 
-
 Implemented by a file that supports updating parts of its content.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -22,7 +19,6 @@ You will implement this interface together with [IUploadProgress](ITHit.WebDAV.S
 
 To provide information about what segment of a file is being uploaded, the client application will attach optional Content-Range: bytes XXX-XXX/XXX header to PUT request.
  
-
 
 ## Hierarchy
 
@@ -54,12 +50,9 @@ To provide information about what segment of a file is being uploaded, the clien
 
 *Defined in ResumableUpload/IResumableUpload.ts:32*
 
-
 Amount of bytes successfully saved to your storage.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -70,8 +63,6 @@ Client will use value returned by this property to restore broken upload. This v
 Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress).
  
 
-
-
 ___
 <a id="lastchunksaved"></a>
 
@@ -81,20 +72,15 @@ ___
 
 *Defined in ResumableUpload/IResumableUpload.ts:22*
 
-
 The date and time when the last chunk of file was saved in your storage.
 
 ###
-
-
 
  *__remarks__*: 
 
   
 Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress).
  
-
-
 
 ___
 <a id="totalcontentlength"></a>
@@ -105,12 +91,9 @@ ___
 
 *Defined in ResumableUpload/IResumableUpload.ts:44*
 
-
 Total file size that is being uploaded.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -119,12 +102,9 @@ Total file size that is being uploaded.
 This value is passed to [IContent.write](ITHit.WebDAV.Server.IContent#write) method. Usually AJAX/HTML based clients will use value returned by this property to display upload progress. Requested by the Engine during a call to [IUploadProgress.getUploadProgress](ITHit.WebDAV.Server.ResumableUpload.IUploadProgress#getuploadprogress)
  
 
-
  
  *__returns__*: Total file size in bytes.
  
-
-
 
 ___
 
@@ -138,12 +118,9 @@ ___
 
 *Defined in ResumableUpload/IResumableUpload.ts:64*
 
-
 In this method implementation you can delete partially uploaded file.
 
 #####
-
-
 
  *__remarks__*: 
 
@@ -154,27 +131,21 @@ Often during long-continued upload you will keep the old file content to be retu
 If the item was automatically checked-out by the Engine when upload started it will be automatically checked-in by the Engine after this call.
  
 
-
  
  *__throws__*: [LockedException](ITHit.WebDAV.Server.Class2.lockedException) This folder was locked. Client did not provide the lock token.
  
-
 
  
  *__throws__*: [NeedPrivilegesException](ITHit.WebDAV.Server.Acl.NeedPrivilegesException) The user doesn't have enough privileges.
  
 
-
  
  *__throws__*: [InsufficientStorageException](ITHit.WebDAV.Server.Quota.InsufficientStorageException) Quota limit is reached.
  
 
-
  
  *__throws__*: [DavException](ITHit.WebDAV.Server.DavException) In other cases.
  
-
-
 
 **Returns:** `Promise`<`void`>
 

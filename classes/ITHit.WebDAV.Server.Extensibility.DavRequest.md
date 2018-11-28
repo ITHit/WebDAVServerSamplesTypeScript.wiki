@@ -2,26 +2,19 @@
 
 # Class: DavRequest
 
-
 Represents an incoming HTTP request.
-
-
 
  *__remarks__*: 
 
-
  
-
 
  
  *__param__*: [clientLockTokens](ITHit.WebDAV.Server.Extensibility.DavRequest#clientlocktokens) property provides access to the lock tokens send by WebDAV client. Before modifying locked WebDAV Class 2 server items you must check if client provided necessary lock token.
  
 
-
  
  *__param__*: You can derive your class from this class if you host your server in any environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
  
-
 
 ## Hierarchy
 
@@ -127,7 +120,7 @@ Represents an incoming HTTP request.
 
 *Overrides Readable.__constructor*
 
-*Defined in node_modules/@types/node/index.d.ts:1247*
+*Defined in node_modules/@types/node/index.d.ts:1256*
 
 **Parameters:**
 
@@ -158,7 +151,7 @@ ___
 
 *Inherited from IncomingMessage.connection*
 
-*Defined in node_modules/@types/node/index.d.ts:1253*
+*Defined in node_modules/@types/node/index.d.ts:1262*
 
 ___
 <a id="headers"></a>
@@ -169,7 +162,7 @@ ___
 
 *Inherited from IncomingMessage.headers*
 
-*Defined in node_modules/@types/node/index.d.ts:1254*
+*Defined in node_modules/@types/node/index.d.ts:1263*
 
 ___
 <a id="httpversion"></a>
@@ -180,7 +173,7 @@ ___
 
 *Inherited from IncomingMessage.httpVersion*
 
-*Defined in node_modules/@types/node/index.d.ts:1250*
+*Defined in node_modules/@types/node/index.d.ts:1259*
 
 ___
 <a id="httpversionmajor"></a>
@@ -191,7 +184,7 @@ ___
 
 *Inherited from IncomingMessage.httpVersionMajor*
 
-*Defined in node_modules/@types/node/index.d.ts:1251*
+*Defined in node_modules/@types/node/index.d.ts:1260*
 
 ___
 <a id="httpversionminor"></a>
@@ -202,7 +195,7 @@ ___
 
 *Inherited from IncomingMessage.httpVersionMinor*
 
-*Defined in node_modules/@types/node/index.d.ts:1252*
+*Defined in node_modules/@types/node/index.d.ts:1261*
 
 ___
 <a id="method"></a>
@@ -214,11 +207,9 @@ ___
 
 *Inherited from IncomingMessage.method*
 
-*Defined in node_modules/@types/node/index.d.ts:1262*
-
+*Defined in node_modules/@types/node/index.d.ts:1271*
 
 Only valid for request obtained from http.Server.
-
 
 ___
 <a id="protocol"></a>
@@ -239,7 +230,7 @@ ___
 
 *Inherited from IncomingMessage.rawHeaders*
 
-*Defined in node_modules/@types/node/index.d.ts:1255*
+*Defined in node_modules/@types/node/index.d.ts:1264*
 
 ___
 <a id="rawtrailers"></a>
@@ -250,7 +241,7 @@ ___
 
 *Inherited from IncomingMessage.rawTrailers*
 
-*Defined in node_modules/@types/node/index.d.ts:1257*
+*Defined in node_modules/@types/node/index.d.ts:1266*
 
 ___
 <a id="readable"></a>
@@ -261,7 +252,7 @@ ___
 
 *Inherited from Readable.readable*
 
-*Defined in node_modules/@types/node/index.d.ts:6495*
+*Defined in node_modules/@types/node/index.d.ts:6870*
 
 ___
 <a id="readablehighwatermark"></a>
@@ -272,7 +263,7 @@ ___
 
 *Inherited from Readable.readableHighWaterMark*
 
-*Defined in node_modules/@types/node/index.d.ts:6496*
+*Defined in node_modules/@types/node/index.d.ts:6871*
 
 ___
 <a id="readablelength"></a>
@@ -283,7 +274,7 @@ ___
 
 *Inherited from Readable.readableLength*
 
-*Defined in node_modules/@types/node/index.d.ts:6497*
+*Defined in node_modules/@types/node/index.d.ts:6872*
 
 ___
 <a id="socket"></a>
@@ -294,7 +285,7 @@ ___
 
 *Inherited from IncomingMessage.socket*
 
-*Defined in node_modules/@types/node/index.d.ts:1275*
+*Defined in node_modules/@types/node/index.d.ts:1284*
 
 ___
 <a id="statuscode"></a>
@@ -306,11 +297,9 @@ ___
 
 *Inherited from IncomingMessage.statusCode*
 
-*Defined in node_modules/@types/node/index.d.ts:1270*
-
+*Defined in node_modules/@types/node/index.d.ts:1279*
 
 Only valid for response obtained from http.ClientRequest.
-
 
 ___
 <a id="statusmessage"></a>
@@ -322,11 +311,9 @@ ___
 
 *Inherited from IncomingMessage.statusMessage*
 
-*Defined in node_modules/@types/node/index.d.ts:1274*
-
+*Defined in node_modules/@types/node/index.d.ts:1283*
 
 Only valid for response obtained from http.ClientRequest.
-
 
 ___
 <a id="trailers"></a>
@@ -337,7 +324,7 @@ ___
 
 *Inherited from IncomingMessage.trailers*
 
-*Defined in node_modules/@types/node/index.d.ts:1256*
+*Defined in node_modules/@types/node/index.d.ts:1265*
 
 #### Type declaration
 
@@ -363,7 +350,7 @@ ___
 
 *Inherited from EventEmitter.defaultMaxListeners*
 
-*Defined in node_modules/@types/node/index.d.ts:1080*
+*Defined in node_modules/@types/node/index.d.ts:1089*
 
 ___
 
@@ -377,15 +364,11 @@ getapplicationPath(): `string`
 
 *Defined in Extensibility/DavRequest.ts:47*
 
-
 Gets virtual application root path on the server.
-
 
  
  *__value__*: The virtual path of the current application.
  
-
-
 
 **Returns:** `string`
 
@@ -398,22 +381,16 @@ getclientLockTokens(): `string`[]
 
 *Defined in Extensibility/DavRequest.ts:78*
 
-
 Gets a list of lock tokens submitted by client.
-
 
  
  *__value__*: StringCollection object containing collection of lock tokens submitted by client.
  
 
-
-
  *__remarks__*: 
 
 ClientLockTokens property provides access to the list of lock tokens submitted by client. These lock tokens were generated during the call to your [ILock.lock](ITHit.WebDAV.Server.Class2.ILock#lock) method implementation, associated with the item and returned to client. When WebDAV client is modifying any server item it sends back to server the list of lock tokens. In your WebDAV server Class 2 implementation before modifying any locked items you must check if WebDAV client provided necessary lock token.
  
-
-
 
 **Returns:** `string`[]
 
@@ -426,15 +403,11 @@ gethttpMethod(): `string`
 
 *Defined in Extensibility/DavRequest.ts:55*
 
-
 Gets the HTTP method specified by the client.
-
 
  
  *__value__*: A String that contains the method used in the request.
  
-
-
 
 **Returns:** `string`
 
@@ -458,15 +431,11 @@ getrawUrl(): `string`
 
 *Defined in Extensibility/DavRequest.ts:31*
 
-
 Gets information about the URL of the current request.
-
 
  
  *__value__*: Url, like /somefolder/?query
  
-
-
 
 **Returns:** `string`
 
@@ -479,15 +448,11 @@ geturlPrefix(): `string`
 
 *Defined in Extensibility/DavRequest.ts:39*
 
-
 Gets concatenated request scheme, host and port, like: [http://www.ithit.com:8080](http://www.ithit.com:8080)
-
 
  
  *__value__*: Concatenated scheme, host and port.
  
-
-
 
 **Returns:** `string`
 
@@ -500,15 +465,11 @@ getuserAgent(): `string`
 
 *Defined in Extensibility/DavRequest.ts:63*
 
-
 Gets the User-Agent header.
-
 
  
  *__value__*: A string representing User-Agent header.
  
-
-
 
 **Returns:** `string`
 
@@ -524,7 +485,7 @@ ___
 
 *Inherited from Readable.[Symbol.asyncIterator]*
 
-*Defined in node_modules/@types/node/index.d.ts:6570*
+*Defined in node_modules/@types/node/index.d.ts:6945*
 
 **Returns:** `AsyncIterableIterator`<`any`>
 
@@ -537,7 +498,7 @@ ___
 
 *Inherited from Readable._destroy*
 
-*Defined in node_modules/@types/node/index.d.ts:6509*
+*Defined in node_modules/@types/node/index.d.ts:6884*
 
 **Parameters:**
 
@@ -557,7 +518,7 @@ ___
 
 *Inherited from Readable._read*
 
-*Defined in node_modules/@types/node/index.d.ts:6499*
+*Defined in node_modules/@types/node/index.d.ts:6874*
 
 **Parameters:**
 
@@ -588,8 +549,7 @@ ___
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6521*
-
+*Defined in node_modules/@types/node/index.d.ts:6896*
 
 Event emitter The defined events on documents including:
 
@@ -598,7 +558,6 @@ Event emitter The defined events on documents including:
 3.  end
 4.  readable
 5.  error
-
 
 **Parameters:**
 
@@ -613,7 +572,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6522*
+*Defined in node_modules/@types/node/index.d.ts:6897*
 
 **Parameters:**
 
@@ -628,7 +587,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6523*
+*Defined in node_modules/@types/node/index.d.ts:6898*
 
 **Parameters:**
 
@@ -643,7 +602,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6524*
+*Defined in node_modules/@types/node/index.d.ts:6899*
 
 **Parameters:**
 
@@ -658,7 +617,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6525*
+*Defined in node_modules/@types/node/index.d.ts:6900*
 
 **Parameters:**
 
@@ -673,7 +632,7 @@ Event emitter The defined events on documents including:
 
 *Overrides EventEmitter.addListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6526*
+*Defined in node_modules/@types/node/index.d.ts:6901*
 
 **Parameters:**
 
@@ -695,7 +654,7 @@ ___
 
 *Overrides Readable.destroy*
 
-*Defined in node_modules/@types/node/index.d.ts:1276*
+*Defined in node_modules/@types/node/index.d.ts:1285*
 
 **Parameters:**
 
@@ -726,7 +685,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6528*
+*Defined in node_modules/@types/node/index.d.ts:6903*
 
 **Parameters:**
 
@@ -740,7 +699,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6529*
+*Defined in node_modules/@types/node/index.d.ts:6904*
 
 **Parameters:**
 
@@ -755,7 +714,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6530*
+*Defined in node_modules/@types/node/index.d.ts:6905*
 
 **Parameters:**
 
@@ -769,7 +728,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6531*
+*Defined in node_modules/@types/node/index.d.ts:6906*
 
 **Parameters:**
 
@@ -783,7 +742,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6532*
+*Defined in node_modules/@types/node/index.d.ts:6907*
 
 **Parameters:**
 
@@ -798,7 +757,7 @@ ___
 
 *Overrides EventEmitter.emit*
 
-*Defined in node_modules/@types/node/index.d.ts:6533*
+*Defined in node_modules/@types/node/index.d.ts:6908*
 
 **Parameters:**
 
@@ -820,7 +779,7 @@ ___
 
 *Overrides EventEmitter.eventNames*
 
-*Defined in node_modules/@types/node/index.d.ts:1095*
+*Defined in node_modules/@types/node/index.d.ts:1104*
 
 **Returns:** `Array`< `string` &#124; `symbol`>
 
@@ -891,7 +850,7 @@ ___
 
 *Overrides EventEmitter.getMaxListeners*
 
-*Defined in node_modules/@types/node/index.d.ts:1091*
+*Defined in node_modules/@types/node/index.d.ts:1100*
 
 **Returns:** `number`
 
@@ -943,7 +902,7 @@ ___
 
 *Inherited from Readable.isPaused*
 
-*Defined in node_modules/@types/node/index.d.ts:6504*
+*Defined in node_modules/@types/node/index.d.ts:6879*
 
 **Returns:** `boolean`
 
@@ -958,7 +917,7 @@ ___
 
 *Overrides EventEmitter.listenerCount*
 
-*Defined in node_modules/@types/node/index.d.ts:1096*
+*Defined in node_modules/@types/node/index.d.ts:1105*
 
 **Parameters:**
 
@@ -979,7 +938,7 @@ ___
 
 *Overrides EventEmitter.listeners*
 
-*Defined in node_modules/@types/node/index.d.ts:1092*
+*Defined in node_modules/@types/node/index.d.ts:1101*
 
 **Parameters:**
 
@@ -1000,7 +959,7 @@ ___
 
 *Overrides EventEmitter.off*
 
-*Defined in node_modules/@types/node/index.d.ts:1088*
+*Defined in node_modules/@types/node/index.d.ts:1097*
 
 **Parameters:**
 
@@ -1032,7 +991,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6535*
+*Defined in node_modules/@types/node/index.d.ts:6910*
 
 **Parameters:**
 
@@ -1047,7 +1006,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6536*
+*Defined in node_modules/@types/node/index.d.ts:6911*
 
 **Parameters:**
 
@@ -1062,7 +1021,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6537*
+*Defined in node_modules/@types/node/index.d.ts:6912*
 
 **Parameters:**
 
@@ -1077,7 +1036,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6538*
+*Defined in node_modules/@types/node/index.d.ts:6913*
 
 **Parameters:**
 
@@ -1092,7 +1051,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6539*
+*Defined in node_modules/@types/node/index.d.ts:6914*
 
 **Parameters:**
 
@@ -1107,7 +1066,7 @@ ___
 
 *Overrides EventEmitter.on*
 
-*Defined in node_modules/@types/node/index.d.ts:6540*
+*Defined in node_modules/@types/node/index.d.ts:6915*
 
 **Parameters:**
 
@@ -1139,7 +1098,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6542*
+*Defined in node_modules/@types/node/index.d.ts:6917*
 
 **Parameters:**
 
@@ -1154,7 +1113,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6543*
+*Defined in node_modules/@types/node/index.d.ts:6918*
 
 **Parameters:**
 
@@ -1169,7 +1128,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6544*
+*Defined in node_modules/@types/node/index.d.ts:6919*
 
 **Parameters:**
 
@@ -1184,7 +1143,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6545*
+*Defined in node_modules/@types/node/index.d.ts:6920*
 
 **Parameters:**
 
@@ -1199,7 +1158,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6546*
+*Defined in node_modules/@types/node/index.d.ts:6921*
 
 **Parameters:**
 
@@ -1214,7 +1173,7 @@ ___
 
 *Overrides EventEmitter.once*
 
-*Defined in node_modules/@types/node/index.d.ts:6547*
+*Defined in node_modules/@types/node/index.d.ts:6922*
 
 **Parameters:**
 
@@ -1234,7 +1193,7 @@ ___
 
 *Inherited from Readable.pause*
 
-*Defined in node_modules/@types/node/index.d.ts:6502*
+*Defined in node_modules/@types/node/index.d.ts:6877*
 
 **Returns:** `this`
 
@@ -1247,7 +1206,7 @@ ___
 
 *Inherited from internal.pipe*
 
-*Defined in node_modules/@types/node/index.d.ts:6480*
+*Defined in node_modules/@types/node/index.d.ts:6855*
 
 **Type parameters:**
 
@@ -1282,7 +1241,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6549*
+*Defined in node_modules/@types/node/index.d.ts:6924*
 
 **Parameters:**
 
@@ -1297,7 +1256,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6550*
+*Defined in node_modules/@types/node/index.d.ts:6925*
 
 **Parameters:**
 
@@ -1312,7 +1271,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6551*
+*Defined in node_modules/@types/node/index.d.ts:6926*
 
 **Parameters:**
 
@@ -1327,7 +1286,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6552*
+*Defined in node_modules/@types/node/index.d.ts:6927*
 
 **Parameters:**
 
@@ -1342,7 +1301,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6553*
+*Defined in node_modules/@types/node/index.d.ts:6928*
 
 **Parameters:**
 
@@ -1357,7 +1316,7 @@ ___
 
 *Overrides EventEmitter.prependListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6554*
+*Defined in node_modules/@types/node/index.d.ts:6929*
 
 **Parameters:**
 
@@ -1389,7 +1348,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6556*
+*Defined in node_modules/@types/node/index.d.ts:6931*
 
 **Parameters:**
 
@@ -1404,7 +1363,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6557*
+*Defined in node_modules/@types/node/index.d.ts:6932*
 
 **Parameters:**
 
@@ -1419,7 +1378,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6558*
+*Defined in node_modules/@types/node/index.d.ts:6933*
 
 **Parameters:**
 
@@ -1434,7 +1393,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6559*
+*Defined in node_modules/@types/node/index.d.ts:6934*
 
 **Parameters:**
 
@@ -1449,7 +1408,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6560*
+*Defined in node_modules/@types/node/index.d.ts:6935*
 
 **Parameters:**
 
@@ -1464,7 +1423,7 @@ ___
 
 *Overrides EventEmitter.prependOnceListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6561*
+*Defined in node_modules/@types/node/index.d.ts:6936*
 
 **Parameters:**
 
@@ -1484,7 +1443,7 @@ ___
 
 *Inherited from Readable.push*
 
-*Defined in node_modules/@types/node/index.d.ts:6508*
+*Defined in node_modules/@types/node/index.d.ts:6883*
 
 **Parameters:**
 
@@ -1506,7 +1465,7 @@ ___
 
 *Overrides EventEmitter.rawListeners*
 
-*Defined in node_modules/@types/node/index.d.ts:1093*
+*Defined in node_modules/@types/node/index.d.ts:1102*
 
 **Parameters:**
 
@@ -1525,7 +1484,7 @@ ___
 
 *Inherited from Readable.read*
 
-*Defined in node_modules/@types/node/index.d.ts:6500*
+*Defined in node_modules/@types/node/index.d.ts:6875*
 
 **Parameters:**
 
@@ -1546,7 +1505,7 @@ ___
 
 *Overrides EventEmitter.removeAllListeners*
 
-*Defined in node_modules/@types/node/index.d.ts:1089*
+*Defined in node_modules/@types/node/index.d.ts:1098*
 
 **Parameters:**
 
@@ -1577,7 +1536,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6563*
+*Defined in node_modules/@types/node/index.d.ts:6938*
 
 **Parameters:**
 
@@ -1592,7 +1551,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6564*
+*Defined in node_modules/@types/node/index.d.ts:6939*
 
 **Parameters:**
 
@@ -1607,7 +1566,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6565*
+*Defined in node_modules/@types/node/index.d.ts:6940*
 
 **Parameters:**
 
@@ -1622,7 +1581,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6566*
+*Defined in node_modules/@types/node/index.d.ts:6941*
 
 **Parameters:**
 
@@ -1637,7 +1596,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6567*
+*Defined in node_modules/@types/node/index.d.ts:6942*
 
 **Parameters:**
 
@@ -1652,7 +1611,7 @@ ___
 
 *Overrides EventEmitter.removeListener*
 
-*Defined in node_modules/@types/node/index.d.ts:6568*
+*Defined in node_modules/@types/node/index.d.ts:6943*
 
 **Parameters:**
 
@@ -1672,7 +1631,7 @@ ___
 
 *Inherited from Readable.resume*
 
-*Defined in node_modules/@types/node/index.d.ts:6503*
+*Defined in node_modules/@types/node/index.d.ts:6878*
 
 **Returns:** `this`
 
@@ -1685,7 +1644,7 @@ ___
 
 *Inherited from Readable.setEncoding*
 
-*Defined in node_modules/@types/node/index.d.ts:6501*
+*Defined in node_modules/@types/node/index.d.ts:6876*
 
 **Parameters:**
 
@@ -1706,7 +1665,7 @@ ___
 
 *Overrides EventEmitter.setMaxListeners*
 
-*Defined in node_modules/@types/node/index.d.ts:1090*
+*Defined in node_modules/@types/node/index.d.ts:1099*
 
 **Parameters:**
 
@@ -1725,7 +1684,7 @@ ___
 
 *Inherited from IncomingMessage.setTimeout*
 
-*Defined in node_modules/@types/node/index.d.ts:1258*
+*Defined in node_modules/@types/node/index.d.ts:1267*
 
 **Parameters:**
 
@@ -1762,7 +1721,7 @@ ___
 
 *Inherited from Readable.unpipe*
 
-*Defined in node_modules/@types/node/index.d.ts:6505*
+*Defined in node_modules/@types/node/index.d.ts:6880*
 
 **Parameters:**
 
@@ -1781,7 +1740,7 @@ ___
 
 *Inherited from Readable.unshift*
 
-*Defined in node_modules/@types/node/index.d.ts:6506*
+*Defined in node_modules/@types/node/index.d.ts:6881*
 
 **Parameters:**
 
@@ -1800,7 +1759,7 @@ ___
 
 *Inherited from Readable.wrap*
 
-*Defined in node_modules/@types/node/index.d.ts:6507*
+*Defined in node_modules/@types/node/index.d.ts:6882*
 
 **Parameters:**
 
@@ -1819,15 +1778,11 @@ ___
 
 *Inherited from EventEmitter.listenerCount*
 
-*Defined in node_modules/@types/node/index.d.ts:1079*
-
-
+*Defined in node_modules/@types/node/index.d.ts:1088*
 
  
  *__deprecated__*: since v4.0.0
  
-
-
 
 **Parameters:**
 

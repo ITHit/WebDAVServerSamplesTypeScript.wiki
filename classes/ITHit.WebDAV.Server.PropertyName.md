@@ -2,7 +2,6 @@
 
 # Class: PropertyName
 
-
 Describes property name.
 
 ## Hierarchy
@@ -83,9 +82,7 @@ Describes property name.
 
 *Defined in PropertyName.ts:235*
 
-
 Initializes new instance.
-
 
 **Parameters:**
 
@@ -108,9 +105,7 @@ ___
 
 *Defined in PropertyName.ts:225*
 
-
 Property local name.
-
 
 ___
 <a id="namespace"></a>
@@ -121,9 +116,7 @@ ___
 
 *Defined in PropertyName.ts:220*
 
-
 Property namespace.
-
 
 ___
 <a id="acl"></a>
@@ -134,9 +127,7 @@ ___
 
 *Defined in PropertyName.ts:28*
 
-
 Refers to IAclHierarchyItem.GetAcl IAclHierarchyItem.setAcl.
-
 
 ___
 <a id="acl_restrictions"></a>
@@ -147,9 +138,7 @@ ___
 
 *Defined in PropertyName.ts:33*
 
-
 Refers to IAclHierarchyItem.getAclRestrictions.
-
 
 ___
 <a id="alternate_uri_set"></a>
@@ -160,9 +149,7 @@ ___
 
 *Defined in PropertyName.ts:38*
 
-
 Is not supported.
-
 
 ___
 <a id="auto_version"></a>
@@ -173,9 +160,7 @@ ___
 
 *Defined in PropertyName.ts:172*
 
-
 Refers to IVersionableItem.getAutoVersion
-
 
 ___
 <a id="comment"></a>
@@ -186,9 +171,7 @@ ___
 
 *Defined in PropertyName.ts:48*
 
-
 Refers to IDeltaVItem.getComment.
-
 
 ___
 <a id="creationdate"></a>
@@ -199,9 +182,7 @@ ___
 
 *Defined in PropertyName.ts:53*
 
-
 Refers to [IHierarchyItem.created](ITHit.WebDAV.Server.IHierarchyItem#created).
-
 
 ___
 <a id="creator_displayname"></a>
@@ -212,9 +193,7 @@ ___
 
 *Defined in PropertyName.ts:58*
 
-
 Refers to IDeltaVItem.getCreatorDisplayName.
-
 
 ___
 <a id="current_user_principal"></a>
@@ -225,9 +204,7 @@ ___
 
 *Defined in PropertyName.ts:205*
 
-
 Refers to IAclHierarchyItem.getCurrentUserPrincipal.
-
 
 ___
 <a id="current_user_privilege_set"></a>
@@ -238,9 +215,7 @@ ___
 
 *Defined in PropertyName.ts:63*
 
-
 Refers to IAclHierarchyItem.getCurrentUserPrivilegeSet.
-
 
 ___
 <a id="displayname"></a>
@@ -251,9 +226,7 @@ ___
 
 *Defined in PropertyName.ts:68*
 
-
 Not currently implemented.
-
 
 ___
 <a id="getcontentlanguage"></a>
@@ -264,9 +237,7 @@ ___
 
 *Defined in PropertyName.ts:73*
 
-
 Not currently implemented.
-
 
 ___
 <a id="getcontentlength"></a>
@@ -277,9 +248,7 @@ ___
 
 *Defined in PropertyName.ts:78*
 
-
 Refers to [IContent.contentLength](ITHit.WebDAV.Server.IContent#contentlength).
-
 
 ___
 <a id="getcontenttype"></a>
@@ -290,9 +259,7 @@ ___
 
 *Defined in PropertyName.ts:83*
 
-
 Refers to [IContent.contentType](ITHit.WebDAV.Server.IContent#contenttype).
-
 
 ___
 <a id="getctag"></a>
@@ -312,9 +279,7 @@ ___
 
 *Defined in PropertyName.ts:43*
 
-
 Refers to [IContent.etag](ITHit.WebDAV.Server.IContent#etag).
-
 
 ___
 <a id="getlastmodified"></a>
@@ -325,9 +290,7 @@ ___
 
 *Defined in PropertyName.ts:88*
 
-
 Refers to [IHierarchyItem.modified](ITHit.WebDAV.Server.IHierarchyItem#modified).
-
 
 ___
 <a id="group"></a>
@@ -338,9 +301,7 @@ ___
 
 *Defined in PropertyName.ts:93*
 
-
 Refers to IAclHierarchyItem.getGroup.
-
 
 ___
 <a id="group_membership"></a>
@@ -351,9 +312,7 @@ ___
 
 *Defined in PropertyName.ts:103*
 
-
 Refers to IPrincipal.getGroupMembership.
-
 
 ___
 <a id="group_member_set"></a>
@@ -364,9 +323,7 @@ ___
 
 *Defined in PropertyName.ts:98*
 
-
 Refers to IPrincipal.getGroupMembers.
-
 
 ___
 <a id="inherited_acl_set"></a>
@@ -377,9 +334,7 @@ ___
 
 *Defined in PropertyName.ts:108*
 
-
 Refers to IAclHierarchyItem.getInheritedAclSet.
-
 
 ___
 <a id="lockdiscovery"></a>
@@ -390,9 +345,7 @@ ___
 
 *Defined in PropertyName.ts:113*
 
-
 Refers to [ILock.getActiveLocks](ITHit.WebDAV.Server.Class2.ILock#getactivelocks).
-
 
 ___
 <a id="owner"></a>
@@ -403,9 +356,7 @@ ___
 
 *Defined in PropertyName.ts:118*
 
-
 Refers to IAclHierarchyItem.getOwner.
-
 
 ___
 <a id="principal_collection_set"></a>
@@ -416,9 +367,7 @@ ___
 
 *Defined in PropertyName.ts:123*
 
-
 Refers to IAclHierarchyItem.getPrincipalCollectionSet.
-
 
 ___
 <a id="principal_url"></a>
@@ -429,9 +378,7 @@ ___
 
 *Defined in PropertyName.ts:128*
 
-
 Is not directly supported. Is the same as [IHierarchyItem.path](ITHit.WebDAV.Server.IHierarchyItem#path).
-
 
 ___
 <a id="quota_available_bytes"></a>
@@ -442,9 +389,7 @@ ___
 
 *Defined in PropertyName.ts:215*
 
-
 Refers to IQuota.getAvailableBytes.
-
 
 ___
 <a id="quota_used_bytes"></a>
@@ -455,9 +400,7 @@ ___
 
 *Defined in PropertyName.ts:210*
 
-
 Refers to IQuota.getUsedBytes.
-
 
 ___
 <a id="resource_type"></a>
@@ -486,9 +429,7 @@ ___
 
 *Defined in PropertyName.ts:133*
 
-
 Refers to IAclHierarchyItem.getSupportedPrivilegeSet.
-
 
 ___
 <a id="supported_privilege_set"></a>
@@ -499,9 +440,7 @@ ___
 
 *Defined in PropertyName.ts:200*
 
-
 Refers to IAclHierarchyItem.getSupportedPrivilegeSet
-
 
 ___
 <a id="version_history"></a>
@@ -512,9 +451,7 @@ ___
 
 *Defined in PropertyName.ts:195*
 
-
 Refers to IVersionableItem.versionHistory
-
 
 ___
 <a id="version_name"></a>
@@ -525,9 +462,7 @@ ___
 
 *Defined in PropertyName.ts:23*
 
-
 Refers to IVersion.versionName.
-
 
 ___
 <a id="nscaldav"></a>
@@ -577,9 +512,7 @@ ___
 
 *Defined in PropertyName.ts:258*
 
-
 Determines if two property names are equal.
-
 
 **Parameters:**
 
@@ -598,9 +531,7 @@ ___
 
 *Defined in PropertyName.ts:270*
 
-
 Returns the hash code for this instance.
-
 
 **Returns:** `number`
 A 32-bit signed integer that is the hash code for this instance.
@@ -614,9 +545,7 @@ ___
 
 *Defined in PropertyName.ts:251*
 
-
 Returns property name as string.
-
 
 **Returns:** `string`
 String representation.
@@ -630,9 +559,7 @@ ___
 
 *Defined in PropertyName.ts:233*
 
-
 Unequality operator.
-
 
 **Parameters:**
 
