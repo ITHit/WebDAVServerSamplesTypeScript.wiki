@@ -52,7 +52,7 @@ You can implement this interface if you host your server in any environment and 
 
 ⊕ **new DavResponse**(res: *`ServerResponse`*): [DavResponse](ITHit.WebDAV.Server.Extensibility.DavResponse)
 
-*Defined in Extensibility/DavResponse.ts:86*
+*Defined in Extensibility/DavResponse.ts:87*
 
 **Parameters:**
 
@@ -223,7 +223,7 @@ ___
 
 ▸ **addHeader**(name: *`string`*, value: *`string`*): `void`
 
-*Defined in Extensibility/DavResponse.ts:100*
+*Defined in Extensibility/DavResponse.ts:101*
 
 Adds the specified header and value to the HTTP headers for this response.
 
@@ -277,7 +277,7 @@ ___
 
 ▸ **setHeader**(name: *`string`*, value: * `number` &#124; `string` &#124; `string`[]*): `void`
 
-*Defined in Extensibility/DavResponse.ts:91*
+*Defined in Extensibility/DavResponse.ts:92*
 
 **Parameters:**
 
@@ -295,7 +295,7 @@ ___
 
 ▸ **write**(chunk: *`any`*, encoding?: * `undefined` &#124; `string`*, cb?: * `undefined` &#124; `function`*): `boolean`
 
-*Defined in Extensibility/DavResponse.ts:84*
+*Defined in Extensibility/DavResponse.ts:85*
 
 **Parameters:**
 
