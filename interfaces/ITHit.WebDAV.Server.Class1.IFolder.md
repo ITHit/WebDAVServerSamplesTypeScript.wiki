@@ -2,12 +2,16 @@
 
 # Interface: IFolder
 
+
 Represents a folder in the WebDAV repository.
+
+
 
  *__remarks__*: 
 
 Defines the properties and methods that WebDAV server folder objects must implement. In addition to methods and properties provided by [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) and [IItemCollection](ITHit.WebDAV.Server.IItemCollection) this interface also provides methods for creating WebDAV items (folders and files).
  
+
 
 ## Hierarchy
 
@@ -50,7 +54,9 @@ Defines the properties and methods that WebDAV server folder objects must implem
 
 *Defined in IHierarchyItem.ts:33*
 
+
 Gets the creation date of the item in repository expressed as the coordinated universal time (UTC).
+
 
 ___
 <a id="modified"></a>
@@ -63,12 +69,17 @@ ___
 
 *Defined in IHierarchyItem.ts:40*
 
+
 Gets the last modification date of the item in repository expressed as the coordinated universal time (UTC).
+
+
 
  *__remarks__*: 
 
 Value of this property must change only when content of the item changes. It must not change when item is locked or unlocked or properties modified. In particular Mac OS relies on such behavior.
  
+
+
 
 ___
 <a id="name"></a>
@@ -81,7 +92,9 @@ ___
 
 *Defined in IHierarchyItem.ts:28*
 
+
 Gets the name of the item in repository.
+
 
 ___
 <a id="path"></a>
@@ -94,7 +107,10 @@ ___
 
 *Defined in IHierarchyItem.ts:52*
 
+
 Unique item path in the repository relative to storage root.
+
+
 
  *__remarks__*: 
 
@@ -102,6 +118,8 @@ The URL returned by this property is relative to storage root. If your server ro
 
 Every part of the path (between '/' characters) shall be encoded.
  
+
+
 
 ___
 
@@ -117,27 +135,35 @@ ___
 
 *Defined in IHierarchyItem.ts:78*
 
+
 Creates a copy of this item with a new name in the destination folder.
+
 
  
  *__exception__*: LockedException Destination item was locked and client did not provide lock token.
  
 
+
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
+
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
  
 
+
  
  *__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) if destination folder doesn't exist.
  
+
+
 
  *__remarks__*: 
 
@@ -145,6 +171,8 @@ If error occurred while copying file located in a subtree, the server should try
 
 A CopyTo method invocation must not copy any locks active on the source item. However, if this method copies the item into a folder that has a deep lock, then the destination item must be added to the lock.
  
+
+
 
 **Parameters:**
 
@@ -162,32 +190,41 @@ ___
 
 ###  createFile
 
-▸ **createFile**(name: *`string`*): `Promise`< [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) &#124; `null`>
+▸ **createFile**(name: *`string`*): `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) \| `null`>
 
 *Defined in Class1/IFolder.ts:26*
 
+
 Creates new WebDAV file with the specified name in this folder.
+
 
  
  *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
  
 
+
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
+
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: DavException In other cases.
  
+
+
 
  *__remarks__*: 
 
 You must create a file in your repository during this call. After calling this method Engine calls [IContent.write](ITHit.WebDAV.Server.IContent#write).
  
+
+
 
 **Parameters:**
 
@@ -195,7 +232,7 @@ You must create a file in your repository during this call. After calling this m
 | ------ | ------ | ------ |
 | name | `string` |  Name of the file to create. |
 
-**Returns:** `Promise`< [IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) &#124; `null`>
+**Returns:** `Promise`<[IHierarchyItem](ITHit.WebDAV.Server.IHierarchyItem) \| `null`>
 
 ___
 <a id="createfolder"></a>
@@ -206,23 +243,30 @@ ___
 
 *Defined in Class1/IFolder.ts:37*
 
+
 Creates new WebDAV folder with the specified name in this folder.
+
 
  
  *__exception__*: LockedException This folder was locked. Client did not provide the lock token.
  
 
+
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
+
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: DavException In other cases.
  
+
+
 
 **Parameters:**
 
@@ -243,27 +287,35 @@ ___
 
 *Defined in IHierarchyItem.ts:114*
 
+
 Deletes this item.
+
 
  
  *__exception__*: LockedException This item or its parent was locked and client did not provide lock token.
  
 
+
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
+
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
  
 
+
  
  *__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) if destination folder doesn't exist.
  
+
+
 
 **Parameters:**
 
@@ -284,12 +336,17 @@ ___
 
 *Defined in IItemCollection.ts:20*
 
+
 Gets direct children of this folder.
+
+
 
  *__remarks__*: 
 
 In this method implementation, you must create and return the list of files and folders contained in this folder. Often in this method you will also verify user permissions and return only items that the user has rights to see.
  
+
+
 
 **Parameters:**
 
@@ -310,15 +367,20 @@ ___
 
 *Defined in IHierarchyItem.ts:125*
 
+
 Gets values of all properties or selected properties for this item. If a property does not exist for this hierarchy item then the property value shall not be returned.
+
 
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
 
+
  
  *__exception__*: DavException In other cases.
  
+
+
 
 **Parameters:**
 
@@ -341,12 +403,17 @@ ___
 
 *Defined in IHierarchyItem.ts:133*
 
+
 Gets names of all properties for this item.
+
+
 
  *__remarks__*: 
 
 Most WebDAV clients never request list of property names, so your implementation can just return empty enumerable.
  
+
+
 
 **Returns:** `Promise`<[PropertyName](ITHit.WebDAV.Server.PropertyName)[]>
 Enumerable with available property names.
@@ -362,32 +429,42 @@ ___
 
 *Defined in IHierarchyItem.ts:98*
 
+
 Moves this item to the destination folder under a new name.
+
 
  
  *__exception__*: LockedException The source or the destination item was locked and client did not provide lock token.
  
 
+
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
+
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: MultistatusException Errors has occured during processing of item in the subtree and whole operation shall be aborted.
  
+
 
  
  *__exception__*: DavException In other cases. Possible status value is [DavStatus.CONFLICT](ITHit.WebDAV.Server.DavStatus#conflict) if destination folder doesn't exist.
  
 
+
+
  *__remarks__*: 
 
 If the item is locked the server must not move any locks with the item. However, items must be added to an existing lock at the destination.
  
+
+
 
 **Parameters:**
 
@@ -410,19 +487,24 @@ ___
 
 *Defined in IHierarchyItem.ts:168*
 
+
 Adds, modifies and removes properties for this item.
+
 
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
 
+
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: LockedException This item was locked and client did not provide lock token.
  
+
 
  
  *__exception__*: MultistatusException The exception shall contain statuses for all properties that failed to update. Typical property error statuses:
@@ -431,9 +513,12 @@ Adds, modifies and removes properties for this item.
 *   [DavStatus.FAILED\_DEPENDENCY](ITHit.WebDAV.Server.DavStatus#failed_dependency) - indicates this action would have succeeded if it were not for the conflict with updating/removing some other property.
  
 
+
  
  *__exception__*: DavException In other cases.
  
+
+
 
  *__remarks__*: 
 
@@ -443,6 +528,8 @@ In your [IHierarchyItem.updateProperties](ITHit.WebDAV.Server.IHierarchyItem#upd
 
 The standard requires that request which updates properties is atomic (PROPPATCH). If your storage supports transactions then atomicity requirement can be implemented by committing or rollbacking the transaction in [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse).
  
+
+
 
 **Parameters:**
 

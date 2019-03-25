@@ -2,7 +2,10 @@
 
 # Interface: IMethodHandler
 
+
 Represents HTTP method handler.
+
+
 
  *__remarks__*: 
 
@@ -12,6 +15,7 @@ The [IMethodHandler.processRequest](ITHit.WebDAV.Server.Extensibility.IMethodHan
 
 The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavContextBase#beforeresponse) when all update methods have been called and the handler is about to start writing response.
  
+
 
 ## Hierarchy
 
@@ -42,11 +46,15 @@ The handler must call [DavContextBase.beforeResponse](ITHit.WebDAV.Server.DavCon
 
 *Defined in Extensibility/IMethodHandler.ts:42*
 
+
 Determines whether input read by this handler shall be logged if debug logging is enabled.
+
 
  
  *__returns__*: Boolean indicating whether input shall be logged in debug mode.
  
+
+
 
 ___
 <a id="enableoutputbuffering"></a>
@@ -57,11 +65,15 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:30*
 
+
 Determines whether engine can buffer content to calculate content length.
+
 
  
  *__returns__*: Boolean indicating whether content shall be buffered to calculated content length.
  
+
+
 
 ___
 <a id="enableoutputdebuglogging"></a>
@@ -72,11 +84,15 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:36*
 
+
 Determines whether output produces by this handler shall be logged if debug logging is enabled.
+
 
  
  *__returns__*: Boolean indicating whether output shall be logged in debug mode.
  
+
+
 
 ___
 
@@ -90,7 +106,9 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:57*
 
+
 Determines whether this method shall be enlisted in 'supported-method-set' for item.
+
 
 **Parameters:**
 
@@ -109,12 +127,17 @@ ___
 
 *Defined in Extensibility/IMethodHandler.ts:51*
 
+
 Enables processing of HTTP Web requests by a custom handler.
+
+
 
  *__remarks__*: 
 
 The [IMethodHandler.processRequest](ITHit.WebDAV.Server.Extensibility.IMethodHandler#processrequest) method is called by the engine during [DavEngine.run](ITHit.WebDAV.Server.DavEngine#run) call. The hierarchy item returned from [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) is passed to this method. If [DavContextBase.getHierarchyItem](ITHit.WebDAV.Server.DavContextBase#gethierarchyitem) returns null the null is passed.
  
+
+
 
 **Parameters:**
 

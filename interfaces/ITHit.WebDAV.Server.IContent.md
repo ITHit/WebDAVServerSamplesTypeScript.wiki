@@ -2,6 +2,7 @@
 
 # Interface: IContent
 
+
 Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Class1.IFile).
 
 ## Hierarchy
@@ -35,7 +36,9 @@ Base interface for items that have content, like [IFile](ITHit.WebDAV.Server.Cla
 
 *Defined in IContent.ts:23*
 
+
 Gets the size of the file content in bytes.
+
 
 ___
 <a id="contenttype"></a>
@@ -46,7 +49,9 @@ ___
 
 *Defined in IContent.ts:19*
 
+
 Gets the media type of the file. The mime-type provided by this property is returned in a Content-Type header with GET request. When deciding which action to perform when downloading a file some WebDAV clients and browsers (such as Internet Explorer) rely on file extension, while others (such as Firefox) rely on Content-Type header returned by server. For identical behavior in all browsers and WebDAV clients your server must return a correct mime-type with a requested file.
+
 
 ___
 <a id="etag"></a>
@@ -57,7 +62,9 @@ ___
 
 *Defined in IContent.ts:30*
 
+
 Gets entity tag - string that identifies current state of resource's content. More information about etags is available here: [http://en.wikipedia.org/wiki/HTTP\_ETag](http://en.wikipedia.org/wiki/HTTP_ETag) You can return here either cheksum or hash or counter which increases with every modification. This property shall return different value if content changes.
+
 
 ___
 
@@ -71,15 +78,20 @@ ___
 
 *Defined in IContent.ts:42*
 
+
 Reads the file content from the repository and writes it to the specified stream. Client application can request only a part of a file specifying Range header. Download managers may use this header to download single file using several threads at a time.
+
 
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
 
+
  
  *__exception__*: DavException In other cases.
  
+
+
 
 **Parameters:**
 
@@ -100,23 +112,30 @@ ___
 
 *Defined in IContent.ts:56*
 
+
 Saves the content of the file from the specified stream to the WebDAV repository.
+
 
  
  *__exception__*: LockedException The file was locked and client did not provide lock token.
  
 
+
  
  *__exception__*: NeedPrivilegesException The user doesn't have enough privileges.
  
+
 
  
  *__exception__*: InsufficientStorageException Quota limit is reached.
  
 
+
  
  *__exception__*: DavException In other cases.
  
+
+
 
 **Parameters:**
 

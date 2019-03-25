@@ -2,12 +2,16 @@
 
 # Class: EncodeUtil
 
+
 Encodes/Decodes url parts.
+
+
 
  *__remarks__*: 
 
 This class shall be used to encode/decode parts of urls.
  
+
 
 ## Hierarchy
 
@@ -32,7 +36,9 @@ This class shall be used to encode/decode parts of urls.
 
 *Defined in EncodeUtil.ts:26*
 
+
 Decodes url part.
+
 
 **Parameters:**
 
@@ -52,7 +58,9 @@ ___
 
 *Defined in EncodeUtil.ts:13*
 
+
 Encodes url part.
+
 
 **Parameters:**
 

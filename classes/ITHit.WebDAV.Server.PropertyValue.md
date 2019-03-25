@@ -2,6 +2,7 @@
 
 # Class: PropertyValue
 
+
 Describes one property associated with hierarchy item object.
 
 ## Hierarchy
@@ -27,18 +28,20 @@ Describes one property associated with hierarchy item object.
 
 ###  constructor
 
-⊕ **new PropertyValue**(name?: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, value?: * `undefined` &#124; `string`*): [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
+⊕ **new PropertyValue**(name?: *[PropertyName](ITHit.WebDAV.Server.PropertyName)*, value?: *`undefined` \| `string`*): [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
 *Defined in PropertyValue.ts:18*
 
+
 Initializes new instance.
+
 
 **Parameters:**
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
 | `Optional` name | [PropertyName](ITHit.WebDAV.Server.PropertyName) |  Property name. |
-| `Optional` value |  `undefined` &#124; `string`|  Property value. |
+| `Optional` value | `undefined` \| `string` |  Property value. |
 
 **Returns:** [PropertyValue](ITHit.WebDAV.Server.PropertyValue)
 
@@ -54,7 +57,9 @@ ___
 
 *Defined in PropertyValue.ts:14*
 
+
 Name of the property
+
 
 ___
 <a id="value"></a>
@@ -65,7 +70,9 @@ ___
 
 *Defined in PropertyValue.ts:18*
 
+
 The value of the property
+
 
 ___
 

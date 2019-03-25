@@ -2,6 +2,7 @@
 
 # Class: DavStatus
 
+
 Represents HTTP status code with description.
 
 ## Hierarchy
@@ -71,7 +72,9 @@ Represents HTTP status code with description.
 
 *Defined in DavStatus.ts:168*
 
+
 Initializes a new instance of the DavStatus struct.
+
 
 **Parameters:**
 
@@ -94,7 +97,9 @@ ___
 
 *Defined in DavStatus.ts:144*
 
+
 HTTP status code.
+
 
 ___
 <a id="description"></a>
@@ -105,7 +110,9 @@ ___
 
 *Defined in DavStatus.ts:149*
 
+
 Status description.
+
 
 ___
 <a id="bad_request"></a>
@@ -116,7 +123,9 @@ ___
 
 *Defined in DavStatus.ts:78*
 
+
 The request could not be understood by the server due to malformed syntax.
+
 
 ___
 <a id="conflict"></a>
@@ -127,7 +136,9 @@ ___
 
 *Defined in DavStatus.ts:31*
 
+
 The request could not be completed due to a conflict with the current state of the resource.
+
 
 ___
 <a id="created"></a>
@@ -138,7 +149,9 @@ ___
 
 *Defined in DavStatus.ts:36*
 
+
 The request has been fulfilled and resulted in a new resource being created.
+
 
 ___
 <a id="failed_dependency"></a>
@@ -149,7 +162,9 @@ ___
 
 *Defined in DavStatus.ts:45*
 
+
 This status code means that the method could not be performed on the resource because the requested action depended on another action and that action failed. For example, if a command in a PROPPATCH method fails, then, at minimum, the rest of the commands will also fail with 424 (Failed Dependency).
+
 
 ___
 <a id="forbidden"></a>
@@ -160,7 +175,9 @@ ___
 
 *Defined in DavStatus.ts:105*
 
+
 The server understood the request, but is refusing to fulfill it.
+
 
 ___
 <a id="found"></a>
@@ -171,7 +188,9 @@ ___
 
 *Defined in DavStatus.ts:132*
 
+
 The requested resource resides temporarily under a different URI.
+
 
 ___
 <a id="insufficient_storage"></a>
@@ -182,7 +201,9 @@ ___
 
 *Defined in DavStatus.ts:139*
 
+
 The 507 (Insufficient Storage) status code means the method could not be performed on the resource because the server is unable to store the representation needed to successfully complete the request.
+
 
 ___
 <a id="internal_error"></a>
@@ -193,7 +214,9 @@ ___
 
 *Defined in DavStatus.ts:73*
 
+
 The server encountered an unexpected condition which prevented it from fulfilling the request.
+
 
 ___
 <a id="locked"></a>
@@ -204,7 +227,9 @@ ___
 
 *Defined in DavStatus.ts:51*
 
+
 This status code means the source or destination resource of a method is locked.
+
 
 ___
 <a id="moved_permanently"></a>
@@ -215,12 +240,17 @@ ___
 
 *Defined in DavStatus.ts:127*
 
+
 The requested resource resides permanently under a different URI.
+
+
 
  *__remarks__*: 
 
 The requested resource has been assigned a new permanent URI and any future references to this resource SHOULD use one of the returned URIs. Clients with link editing capabilities ought to automatically re-link references to the Request-URI to one or more of the new references returned by the server, where possible. This response is cacheable unless indicated otherwise.
  
+
+
 
 ___
 <a id="multistatus"></a>
@@ -231,7 +261,9 @@ ___
 
 *Defined in DavStatus.ts:84*
 
+
 The 207 (Multi-Status) status code provides status for multiple independent operations.
+
 
 ___
 <a id="not_allowed"></a>
@@ -242,7 +274,9 @@ ___
 
 *Defined in DavStatus.ts:62*
 
+
 The method specified in the Request-Line is not allowed for the resource identified by the Request-URI.
+
 
 ___
 <a id="not_found"></a>
@@ -253,7 +287,9 @@ ___
 
 *Defined in DavStatus.ts:89*
 
+
 The server has not found anything matching the Request-URI.
+
 
 ___
 <a id="not_implemented"></a>
@@ -264,7 +300,9 @@ ___
 
 *Defined in DavStatus.ts:112*
 
+
 The server does not support the functionality required to fulfill the request. This is the appropriate response when the server does not recognize the request method and is not capable of supporting it for any resource.
+
 
 ___
 <a id="not_modified"></a>
@@ -275,7 +313,9 @@ ___
 
 *Defined in DavStatus.ts:95*
 
+
 If the client has performed a conditional GET request and access is allowed, but the document has not been modified, the server SHOULD respond with this status code.
+
 
 ___
 <a id="no_content"></a>
@@ -286,7 +326,9 @@ ___
 
 *Defined in DavStatus.ts:57*
 
+
 The server has fulfilled the request but does not need to return an entity-body, and might want to return updated metainformation.
+
 
 ___
 <a id="ok"></a>
@@ -297,7 +339,9 @@ ___
 
 *Defined in DavStatus.ts:21*
 
+
 Successful result.
+
 
 ___
 <a id="partial_content"></a>
@@ -308,7 +352,9 @@ ___
 
 *Defined in DavStatus.ts:100*
 
+
 The server has fulfilled the partial GET request for the resource.
+
 
 ___
 <a id="precondition_failed"></a>
@@ -319,7 +365,9 @@ ___
 
 *Defined in DavStatus.ts:68*
 
+
 The precondition given in one or more of the request-header fields evaluated to false when it was tested on the server.
+
 
 ___
 <a id="unauthorized"></a>
@@ -330,7 +378,9 @@ ___
 
 *Defined in DavStatus.ts:26*
 
+
 The request requires user authentication.
+
 
 ___
 <a id="unsupported_media_type"></a>
@@ -341,7 +391,9 @@ ___
 
 *Defined in DavStatus.ts:118*
 
+
 The server is refusing to service the request because the entity of the request is in a format not supported by the requested resource for the requested method.
+
 
 ___
 
@@ -351,11 +403,13 @@ ___
 
 ###  httpString
 
-gethttpString(): `string`
+**get httpString**(): `string`
 
 *Defined in DavStatus.ts:14*
 
+
 Formats status as HTTP string.
+
 
 **Returns:** `string`
 
@@ -371,7 +425,9 @@ ___
 
 *Defined in DavStatus.ts:202*
 
+
 Returns the hash code for this instance.
+
 
 **Returns:** `number`
 A 32-bit signed integer that is the hash code for this instance.
@@ -385,7 +441,9 @@ ___
 
 *Defined in DavStatus.ts:186*
 
+
 Indicates whether this instance and a specified object are equal.
+
 
 **Parameters:**
 
@@ -405,7 +463,9 @@ ___
 
 *Defined in DavStatus.ts:157*
 
+
 Equality operator.
+
 
 **Parameters:**
 
@@ -426,7 +486,9 @@ ___
 
 *Defined in DavStatus.ts:166*
 
+
 Unequality operator.
+
 
 **Parameters:**
 

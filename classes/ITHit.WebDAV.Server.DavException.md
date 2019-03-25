@@ -2,12 +2,16 @@
 
 # Class: DavException
 
+
 Exception which can be thrown by WebDAV interface implementations.
+
+
 
  *__remarks__*: 
 
 There are some other exceptions derived from this one which contain specific fields, like NeedPrivilegesException.
  
+
 
 ## Hierarchy
 
@@ -53,7 +57,9 @@ There are some other exceptions derived from this one which contain specific fie
 
 *Defined in DavException.ts:25*
 
+
 Initializes a new instance of the [DavException](ITHit.WebDAV.Server.DavException) class with a specified error message, description, status code and a reference to the inner exception that is the cause of this exception.
+
 
 **Parameters:**
 
@@ -78,7 +84,9 @@ ___
 
 *Defined in DavException.ts:18*
 
+
 HTTP status code and description that will be sent to client.
+
 
 ___
 <a id="data"></a>
@@ -98,7 +106,9 @@ ___
 
 *Defined in DavException.ts:24*
 
+
 Contains XML element name and namespace which will be written to the response body. It provides more information about error which can be interpreted by clients.
+
 
 ___
 <a id="message"></a>
@@ -127,8 +137,7 @@ ___
 
 ### `<Optional>` stack
 
-**● stack**: * `undefined` &#124; `string`
-*
+**● stack**: *`undefined` \| `string`*
 
 *Inherited from Error.stack*
 
@@ -157,12 +166,17 @@ ___
 
 *Defined in DavException.ts:109*
 
+
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
+
+
 
  *__remarks__*: 
 
 This method shall return true if both exceptions would produce the same output in [render](ITHit.WebDAV.Server.DavException#render) method not taking into account property name.
  
+
+
 
 **Parameters:**
 
@@ -182,12 +196,17 @@ ___
 
 *Defined in DavException.ts:61*
 
+
 Writes exception to the output writer.
+
+
 
  *__remarks__*: 
 
 Full response shall be formed, including HTTP status and headers.
  
+
+
 
 **Parameters:**
 
@@ -208,12 +227,17 @@ ___
 
 *Defined in DavException.ts:93*
 
+
 Writes exception as part of MultistatusException.
+
+
 
  *__remarks__*: 
 
 Only body shall be written. Text in Exception.message shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception.
  
+
+
 
 **Parameters:**
 

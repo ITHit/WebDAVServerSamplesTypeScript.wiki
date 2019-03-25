@@ -37,7 +37,7 @@
 
 ###  constructor
 
-⊕ **new LockedException**(message?: * `undefined` &#124; `string`*): [LockedException](ITHit.WebDAV.Server.Class2.LockedException)
+⊕ **new LockedException**(message?: *`undefined` \| `string`*): [LockedException](ITHit.WebDAV.Server.Class2.LockedException)
 
 *Overrides [DavException](ITHit.WebDAV.Server.DavException).[constructor](ITHit.WebDAV.Server.DavException#constructor)*
 
@@ -47,7 +47,7 @@
 
 | Name | Type |
 | ------ | ------ |
-| `Optional` message |  `undefined` &#124; `string`|
+| `Optional` message | `undefined` \| `string` |
 
 **Returns:** [LockedException](ITHit.WebDAV.Server.Class2.LockedException)
 
@@ -65,7 +65,9 @@ ___
 
 *Defined in DavException.ts:18*
 
+
 HTTP status code and description that will be sent to client.
+
 
 ___
 <a id="data"></a>
@@ -89,7 +91,9 @@ ___
 
 *Defined in DavException.ts:24*
 
+
 Contains XML element name and namespace which will be written to the response body. It provides more information about error which can be interpreted by clients.
+
 
 ___
 <a id="message"></a>
@@ -118,8 +122,7 @@ ___
 
 ### `<Optional>` stack
 
-**● stack**: * `undefined` &#124; `string`
-*
+**● stack**: *`undefined` \| `string`*
 
 *Inherited from Error.stack*
 
@@ -141,12 +144,17 @@ ___
 
 *Defined in DavException.ts:109*
 
+
 Determines whether two errors for different properties for the same item can be grouped into one as part of Multistatus response.
+
+
 
  *__remarks__*: 
 
 This method shall return true if both exceptions would produce the same output in [render](ITHit.WebDAV.Server.Class2.LockedException#render) method not taking into account property name.
  
+
+
 
 **Parameters:**
 
@@ -189,12 +197,17 @@ ___
 
 *Defined in DavException.ts:93*
 
+
 Writes exception as part of MultistatusException.
+
+
 
  *__remarks__*: 
 
 Only body shall be written. Text in Exception.message shall be omitted because it will be written as part of [MultistatusException](ITHit.WebDAV.Server.MultistatusException) exception.
  
+
+
 
 **Parameters:**
 

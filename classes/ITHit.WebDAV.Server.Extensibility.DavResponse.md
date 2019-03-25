@@ -2,12 +2,16 @@
 
 # Class: DavResponse
 
+
 Represents HTTP response.
+
+
 
  *__remarks__*: 
 
 You can implement this interface if you host your server in any environment and pass it to [DavContextBase](ITHit.WebDAV.Server.DavContextBase) constructor.
  
+
 
 ## Hierarchy
 
@@ -91,15 +95,19 @@ ___
 
 ###  contentLength
 
-setcontentLength(value: *`number`*): `void`
+**set contentLength**(value: *`number`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:51*
 
+
 Sets the content length of the output stream.
+
 
  
  *__value__*: The value of the response's Content-Length header.
  
+
+
 
 **Parameters:**
 
@@ -114,15 +122,19 @@ ___
 
 ###  contentType
 
-setcontentType(value: *`string`*): `void`
+**set contentType**(value: *`string`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:19*
 
+
 Sets the HTTP MIME type of the output stream.
+
 
  
  *__value__*: The HTTP MIME type of the output stream.
  
+
+
 
 **Parameters:**
 
@@ -137,16 +149,21 @@ ___
 
 ###  isClientConnected
 
-getisClientConnected(): `boolean`
+**get isClientConnected**(): `boolean`
 
 *Defined in Extensibility/DavResponse.ts:59*
 
+
 Gets a valus indicating whether client is still connected.
+
+
 
  *__remarks__*: 
 
 Most probably this property will be refreshed only when some data fails to send to client.
  
+
+
 
 **Returns:** `boolean`
 
@@ -155,7 +172,9 @@ ___
 
 ###  statusCode
 
-getstatusCode(): `number`setstatusCode(value: *`number`*): `void`
+**get statusCode**(): `number`
+
+**set statusCode**(value: *`number`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:23*
 
@@ -176,7 +195,9 @@ ___
 
 ###  statusMessage
 
-getstatusMessage(): `string`setstatusMessage(value: *`string`*): `void`
+**get statusMessage**(): `string`
+
+**set statusMessage**(value: *`string`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:39*
 
@@ -197,7 +218,9 @@ ___
 
 ###  writable
 
-getwritable(): `boolean`setwritable(value: *`boolean`*): `void`
+**get writable**(): `boolean`
+
+**set writable**(value: *`boolean`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:31*
 
@@ -225,7 +248,9 @@ ___
 
 *Defined in Extensibility/DavResponse.ts:101*
 
+
 Adds the specified header and value to the HTTP headers for this response.
+
 
 **Parameters:**
 
@@ -258,7 +283,7 @@ ___
 
 ###  end
 
-▸ **end**(cb?: * `undefined` &#124; `function`*): `void`
+▸ **end**(cb?: *`undefined` \| `function`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:74*
 
@@ -266,7 +291,7 @@ ___
 
 | Name | Type |
 | ------ | ------ |
-| `Optional` cb |  `undefined` &#124; `function`|
+| `Optional` cb | `undefined` \| `function` |
 
 **Returns:** `void`
 
@@ -275,7 +300,7 @@ ___
 
 ###  setHeader
 
-▸ **setHeader**(name: *`string`*, value: * `number` &#124; `string` &#124; `string`[]*): `void`
+▸ **setHeader**(name: *`string`*, value: *`number` \| `string` \| `string`[]*): `void`
 
 *Defined in Extensibility/DavResponse.ts:92*
 
@@ -284,7 +309,7 @@ ___
 | Name | Type |
 | ------ | ------ |
 | name | `string` |
-| value |  `number` &#124; `string` &#124; `string`[]|
+| value | `number` \| `string` \| `string`[] |
 
 **Returns:** `void`
 
@@ -293,7 +318,7 @@ ___
 
 ###  write
 
-▸ **write**(chunk: *`any`*, encoding?: * `undefined` &#124; `string`*, cb?: * `undefined` &#124; `function`*): `boolean`
+▸ **write**(chunk: *`any`*, encoding?: *`undefined` \| `string`*, cb?: *`undefined` \| `function`*): `boolean`
 
 *Defined in Extensibility/DavResponse.ts:85*
 
@@ -302,8 +327,8 @@ ___
 | Name | Type |
 | ------ | ------ |
 | chunk | `any` |
-| `Optional` encoding |  `undefined` &#124; `string`|
-| `Optional` cb |  `undefined` &#124; `function`|
+| `Optional` encoding | `undefined` \| `string` |
+| `Optional` cb | `undefined` \| `function` |
 
 **Returns:** `boolean`
 
@@ -312,7 +337,7 @@ ___
 
 ###  writeHead
 
-▸ **writeHead**(statusCode: *`number`*, reasonPhrase?: * `undefined` &#124; `string`*, headers?: *`OutgoingHttpHeaders`*): `void`
+▸ **writeHead**(statusCode: *`number`*, reasonPhrase?: *`undefined` \| `string`*, headers?: *`OutgoingHttpHeaders`*): `void`
 
 *Defined in Extensibility/DavResponse.ts:70*
 
@@ -321,7 +346,7 @@ ___
 | Name | Type |
 | ------ | ------ |
 | statusCode | `number` |
-| `Optional` reasonPhrase |  `undefined` &#124; `string`|
+| `Optional` reasonPhrase | `undefined` \| `string` |
 | `Optional` headers | `OutgoingHttpHeaders` |
 
 **Returns:** `void`

@@ -2,6 +2,7 @@
 
 # Class: LockInfo
 
+
 Serves for exchanging locking information with WebDAV engine.
 
 ## Hierarchy
@@ -31,11 +32,13 @@ Serves for exchanging locking information with WebDAV engine.
 
 ###  constructor
 
-⊕ **new LockInfo**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, token?: * `string` &#124; `null`*, timeOut?: * `number` &#124; `null`*, owner?: *`string`*, lockRoot?: * `string` &#124; `null`*): [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
+⊕ **new LockInfo**(level: *[LockLevel](ITHit.WebDAV.Server.Class2.LockLevel)*, isDeep: *`boolean`*, token?: *`string` \| `null`*, timeOut?: *`number` \| `null`*, owner?: *`string`*, lockRoot?: *`string` \| `null`*): [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
 
 *Defined in Class2/LockInfo.ts:37*
 
+
 Initializes a new instance of the LockInfo class.
+
 
 **Parameters:**
 
@@ -43,10 +46,10 @@ Initializes a new instance of the LockInfo class.
 | ------ | ------ | ------ | ------ |
 | level | [LockLevel](ITHit.WebDAV.Server.Class2.LockLevel) | - |  Shared or exclusive. |
 | isDeep | `boolean` | - |  Whether the lock is deep. |
-| `Default value` token |  `string` &#124; `null`|  null |  Lock token. |
-| `Default value` timeOut |  `number` &#124; `null`|  null |  Lock timeout. |
+| `Default value` token | `string` \| `null` |  null |  Lock token. |
+| `Default value` timeOut | `number` \| `null` |  null |  Lock timeout. |
 | `Default value` owner | `string` | &quot;&quot; |  Lock owner. |
-| `Default value` lockRoot |  `string` &#124; `null`|  null |  Parent item on which this lock is specified explicitely. |
+| `Default value` lockRoot | `string` \| `null` |  null |  Parent item on which this lock is specified explicitely. |
 
 **Returns:** [LockInfo](ITHit.WebDAV.Server.Class2.LockInfo)
 
@@ -62,7 +65,9 @@ ___
 
 *Defined in Class2/LockInfo.ts:21*
 
+
 Indicates whether a lock is enforceable on the subtree.
+
 
 ___
 <a id="level"></a>
@@ -73,19 +78,22 @@ ___
 
 *Defined in Class2/LockInfo.ts:16*
 
+
 Indicates whether a lock is shared or exclusive.
+
 
 ___
 <a id="lockroot"></a>
 
 ###  lockRoot
 
-**● lockRoot**: * `string` &#124; `null`
-*
+**● lockRoot**: *`string` \| `null`*
 
 *Defined in Class2/LockInfo.ts:37*
 
+
 Parent item on which this lock is specified explicitely.
+
 
 ___
 <a id="owner"></a>
@@ -96,36 +104,43 @@ ___
 
 *Defined in Class2/LockInfo.ts:32*
 
+
 Provides information about the principal taking out a lock.
+
 
 ___
 <a id="timeout"></a>
 
 ###  timeOut
 
-**● timeOut**: * `number` &#124; `null`
-*
+**● timeOut**: *`number` \| `null`*
 
 *Defined in Class2/LockInfo.ts:27*
 
+
 Lock expiration time.
+
+
 
  *__remarks__*: 
 
 Lock timeout which was requested by client. The null value means that timeout was not provided by a client.
  
 
+
+
 ___
 <a id="token"></a>
 
 ###  token
 
-**● token**: * `string` &#124; `null`
-*
+**● token**: *`string` \| `null`*
 
 *Defined in Class2/LockInfo.ts:11*
 
+
 The lock token associated with a lock.
+
 
 ___
 
